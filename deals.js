@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1795901032922,
+    "title": "Smartband Samsung Galaxy Fit3 Grafite",
+    "store": "magalu",
+    "storeName": "Magalu",
+    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
+    "oldPrice": "R$ 499,00",
+    "price": "R$ 129,00",
+    "discount": "-74%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/417809697317958945712035896479.png",
+    "coupon": "CUPOMLU",
+    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/smartband-samsung-galaxy-fit3-grafite/p/237271000/",
+    "category": "tech",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 45,
+    "timestamp": 1795894565
+  },
+  {
     "id": 1795897304371,
     "title": "Biotina Premium 60 Cap Alto Conteúdo Cabelo Pele Unha Beauty",
     "store": "shopee",
