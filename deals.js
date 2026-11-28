@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1795893381525,
+    "title": "Livro Infantil 101 Mulheres Incríveis Que Mudaram o Mundo | Educativo Inspirador para Crianças",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 49,99",
+    "price": "R$ 19,99",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjhfdkl08ikifa",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F313968882%2F54404685428&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 7900,
+    "timestamp": 1795820701
+  },
+  {
     "id": 1795892499155,
     "title": "Baseus GaN5 20W / 30W / 45W Mini Carregador Rápido Portátil Para  iPhone 15 16 17Pro Max",
     "store": "shopee",
@@ -297,26 +317,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 16717,
-    "timestamp": 1795820701
-  },
-  {
-    "id": 1795876107531,
-    "title": "Pulverizador Agrícola Lateral Manual 5 Litros De Compressão Prévia Borrifador Jato Regulável Stuart",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 199,95",
-    "price": "R$ 75,99",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf4ehhcbo0lh32",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F601021305%2F19899558340&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 8398,
     "timestamp": 1795820701
   },
   {
