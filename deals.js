@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1795888700762,
+    "title": "Organizador de Geladeira Porta Saladas Clear Fresh - Ou",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 106,90",
+    "price": "R$ 41,90",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7mfrqmki81u8f",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F335160199%2F22697314107&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 46953,
+    "timestamp": 1795820701
+  },
+  {
     "id": 1795888361475,
     "title": "Hidratante Labial Carmed Sprite Incolor 10g",
     "store": "shopee",
@@ -297,26 +317,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 50612,
-    "timestamp": 1795820701
-  },
-  {
-    "id": 1795855655816,
-    "title": "Sapato Feminino Scarpin Lumiss Salto Alto Fino Sandália Confortável Moda Social Bico Fino",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 175,90",
-    "price": "R$ 69,90",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lt5qauwmha9r52",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F22292930352&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5651,
     "timestamp": 1795820701
   },
   {
