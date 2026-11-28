@@ -1,5 +1,25 @@
 [
   {
+    "id": 1795901635882,
+    "title": "Headset Gamer Havit H2232d RGB com Microfone Falante de 50mm | Conector 3.5mm Cabo USB para Iluminação",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 169,00",
+    "price": "R$ 66,58",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/605677145717959003385006875097.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07N78G8GB?tag=menosdametade-20",
+    "category": "games",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1795900290
+  },
+  {
     "id": 1795901032922,
     "title": "Smartband Samsung Galaxy Fit3 Grafite",
     "store": "magalu",
