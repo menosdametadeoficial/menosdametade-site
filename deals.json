@@ -1,5 +1,25 @@
 [
   {
+    "id": 1795895763774,
+    "title": "Kit 5 Organizadores Lápis 3D Lúdico Coloridos Formatura Plasútil",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 79,90",
+    "price": "R$ 28,90",
+    "discount": "-64%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-825ak-muana8e0cq9u42",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F648928964%2F23693686267&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 26695,
+    "timestamp": 1795820701
+  },
+  {
     "id": 1795895273395,
     "title": "Tênis Feminino Vili Chunk Urban Casual Confortável Rosa",
     "store": "shopee",
@@ -298,26 +318,6 @@
     "verifiedMin": 1,
     "popularity": 145,
     "timestamp": 1795855444
-  },
-  {
-    "id": 1795882266254,
-    "title": "4 Em 1 Plastificadora e Laminadora Portátil A4 Para Escolas 110/220V",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 399,00",
-    "price": "R$ 158,00",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lc-mp0b6ynafytc9e",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1531248173%2F23994176591&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 12490,
-    "timestamp": 1795820701
   },
   {
     "id": 1795812018770,
