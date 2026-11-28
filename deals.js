@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1795889255739,
+    "title": "Cuba Gourmet Cozinha Pia Aço Inoxidável 60x42cm e 50x40cm com Acessórios",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 329,90",
+    "price": "R$ 122,31",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820mf-mvc95b1279xfd8",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F469163480%2F15502478396&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 8019,
+    "timestamp": 1795820701
+  },
+  {
     "id": 1795888700762,
     "title": "Organizador de Geladeira Porta Saladas Clear Fresh - Ou",
     "store": "shopee",
@@ -297,26 +317,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 5444,
-    "timestamp": 1795820701
-  },
-  {
-    "id": 1795862281915,
-    "title": "Smart Luminária Inteligente Ultra LED com sensor de movimento sem fio e Recarregável USB fino barra 20/40/60cm",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 76,00",
-    "price": "R$ 29,90",
-    "discount": "-61%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6eszhlczf5347",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F979730489%2F22598010244&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 50612,
     "timestamp": 1795820701
   },
   {
