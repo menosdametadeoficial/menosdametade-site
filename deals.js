@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1795902245019,
+    "title": "Placa De Video Husky Alpha Rx 580 Amd 8GB Gddr5 256 Bit Hdmi Dvi Displayport Hvg580",
+    "store": "kabum",
+    "storeName": "KaBuM!",
+    "storeColor": "bg-sky-500/10 text-sky-400 border-sky-500/30",
+    "oldPrice": "R$ 1.882,34",
+    "price": "R$ 615,00",
+    "discount": "-67%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/655571579717958925364424719492.png",
+    "coupon": "ULTIMACHAMADABF",
+    "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3142523&clickref=menosdametade&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F692461%2Fplaca-de-video-husky-alpha-rx-580-amd-8gb-gddr5-256-bit-hdmi-dvi-displayport-hvg580",
+    "category": "tech",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5,
+    "timestamp": 1795892523
+  },
+  {
     "id": 1795901635882,
     "title": "Headset Gamer Havit H2232d RGB com Microfone Falante de 50mm | Conector 3.5mm Cabo USB para Iluminação",
     "store": "amazon",
