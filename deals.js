@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1795894481705,
+    "title": "Espelho Infantil Gatinho com LED Touch 70x65 Quarto Menina 3 Tons de Luz",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 459,90",
+    "price": "R$ 178,90",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lo-mofbdbp61t6o44",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1423372949%2F42271947790&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 11601,
+    "timestamp": 1795820701
+  },
+  {
     "id": 1795893931997,
     "title": "Belifou Kit 24 Peças Jogo De Talheres Inox Faqueiro Completo Colher Garfo Faca Para Jantar Cozinha Luxo",
     "store": "shopee",
@@ -297,26 +317,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 16439,
-    "timestamp": 1795820701
-  },
-  {
-    "id": 1795878192347,
-    "title": "Patinete infantil 3 rodas com led ajustável scooter dobrável menino menina",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 159,90",
-    "price": "R$ 54,90",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820mc-mpnszoiek9og7e",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F325008325%2F21798597083&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 115147,
     "timestamp": 1795820701
   },
   {
