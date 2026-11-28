@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1795891673666,
+    "title": "Barra de Proteína Snacks Protein Bar Flash 35g 10 Unids Bodyaction",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 99,88",
+    "price": "R$ 39,00",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820la-mnlhyfwwl05g38",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F443076516%2F44959639811&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 23183,
+    "timestamp": 1795820701
+  },
+  {
     "id": 1795891032309,
     "title": "Gaabor Triturador Processador Carne Legumes 2L com 4 Lâminas Recipiente de Vidro 300W MG-15M02A -1",
     "store": "shopee",
@@ -297,26 +317,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 10078,
-    "timestamp": 1795820701
-  },
-  {
-    "id": 1795874654937,
-    "title": "Kit 4 Potes Herméticos Tampa Bambu Organizador Mantimentos Cozinha",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 99,99",
-    "price": "R$ 39,99",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820l7-mvxm7h21pp1f23",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F408653169%2F46360468172&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 49834,
     "timestamp": 1795820701
   },
   {
