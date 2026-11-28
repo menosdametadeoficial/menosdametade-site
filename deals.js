@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1795888361475,
+    "title": "Hidratante Labial Carmed Sprite Incolor 10g",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 24,75",
+    "price": "R$ 9,90",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m2-mlf0x7e5ecjo61",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1045085918%2F58206181316&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "beleza",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 8176,
+    "timestamp": 1795820701
+  },
+  {
     "id": 1795887719518,
     "title": "Faqueiro Viena Wolff 7, 12, 20, 30, 48 ou 54 peças de aço inox prateado Gift Box",
     "store": "shopee",
@@ -297,26 +317,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 5651,
-    "timestamp": 1795820701
-  },
-  {
-    "id": 1795854710923,
-    "title": "Bota infantil Menina 20ao36 Botinha Infantil Feminina Coturno Infantil Menina Bota Infantil Feminina",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 199,90",
-    "price": "R$ 79,96",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lx-mrt7caqew6px8c",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F499950777%2F22998431606&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 12466,
     "timestamp": 1795820701
   },
   {
