@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1795950112276,
+    "title": "Tênis Mizuno Neo Vortex 42",
+    "store": "magalu",
+    "storeName": "Magalu",
+    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
+    "oldPrice": "R$ 699,99",
+    "price": "R$ 209,99",
+    "discount": "-70%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/449531033017958892513926144059.png",
+    "coupon": "CUPOMLU",
+    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/tenis-mizuno-neo-vortex/p/ee82h6eh01/",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 50,
+    "timestamp": 1795889230
+  },
+  {
     "id": 1795948758493,
     "title": "Fonte Gamer Rise Mode Elektra 650W Bronze Full Modular Pfc Ativo Preto Rm Psu Elkm 650 B",
     "store": "kabum",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1795905540
-  },
-  {
-    "id": 1795907012504,
-    "title": "Mouse Gamer Redragon Cobra Pro Sem Fio",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 258,75",
-    "price": "R$ 143,99",
-    "discount": "-44%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/133076998217959046502425662686.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0CWB2H58J?tag=menosdametade-20",
-    "category": "games",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5,
-    "timestamp": 1795904643
   }
 ];
