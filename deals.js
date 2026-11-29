@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1795931121060,
+    "title": "Sandalia infantil Menina Feminina Club Happy",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 129,90",
+    "price": "R$ 49,37",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m5-mrhjfir8gkjpbe",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F499950777%2F43475508366&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 12530,
+    "timestamp": 1795906299
+  },
+  {
     "id": 1795930248809,
     "title": "ORAL-B Escova de Dente Elétrica iO2 Sensor de Pressão Cabeça Redonda",
     "store": "amazon",
@@ -858,26 +878,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1795921084
-  },
-  {
-    "id": 1795921857654,
-    "title": "JBSARA Niacinamide 20 Glow Serum 1ml 1ea",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 10,00",
-    "price": "R$ 3,49",
-    "discount": "-65%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-82582-mr5ixzarcw0548",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F20595061903&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "beleza",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 24790,
-    "timestamp": 1795906299
   },
   {
     "id": 1795920529571,
