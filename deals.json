@@ -1,5 +1,25 @@
 [
   {
+    "id": 1795921297238,
+    "title": "Suporte Ajustável Garrafa Porta Copo Clipe Rápido para Motos Bicicletas Bike",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 54,00",
+    "price": "R$ 19,99",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-822xt-mi21wxcl026bcd",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F373745451%2F43427118225&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6241,
+    "timestamp": 1795906299
+  },
+  {
     "id": 1795920529571,
     "title": "Adaptador Rosca Redução 12\" x 34\" x 1\"",
     "store": "amazon",
@@ -1817,26 +1837,6 @@
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 26695,
-    "timestamp": 1795820701
-  },
-  {
-    "id": 1795895273395,
-    "title": "Tênis Feminino Vili Chunk Urban Casual Confortável Rosa",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 199,82",
-    "price": "R$ 78,90",
-    "discount": "-61%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqs6hlv521bb32",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F324191738%2F9312601391&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 7652,
     "timestamp": 1795820701
   },
   {
