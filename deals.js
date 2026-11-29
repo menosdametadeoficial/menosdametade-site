@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1795927656471,
+    "title": "Hello Kitty - Livro Fofo - Cute e Comfy Kids",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 29,90",
+    "price": "R$ 11,90",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-825a3-mg51kan4pi4t5b",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F40275502950&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6066,
+    "timestamp": 1795906299
+  },
+  {
     "id": 1795926836008,
     "title": "Wella Professionals Oil Reflections Óleo Capilar 30 Ml",
     "store": "amazon",
@@ -918,26 +938,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1795918146
-  },
-  {
-    "id": 1795918728673,
-    "title": "Tenis Infantil Menino Sapato Infantil Menino Escolar Tenis Infantil Masculino",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 199,90",
-    "price": "R$ 75,97",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820l6-mrqbamz7vchyf2",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F499950777%2F22293845242&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5263,
-    "timestamp": 1795906299
   },
   {
     "id": 1795918727876,
