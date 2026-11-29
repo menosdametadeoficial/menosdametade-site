@@ -1,5 +1,25 @@
 [
   {
+    "id": 1795972458052,
+    "title": "Whisky Johnnie Walker Blonde 750ml",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 115,90",
+    "price": "R$ 44,00",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/156620373117959696282019646211.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B08VBXJY7P?tag=menosdametade-20",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1795969624
+  },
+  {
     "id": 1795970900327,
     "title": "Monitor Lg 24\" Ips 144hz 1ms 24u411b-b.awzm",
     "store": "amazon",
@@ -2358,26 +2378,6 @@
     "verifiedMin": 1,
     "popularity": 75,
     "timestamp": 1795886661
-  },
-  {
-    "id": 1795943393473,
-    "title": "Whisky Johnnie Walker Blonde 750ml",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 115,90",
-    "price": "R$ 44,90",
-    "discount": "-61%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/405881458017959398846704388961.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B08VBXJY7P?tag=menosdametade-20",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5,
-    "timestamp": 1795939835
   },
   {
     "id": 1795941197661,
