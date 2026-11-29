@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1795943787353,
+    "title": "Console Sony PlayStation 5 SSD 825GB Controle Sem Fio DualSense + 2 Jogos Digitais Edição Digital",
+    "store": "magalu",
+    "storeName": "Magalu",
+    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
+    "oldPrice": "R$ 5.113,97",
+    "price": "R$ 4.101,74",
+    "discount": "-20%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/237131795517958164233059929065.png",
+    "coupon": "KABUPLAYSTATION50",
+    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital/p/aebh5a7a94/",
+    "category": "games",
+    "is50off": false,
+    "isTop": false,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1795816606
+  },
+  {
     "id": 1795943393759,
     "title": "Placa de Vídeo ASRock RX 7600 Challenger PRO OC AMD Radeon 8GB GDDR6 Triple Fan - 90-GA62ZZ-00UANF",
     "store": "kabum",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 35,
     "timestamp": 1795893017
-  },
-  {
-    "id": 1795905951521,
-    "title": "Fonte Montech Beta 2 850W 80 PLUS Bronze - BETA2850W",
-    "store": "kabum",
-    "storeName": "KaBuM!",
-    "storeColor": "bg-sky-500/10 text-sky-400 border-sky-500/30",
-    "oldPrice": "R$ 499,99",
-    "price": "R$ 271,00",
-    "discount": "-46%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/718012841117958905708191931749.png",
-    "coupon": "MAISPOTENTEAINDA",
-    "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3142523&clickref=menosdametade&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F993320%2Ffonte-montech-beta-2-850w-preto-beta2850w",
-    "category": "outros",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1795890544
   }
 ];
