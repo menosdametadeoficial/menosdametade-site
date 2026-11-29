@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1795928573332,
+    "title": "KIT 6 PCS saco frasco multiuso plástico 100 ml/50ML para amostras de embalagem de loção dobrável para viagem",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 35,00",
+    "price": "R$ 12,99",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1rd9ms28pn551",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418205294%2F22192523587&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 11414,
+    "timestamp": 1795906299
+  },
+  {
     "id": 1795927656471,
     "title": "Hello Kitty - Livro Fofo - Cute e Comfy Kids",
     "store": "shopee",
@@ -898,26 +918,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1795916894
-  },
-  {
-    "id": 1795919438663,
-    "title": "VT pdrn essence 100 30ml",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 457,85",
-    "price": "R$ 168,00",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-7rdys-lxlyw0so2rof7d",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F24120907240&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5799,
-    "timestamp": 1795906299
   },
   {
     "id": 1795918728944,
