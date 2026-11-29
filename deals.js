@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1795935657431,
+    "title": "Kit 3 potes de vidro 1,4L tampa de bambu herméticos quadrados - Tüd",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 213,90",
+    "price": "R$ 69,90",
+    "discount": "-67%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-82621-mlg6qcshfny94c",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F22397428301&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6666,
+    "timestamp": 1795906299
+  },
+  {
     "id": 1795935023034,
     "title": "Placa de Vídeo Gigabyte RX 9050 GAMING OC 8GB AMD Radeon 8GB GDDR6 128bit - GV-R9050GAMING OC-8GD",
     "store": "kabum",
@@ -798,26 +818,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1795925171
-  },
-  {
-    "id": 1795926001199,
-    "title": "Inova caixa de som blootooth Portátil Go 4 Com Bateria Esportiva À Prova D 'Água pen drive FM TWS caixinha de som",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 199,00",
-    "price": "R$ 74,90",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqdt1hw2dc3ba",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1573953914%2F23998775294&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 21198,
-    "timestamp": 1795906299
   },
   {
     "id": 1795925580417,
