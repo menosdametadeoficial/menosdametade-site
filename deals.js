@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1795941197661,
+    "title": "Aspirador pó vertical com fio portátil de mão 2 em 1 1450W cabo 6m capacidade 1,6L filtro HEPA Electrolux STK15 220V",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 319,90",
+    "price": "R$ 154,99",
+    "discount": "-52%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/733627242217959347256476781067.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0921BLCG4?tag=menosdametade-20",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5,
+    "timestamp": 1795934690
+  },
+  {
     "id": 1795936925084,
     "title": "senka perfect whip foam cleansing 7type 100ml, 120ml, 150ml * Category",
     "store": "shopee",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1795816606
-  },
-  {
-    "id": 1795905261055,
-    "title": "Perfume Idôle Lancôme EDP 100ml Feminino",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 1.069,00",
-    "price": "R$ 549,00",
-    "discount": "-49%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/532150321017959039911331517076.jpg",
-    "coupon": "SONHOSABADO",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B08F9ZQ52X?tag=menosdametade-20",
-    "category": "beleza",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5,
-    "timestamp": 1795903983
   }
 ];
