@@ -1,5 +1,25 @@
 [
   {
+    "id": 1795923324346,
+    "title": "Relógio Feminino De Quartzo À Prova D'água Curren Em Aço Inoxidável 9007 x",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 190,00",
+    "price": "R$ 58,99",
+    "discount": "-69%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/22acdd677a114ffd9ea57217554f3a37",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F392967703%2F7588813917&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 10534,
+    "timestamp": 1795906299
+  },
+  {
     "id": 1795922805779,
     "title": "Celular Samsung Galaxy Z Fold6 512GB 5G, 12GB RAM Tela 7.60 - Azul",
     "store": "amazon",
@@ -1878,26 +1898,6 @@
     "verifiedMin": 1,
     "popularity": 10,
     "timestamp": 1795902622
-  },
-  {
-    "id": 1795902982810,
-    "title": "Smartwatch Relógio W11 Pro Series11 2026 2 Pulseiras ChatGPT 1GB Microwear Amoled 46mm IP68 GPS",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 338,59",
-    "price": "R$ 141,54",
-    "discount": "-58%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/358952642517958664953906843638.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fopaanlp%2F1581984085%2F58257300216&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 15,
-    "timestamp": 1795866464
   },
   {
     "id": 1795902979722,
