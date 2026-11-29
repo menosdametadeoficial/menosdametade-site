@@ -1,5 +1,25 @@
 [
   {
+    "id": 1795951162646,
+    "title": "Caixa Sobrepor 2 Tomadas Tramontina LizFlex",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 20,69",
+    "price": "R$ 10,57",
+    "discount": "-49%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/946809515517958921758377706801.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B078FGJ8XN?tag=menosdametade-20",
+    "category": "outros",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1795950797
+  },
+  {
     "id": 1795950112276,
     "title": "Tênis Mizuno Neo Vortex 42",
     "store": "magalu",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1795906945
-  },
-  {
-    "id": 1795907012765,
-    "title": "BIC Aparelho De Barbear Comfort 3 Advance Pele Sensível Verde C Fita Lubrificante 9298501 Embalagem Leve 4 Pague 3",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 22,90",
-    "price": "R$ 12,99",
-    "discount": "-43%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/345054856117959055575220546212.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B07CVVMMVG?tag=menosdametade-20",
-    "category": "outros",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1795905540
   }
 ]
