@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1795934511414,
+    "title": "Potes de Vidro P/ Mantimentos C/ Tampa Bambu Oikos - 5 Pçs",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 231,90",
+    "price": "R$ 91,90",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-82601-mle1pelp58n84d",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F10594920408&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 91008,
+    "timestamp": 1795906299
+  },
+  {
     "id": 1795933933093,
     "title": "Batedeira Mondial Preta 400W Prática B-44-B - 3 Velocidades",
     "store": "magalu",
@@ -817,26 +837,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 6566,
-    "timestamp": 1795906299
-  },
-  {
-    "id": 1795924990341,
-    "title": "ANA 1108 Kit 300 Unidades Xuxinha Elástico de Cabelo Xuxinha Criança Adulto Rabicó-Grande",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 50,00",
-    "price": "R$ 19,43",
-    "discount": "-61%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820md-msyc2ifdsx6u90",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418205294%2F21997504521&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 30429,
     "timestamp": 1795906299
   },
   {
