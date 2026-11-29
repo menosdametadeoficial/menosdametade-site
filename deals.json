@@ -1,5 +1,25 @@
 [
   {
+    "id": 1795912515985,
+    "title": "Roteador Wi-Fi 6 MR60X",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 209,00",
+    "price": "R$ 107,94",
+    "discount": "-48%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/906328427717959117305024834734.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0GQN1TLYG?tag=menosdametade-20",
+    "category": "tech",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5,
+    "timestamp": 1795911723
+  },
+  {
     "id": 1795911917594,
     "title": "Omo Sabão Líquido Puro Cuidado 5l - Tampa Pode Variar",
     "store": "amazon",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1795798519
-  },
-  {
-    "id": 1795799277952,
-    "title": "Webcam Full Hd Logitech Brio 100 Com Microfone Integrado, Proteção De Privacidade, Correção Automática De Luz,câmera Web Para Monitor - Grafite",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 299,90",
-    "price": "R$ 169,75",
-    "discount": "-43%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/868255963617957981806879556289.jpg",
-    "coupon": "SAMSUNG200",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0CJRXT3L6?tag=menosdametade-20",
-    "category": "tech",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1795798171
   }
 ]
