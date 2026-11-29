@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1795924990341,
+    "title": "ANA 1108 Kit 300 Unidades Xuxinha Elástico de Cabelo Xuxinha Criança Adulto Rabicó-Grande",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 50,00",
+    "price": "R$ 19,43",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820md-msyc2ifdsx6u90",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418205294%2F21997504521&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 30429,
+    "timestamp": 1795906299
+  },
+  {
     "id": 1795924592867,
     "title": "Ar Condicionado Split Hi Wall Haier 9000 Btuh Inverter Frio Active Cool Wi-fi Hsqb-09rc1map Branco 220v",
     "store": "amazon",
@@ -858,26 +878,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1795914252
-  },
-  {
-    "id": 1795916025498,
-    "title": "Biblioteca Estoica Grandes Mestres Vol. 01 - Box com 4 Livros",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 89,90",
-    "price": "R$ 35,88",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdxy-lzrsh515lzkye2",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F21999382034&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 33984,
-    "timestamp": 1795906299
   },
   {
     "id": 1795916025213,
