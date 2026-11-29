@@ -1,5 +1,25 @@
 [
   {
+    "id": 1795953574870,
+    "title": "Vonder Canivete Multiuso Em Aço Inox Cmv 500.",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 71,47",
+    "price": "R$ 56,07",
+    "discount": "-22%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/908442740117959527109887327850.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B077T6TKMH?tag=menosdametade-20",
+    "category": "outros",
+    "is50off": false,
+    "isTop": false,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1795952644
+  },
+  {
     "id": 1795953230986,
     "title": "Areia Higiênica Biodegradável para Gatos 4kg",
     "store": "amazon",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1795908007
-  },
-  {
-    "id": 1795909813657,
-    "title": "Olympikus Tênis Olympikus Corre Vento 3 Cinza",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 499,99",
-    "price": "R$ 224,99",
-    "discount": "-55%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/221938883017959092085271213441.jpg",
-    "coupon": "BFSICREDI75",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GWSG8CX1?tag=menosdametade-20",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 10,
-    "timestamp": 1795909183
   }
 ]
