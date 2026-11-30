@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796003368256,
+    "title": "MODUS Garrafa Térmica Isolada a Vácuo De Inox 1700ml Grande Capacidade",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 289,00",
+    "price": "R$ 99,99",
+    "discount": "-65%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkapa90psf0geb",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F534109767%2F23792061097&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 28553,
+    "timestamp": 1795991112
+  },
+  {
     "id": 1796002736918,
     "title": "Salgadinho Batata Frita Pringles Tripack Especial Festa Do Futebol",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1795980605
-  },
-  {
-    "id": 1795980880491,
-    "title": "Notebook Acer Nitro V15 i5-13420H 16GB SSD 512GB Geforce RTX 4050 Tela 15,6\" FHD W11 - ANV15-52-51E4",
-    "store": "magalu",
-    "storeName": "Magalu",
-    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
-    "oldPrice": "R$ 6.900,00",
-    "price": "R$ 5.459,00",
-    "discount": "-21%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/181949164017959599148926767076.png",
-    "coupon": "TECH300",
-    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/notebook-gamer-acer-nitro-v15-intel-core-i5-13420h-512gb-ssd-16gb-ram-156-full-hd-165hz-ips-nvidia-rtx-4050-6gb-windows-11-anv15-52-51e4-preto/p/242852600/",
-    "category": "tech",
-    "is50off": false,
-    "isTop": false,
-    "verifiedMin": 1,
-    "popularity": 170,
-    "timestamp": 1795964357
   }
 ];
