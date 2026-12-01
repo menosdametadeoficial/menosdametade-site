@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796084085186,
+    "title": "PARAFUSADEIRA E FURADEIRA A BATERIA PF21B2 21V COM DUAS BATERIAS F02 4979 - FALASCA",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 267,90",
+    "price": "R$ 95,90",
+    "discount": "-64%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-824ij-mefom612h69td4",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F335244857%2F41018235013&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 16728,
+    "timestamp": 1796075667
+  },
+  {
     "id": 1796083770468,
     "title": "RefrigeradorGeladeira 486L Side By Side Philco PRF504ID 220V",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 5,
     "timestamp": 1796062551
-  },
-  {
-    "id": 1796062943649,
-    "title": "Samsung QLED 43\" Full HD com Xbox Cloud Gaming",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 2.099,00",
-    "price": "R$ 1.666,00",
-    "discount": "-21%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/540190073317960605912653218019.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GC17K7K7?tag=menosdametade-20",
-    "category": "games",
-    "is50off": false,
-    "isTop": false,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796060585
   }
 ];
