@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796167059000,
+    "title": "Wap Aspirador de Água e Pó com Função Sopro GTW 10 Maré 1400W 10 Litros 4,3 kg",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 271,95",
+    "price": "R$ 208,60",
+    "discount": "-23%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/199894384017961657807686945317.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0BL1GL8XG?tag=menosdametade-20",
+    "category": "casa",
+    "is50off": false,
+    "isTop": false,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796165772
+  },
+  {
     "id": 1796166664112,
     "title": "Apple iPhone 15 (128 GB) Azul",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 10,
     "timestamp": 1796143907
-  },
-  {
-    "id": 1796145049812,
-    "title": "Kit Fran By Franciny Ehlke Bride",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 139,90",
-    "price": "R$ 32,89",
-    "discount": "-76%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/142114958717961430989283650318.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0G6M52S14?tag=menosdametade-20",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 10,
-    "timestamp": 1796143688
   }
 ];
