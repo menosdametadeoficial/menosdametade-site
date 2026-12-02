@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796240587788,
+    "title": "Loção Hidratante Johnson's Baby Para Uso Diário Recém Nascido 200ml",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 62,99",
+    "price": "R$ 39,00",
+    "discount": "-38%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/357765611217962393321769160138.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07DHSGC5B?tag=menosdametade-20",
+    "category": "beleza",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796239326
+  },
+  {
     "id": 1796239641104,
     "title": "Smartphone Motorola Moto G06 64GB 4GB RAM + 8GB RAM Boost Azul-Marinho",
     "store": "amazon",
@@ -58,26 +78,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796238130
-  },
-  {
-    "id": 1796239244311,
-    "title": "Loção Hidratante Johnson's Baby Para Uso Diário Recém Nascido 200ml",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 62,99",
-    "price": "R$ 39,89",
-    "discount": "-37%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/740728520417962384573398895421.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B07DHSGC5B?tag=menosdametade-20",
-    "category": "beleza",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796238444
   },
   {
     "id": 1796239244056,
