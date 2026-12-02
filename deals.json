@@ -1,5 +1,25 @@
 [
   {
+    "id": 1796233437380,
+    "title": "Protetor solar facial eucerin oil control fps60 50ml, antioleosidade, rosto, protecao uva, uvb e luz visivel",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 94,90",
+    "price": "R$ 56,59",
+    "discount": "-40%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/828471199517962328646662697493.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B079VW5KT6?tag=menosdametade-20",
+    "category": "beleza",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796232855
+  },
+  {
     "id": 1796232846130,
     "title": "Tênis Olympikus Corre Max TAM 34 e 35",
     "store": "amazon",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 10,
     "timestamp": 1796134385
-  },
-  {
-    "id": 1796212210357,
-    "title": "Fone Bluetooth Anker P20i, Bass UP, 30H, IPX5",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 249,00",
-    "price": "R$ 96,00",
-    "discount": "-61%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/422358336217962103524705767773.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0BTYCRJSS?tag=menosdametade-20",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796210345
   }
 ]
