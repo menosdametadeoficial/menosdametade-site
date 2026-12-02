@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796246626014,
+    "title": "MONDIAL Ventilador de Mesa 40cm Super Power, PretoPrata, 140W, 110V - VSP-40-B",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 189,90",
+    "price": "R$ 109,00",
+    "discount": "-43%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/440426035517962455717353124585.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B09B15RDJ6?tag=menosdametade-20",
+    "category": "casa",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796245565
+  },
+  {
     "id": 1796245167812,
     "title": "Garrafa de Água Tuut, Disney Stitch 3D 560ml",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 15,
     "timestamp": 1796217426
-  },
-  {
-    "id": 1796222471409,
-    "title": "Torradeira Philco PTR02I 6 níveis de tostagem 850W",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 249,90",
-    "price": "R$ 99,90",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-82585-mudip1rwzj7ke2",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F811034337%2F21897077053&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 8586,
-    "timestamp": 1796161388
   }
 ];
