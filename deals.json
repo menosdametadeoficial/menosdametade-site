@@ -1,5 +1,25 @@
 [
   {
+    "id": 1796218876630,
+    "title": "ANA1108 Kit de Pente para Cabelo com 03 Unidades",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 30,00",
+    "price": "R$ 10,05",
+    "discount": "-66%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lu-moimn7eyrcw5c5",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418205294%2F22194041535&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 40059,
+    "timestamp": 1796161388
+  },
+  {
     "id": 1796218476705,
     "title": "Granado Shampoo Bebê, Lavanda, 250ml",
     "store": "amazon",
@@ -1078,26 +1098,6 @@
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796208788
-  },
-  {
-    "id": 1796210142241,
-    "title": "Faqueiro Viena Wolff 7, 12, 20, 30, 48 ou 54 peças de aço inox prateado Gift Box",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 199,00",
-    "price": "R$ 74,89",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lte3tziujx2h20",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F572649927%2F17085336879&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 9254,
-    "timestamp": 1796161388
   },
   {
     "id": 1796209574580,
