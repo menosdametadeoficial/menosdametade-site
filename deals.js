@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796319327205,
+    "title": "Caixa De Som Bluetooth Portátil Lg Xboom Durabilidade Militar, À Prova D'água (ip67) E 15 Horas De Bateria - Xg8t",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 1.499,00",
+    "price": "R$ 664,05",
+    "discount": "-56%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/646096277817963176971711199790.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0CTRXP4VH?tag=menosdametade-20",
+    "category": "tech",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796317690
+  },
+  {
     "id": 1796318478444,
     "title": "Pasta Térmica Mach1 Thermo Pro - C1",
     "store": "kabum",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 10,
     "timestamp": 1796260566
-  },
-  {
-    "id": 1796296383251,
-    "title": "GTA VI PS5",
-    "store": "magalu",
-    "storeName": "Magalu",
-    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
-    "oldPrice": "R$ 549,00",
-    "price": "R$ 350,00",
-    "discount": "-36%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/312014436517962609925603885118.png",
-    "coupon": "CUPOMMAGALU99",
-    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/jogo-grand-theft-auto-vi-gta-6-ps5-code-in-box/p/241923300/",
-    "category": "games",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 120,
-    "timestamp": 1796260984
   }
 ];
