@@ -1,5 +1,25 @@
 [
   {
+    "id": 1796294275447,
+    "title": "Gabinete Gamer Aquário  Mancer CV100, Mid-Tower, Lateral De Vidro, Branco, MCR-CV100-WH",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 499,99",
+    "price": "R$ 195,99",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7ren7-m1r1f2ee4q8930",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F627750190%2F23693485494&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "tech",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 7561,
+    "timestamp": 1796248208
+  },
+  {
     "id": 1796293333705,
     "title": "Kit 2 Creatina Monohidratada Soldiers Nutrition 600g",
     "store": "amazon",
@@ -1358,26 +1378,6 @@
     "verifiedMin": 1,
     "popularity": 65,
     "timestamp": 1796247483
-  },
-  {
-    "id": 1796255440295,
-    "title": "Biblioteca Mundo Animal - Box com 3 Livros",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 89,90",
-    "price": "R$ 32,33",
-    "discount": "-64%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lt0zjg5g71a31a",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F22197385696&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 18595,
-    "timestamp": 1796248208
   },
   {
     "id": 1796254518195,
