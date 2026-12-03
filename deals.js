@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796323839430,
+    "title": "Kit Gamer Redragon RGB Headset Lamia 2 + Teclado Kumara Switch Outemu Brown ABNT2 + Mouse Cobra 12400 DPI BrancoPreto S125",
+    "store": "kabum",
+    "storeName": "KaBuM!",
+    "storeColor": "bg-sky-500/10 text-sky-400 border-sky-500/30",
+    "oldPrice": "R$ 658,81",
+    "price": "R$ 284,00",
+    "discount": "-57%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/369541736017962983209029378119.jpg",
+    "coupon": "ESQUENTA",
+    "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3142523&clickref=menosdametade&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F405991%2Fkit-gamer-redragon-rgb-headset-lamia-2-drivers-40mm-teclado-kumara-switch-outemu-brown-abnt2-mouse-cobra-12400-dpi-branco-s125w",
+    "category": "games",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 15,
+    "timestamp": 1796298304
+  },
+  {
     "id": 1796323503105,
     "title": "Kit 5 Pacotes Café Especial em Grãos Coffee++ Variedades: Chapada de Minas, Sul de Minas, Cerrado Mineiro, Arara e Clássico 100% Arábica (5x250g)",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796298784
-  },
-  {
-    "id": 1796299513540,
-    "title": "Sabão Liquido Limpeza Total Refil 900 Ml Brilhante",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 12,99",
-    "price": "R$ 8,00",
-    "discount": "-38%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/619134461917962960914325757547.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B07ZQLXVN6?tag=menosdametade-20",
-    "category": "casa",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796296086
   }
 ];
