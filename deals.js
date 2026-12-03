@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796303492152,
+    "title": "Celular Samsung Galaxy A57 5G 128GB, 8GB RAM, Recursos AI (Cinza)",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 3.599,00",
+    "price": "R$ 1.679,00",
+    "discount": "-53%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/464423499717963029958868424179.jpg",
+    "coupon": "SAMSUNG5",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0GVT1T3PB?tag=menosdametade-20",
+    "category": "tech",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796302988
+  },
+  {
     "id": 1796303026611,
     "title": "Fralda Baby Premium Protection P 40 Unidades Personal",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796251213
-  },
-  {
-    "id": 1796252607363,
-    "title": "The Last Of Us Part II - PlayStation 4",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 229,90",
-    "price": "R$ 88,00",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/189233072017962491072605871560.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B07ZGFHZVZ?tag=menosdametade-20",
-    "category": "games",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5,
-    "timestamp": 1796249104
   }
 ];
