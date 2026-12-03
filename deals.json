@@ -1,5 +1,25 @@
 [
   {
+    "id": 1796328686440,
+    "title": "Vodka Absolut Tabasco 750 ml",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 117,90",
+    "price": "R$ 69,00",
+    "discount": "-41%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/881995418317963272916451362911.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0F6B9J986?tag=menosdametade-20",
+    "category": "outros",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796327287
+  },
+  {
     "id": 1796327888379,
     "title": "Coffee Mais │café Super Especial Em Grãos│ Ricardo Tavares - Chapada De Minas │100% Arábica │torra Média | 250g",
     "store": "amazon",
@@ -1958,26 +1978,6 @@
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796306167
-  },
-  {
-    "id": 1796306601560,
-    "title": "Vodka Absolut Tabasco 750ml",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 117,90",
-    "price": "R$ 69,99",
-    "discount": "-41%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/710705369917963052864423305713.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0F6B9J986?tag=menosdametade-20",
-    "category": "outros",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796305279
   },
   {
     "id": 1796306601279,
