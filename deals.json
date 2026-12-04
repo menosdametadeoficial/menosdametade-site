@@ -1,5 +1,25 @@
 [
   {
+    "id": 1796348771678,
+    "title": "Splash Sprinkler Pad Piscina Chafariz Infantil 250*100cm",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 199,00",
+    "price": "R$ 79,99",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkeqmlf19s76d3",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F534109767%2F23793154323&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6550,
+    "timestamp": 1796333499
+  },
+  {
     "id": 1796348163279,
     "title": "Fone De Ouvido Bluetooth Sem Fio Honor Earbuds A Pro Macaron Cancelamento De Ruído ANC Bateria 42h",
     "store": "shopee",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796321405
-  },
-  {
-    "id": 1796322082946,
-    "title": "Tablet Mirage Educativo Infantil 7 Pol. Wi-fi 64GB 4GB RAM Quad Core com Controle Parental- 2022TK",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 414,99",
-    "price": "R$ 312,55",
-    "discount": "-25%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/113749476717963209511634130655.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0FKP93Y6N?tag=menosdametade-20",
-    "category": "tech",
-    "is50off": false,
-    "isTop": false,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796320934
   }
 ]
