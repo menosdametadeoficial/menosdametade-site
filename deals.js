@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796392887490,
+    "title": "Smartwatch i2GO Track S200",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 349,90",
+    "price": "R$ 149,90",
+    "discount": "-57%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/407917422617963920882996903083.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0DWP9QTDD?tag=menosdametade-20",
+    "category": "tech",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796392083
+  },
+  {
     "id": 1796391997787,
     "title": "Tênis Adidas Vl Move",
     "store": "magalu",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796339887
-  },
-  {
-    "id": 1796340914851,
-    "title": "Pipoqueira Tramontina Loreto 20 cm 3,5 L",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 179,64",
-    "price": "R$ 71,34",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/240064487617963396513293211987.jpg",
-    "coupon": "IMPERDIVEL30",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B09W4CSX53?tag=menosdametade-20",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796339645
   }
 ];
