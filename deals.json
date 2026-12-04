@@ -1,5 +1,25 @@
 [
   {
+    "id": 1796426611449,
+    "title": "Finish Advanced Detergente para Lava Louças em Pó, 1kg",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 83,76",
+    "price": "R$ 34,93",
+    "discount": "-58%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/893185758017964262314406495563.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07DZ8VXQN?tag=menosdametade-20",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796426225
+  },
+  {
     "id": 1796426066533,
     "title": "Darrow Actine Gel de Limpeza Dermatológico Facial com Ácido Salicílico, Vitamina C e Lactato de Mentila, Redução de 86% da Acne e -90% Oleosidade",
     "store": "amazon",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796394740
-  },
-  {
-    "id": 1796395956627,
-    "title": "Máquina de Lavar Electrolux 9kg Branca Efficient Care 127v LED09 | 9 kg | Classificação energética A | Reuso de águ",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 1.599,00",
-    "price": "R$ 1.271,99",
-    "discount": "-20%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/129272575017963909562984715259.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0D6T72FRN?tag=menosdametade-20",
-    "category": "casa",
-    "is50off": false,
-    "isTop": false,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796390890
   }
 ]
