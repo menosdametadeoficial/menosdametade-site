@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796422935375,
+    "title": "Lenovo Mochila para jogos Legion GB700, Recon, Armored, Active, GB400, GB900",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 299,00",
+    "price": "R$ 199,90",
+    "discount": "-33%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/124665700617964207144364281747.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0G1TW6FRG?tag=menosdametade-20",
+    "category": "moda",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796420705
+  },
+  {
     "id": 1796422087097,
     "title": "Tablet Lenovo Tab ZAEH0151BR 4GB RAM 64GB 101\" Android 14 MediaTek Helio G85 Octa-Core Wi-Fi Bluetooth",
     "store": "magalu",
@@ -1958,26 +1978,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796397126
-  },
-  {
-    "id": 1796398488737,
-    "title": "Lenovo Mochilas Para Jogos Legion Gb700, Recon, Armored, Active, Gb400, Gb900",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 299,00",
-    "price": "R$ 199,00",
-    "discount": "-33%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/150800233317963950466882293300.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0G1TW6FRG?tag=menosdametade-20",
-    "category": "outros",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796395032
   },
   {
     "id": 1796398488442,
