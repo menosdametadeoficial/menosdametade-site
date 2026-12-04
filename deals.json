@@ -1,5 +1,25 @@
 [
   {
+    "id": 1796393473039,
+    "title": "Tênis Olympikus Corre 4",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 449,99",
+    "price": "R$ 360,99",
+    "discount": "-20%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/528328886717963913198698595792.png",
+    "coupon": "PORTO15OFF",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0HKBTT3NY?tag=menosdametade-20",
+    "category": "moda",
+    "is50off": false,
+    "isTop": false,
+    "verifiedMin": 1,
+    "popularity": 10,
+    "timestamp": 1796391297
+  },
+  {
     "id": 1796392887490,
     "title": "Smartwatch i2GO Track S200",
     "store": "amazon",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796338084
-  },
-  {
-    "id": 1796340916964,
-    "title": "Freezer Horizontal 198l Inverter Bivolt Branco Midea",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 3.102,86",
-    "price": "R$ 1.609,30",
-    "discount": "-48%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/685057686217963399061418372339.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GJG1WY2F?tag=menosdametade-20",
-    "category": "outros",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796339887
   }
 ]
