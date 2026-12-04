@@ -1,5 +1,25 @@
 [
   {
+    "id": 1796410703135,
+    "title": "Sérum Facial Antiacne Garnier Uniform & Matte, 15ml",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 28,90",
+    "price": "R$ 23,65",
+    "discount": "-18%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/680264133217964075143983608418.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0C6L6S744?tag=menosdametade-20",
+    "category": "beleza",
+    "is50off": false,
+    "isTop": false,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796407504
+  },
+  {
     "id": 1796410004178,
     "title": "Nintendo Switch 2 256GB 2 Controles Preto",
     "store": "magalu",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 40869,
     "timestamp": 1796333499
-  },
-  {
-    "id": 1796384775223,
-    "title": "Celular Samsung Galaxy A37 5G 128GB 6GB RAM Câmera 50MP (Verde)",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 3.299,00",
-    "price": "R$ 1.232,75",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/279008952517963834494144435132.jpg",
-    "coupon": "SAMSUNGSMART + 15IMPERDIVEL",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GVT85MNH?tag=menosdametade-20",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 10,
-    "timestamp": 1796383423
   }
 ]
