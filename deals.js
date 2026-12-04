@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796419796710,
+    "title": "Impressora Multifuncional Colorida Hp Deskjet Ink Advantage 2975 (aj4y4a)",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 499,00",
+    "price": "R$ 364,53",
+    "discount": "-27%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/781211994917964188531127787362.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0G491Z8QR?tag=menosdametade-20",
+    "category": "tech",
+    "is50off": false,
+    "isTop": false,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796418845
+  },
+  {
     "id": 1796418908665,
     "title": "Samsung Galaxy A17 4G",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796389566
-  },
-  {
-    "id": 1796389919013,
-    "title": "Fogão 5 Bocas Esmaltec Preto Mesa de Vidro Esmaltec Ideal Top Glass",
-    "store": "magalu",
-    "storeName": "Magalu",
-    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
-    "oldPrice": "R$ 1.059,00",
-    "price": "R$ 884,47",
-    "discount": "-16%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/396339930517963876559656886278.png",
-    "coupon": "LU100",
-    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/fogao-5-bocas-esmaltec-preto-mesa-de-vidro-esmaltec-ideal-top-glass/p/240437900/",
-    "category": "casa",
-    "is50off": false,
-    "isTop": false,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796387636
   }
 ];
