@@ -1,5 +1,25 @@
 [
   {
+    "id": 1796395337885,
+    "title": "Monitor Portátil IPS 15.6\" Full HD 1080p Ultrafino USB-CHDMI Capa Inteligente e Alt",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 479,99",
+    "price": "R$ 349,99",
+    "discount": "-27%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/835545141917963937165099035805.jpg",
+    "coupon": "ELO20PRIME",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0G6CLD9HD?tag=menosdametade-20",
+    "category": "tech",
+    "is50off": false,
+    "isTop": false,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796393663
+  },
+  {
     "id": 1796394845595,
     "title": "Complemento Alimentar Nutren Kids 350g",
     "store": "amazon",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796341510
-  },
-  {
-    "id": 1796342031774,
-    "title": "Teclado Mecânico Redragon Sion 90% RGB - Switches Táteis",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 413,75",
-    "price": "R$ 264,95",
-    "discount": "-36%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/713728783717963404321729377587.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DGJPVHMC?tag=menosdametade-20",
-    "category": "tech",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796340424
   }
 ]
