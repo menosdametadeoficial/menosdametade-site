@@ -1,5 +1,25 @@
 [
   {
+    "id": 1796390379214,
+    "title": "Fone de Ouvido Bluetooth Samsung Galaxy Buds 4 com ANC",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 1.599,00",
+    "price": "R$ 989,10",
+    "discount": "-38%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/121113170217963895975771460449.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0GMKWQPH1?tag=menosdametade-20",
+    "category": "tech",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796389566
+  },
+  {
     "id": 1796389919013,
     "title": "Fogão 5 Bocas Esmaltec Preto Mesa de Vidro Esmaltec Ideal Top Glass",
     "store": "magalu",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796336956
-  },
-  {
-    "id": 1796338694123,
-    "title": "Creme Dental Colgate Total Antitártaro 3x90g",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 32,08",
-    "price": "R$ 21,20",
-    "discount": "-34%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/552742148817963372518840237683.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B08BGQY8RN?tag=menosdametade-20",
-    "category": "outros",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796337244
   }
 ]
