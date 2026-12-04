@@ -1,5 +1,25 @@
 [
   {
+    "id": 1796396733850,
+    "title": "Pilão De Mármore Com Socador Wolff, Cinza, 11cm X 11cm",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 78,54",
+    "price": "R$ 38,25",
+    "discount": "-51%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/841976913817963947561936822567.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07QNZGP3X?tag=menosdametade-20",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796394740
+  },
+  {
     "id": 1796395956627,
     "title": "Máquina de Lavar Electrolux 9kg Branca Efficient Care 127v LED09 | 9 kg | Classificação energética A | Reuso de águ",
     "store": "amazon",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 30,
     "timestamp": 1796339589
-  },
-  {
-    "id": 1796343602463,
-    "title": "Oreo Biscoito Recheado Mini Original Display Com 10 Unidades De 35G",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 36,90",
-    "price": "R$ 13,00",
-    "discount": "-65%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/597455440217963413251964455342.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B088RKG4M2?tag=menosdametade-20",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796341315
   }
 ]
