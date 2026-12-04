@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796402780853,
+    "title": "I2go, Carregador Portátil (power Bank) Ultra Rápido 10000mah, Power Delivery 20w, 2 Saídas Usb + 1 Saídaentrada Usb-c, Preto, I2go Pro",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 179,90",
+    "price": "R$ 86,91",
+    "discount": "-52%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/209094181117964015803283315191.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B094YV31R9?tag=menosdametade-20",
+    "category": "tech",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796401566
+  },
+  {
     "id": 1796401500528,
     "title": "Notebook Samsung Galaxy Book4, Painel Ips, I5 1335U, 16Gb de Ram, 512Gb Ssd, Construção em Metal, W11",
     "store": "magalu",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 100,
     "timestamp": 1796355008
-  },
-  {
-    "id": 1796378459992,
-    "title": "Playmobil Princesa e o Gênio da Lâmpada - Magic - 70508",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 329,99",
-    "price": "R$ 107,95",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/438506953817963487699323584643.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B09SVDL821?tag=menosdametade-20",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5,
-    "timestamp": 1796348727
   }
 ];
