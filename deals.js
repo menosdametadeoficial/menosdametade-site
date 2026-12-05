@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796467149231,
+    "title": "[OFFIAICL] Numudin No.5 Glutationa Vitamina Soro Concentrado 30ml",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 285,00",
+    "price": "R$ 106,08",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-8259s-mwayk9tbw83s35",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F18896943690&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 15392,
+    "timestamp": 1796420842
+  },
+  {
     "id": 1796466268458,
     "title": "Amaciante De Roupa Concentrado Comfort Puro Cuidado, 1l",
     "store": "amazon",
@@ -858,26 +878,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796425690
-  },
-  {
-    "id": 1796430990087,
-    "title": "BETTDOW Relógio inteligente  Tela cheia Rastreador de fitness sensível ao toque IP68 À prova d'água Suporta dados GPS do",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 300,00",
-    "price": "R$ 119,00",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lt-msnhvmn7yqyu11",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1114645438%2F20699360922&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 20900,
-    "timestamp": 1796420842
   },
   {
     "id": 1796430989807,
