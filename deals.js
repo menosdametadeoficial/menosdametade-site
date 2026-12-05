@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796483943607,
+    "title": "Mesa Dynamica Diretor 180X60X75cm",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 451,35",
+    "price": "R$ 324,82",
+    "discount": "-28%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/604822222317964828726924160763.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0BQ3NPN9R?tag=menosdametade-20",
+    "category": "casa",
+    "is50off": false,
+    "isTop": false,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796482838
+  },
+  {
     "id": 1796483383768,
     "title": "Refil Sabonete Líquido Dove Baby Hidratação Glicerinada 400ml",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796425865
-  },
-  {
-    "id": 1796427249424,
-    "title": "Chuteira Umbro Society Attak III Bordô Masculino Tamanho 41",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 279,99",
-    "price": "R$ 109,90",
-    "discount": "-61%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/752251875817964266664629300925.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GSCGBQ44?tag=menosdametade-20",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796426659
   }
 ];
