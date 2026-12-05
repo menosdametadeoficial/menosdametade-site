@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796510668309,
+    "title": "Base De Carregamento Do Dualsense - Playstation 5",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 249,90",
+    "price": "R$ 177,00",
+    "discount": "-29%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/670041747217965098147140369603.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B09JH4PD8Q?tag=menosdametade-20",
+    "category": "games",
+    "is50off": false,
+    "isTop": false,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796509808
+  },
+  {
     "id": 1796510091374,
     "title": "Gabinete Gamer Redragon Eternal, Preto, Sem Fans, CA-612B",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 15,
     "timestamp": 1796433546
-  },
-  {
-    "id": 1796474770758,
-    "title": "Serra Mármore 4.38 POL 1.300W + 2 Discos 4100NH3ZX2 MAKITA, 220V",
-    "store": "magalu",
-    "storeName": "Magalu",
-    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
-    "oldPrice": "R$ 492,38",
-    "price": "R$ 351,02",
-    "discount": "-29%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/450534075817964246863686076955.png",
-    "coupon": null,
-    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/serra-marmore-4-3-8-pol-1-300w-2-discos-4100nh3zx2-makita/p/ff0bg77baj/",
-    "category": "outros",
-    "is50off": false,
-    "isTop": false,
-    "verifiedMin": 1,
-    "popularity": 15,
-    "timestamp": 1796424664
   }
 ];
