@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796435755099,
+    "title": "Válvula De Controle Dupla 1 Entrada 2 Saída Para Máquina De Lavar e Torneira De Vaso Sanitário",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 89,99",
+    "price": "R$ 29,99",
+    "discount": "-67%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m6jqgc6xt1t3b1",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1326653835%2F23393724935&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 7880,
+    "timestamp": 1796420842
+  },
+  {
     "id": 1796435325986,
     "title": "Mouse sem fio Logitech M170 com Design Ambidestro Compacto, Conexão USB e Pilha Inclusa - Preto",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796407387
-  },
-  {
-    "id": 1796409384851,
-    "title": "Fralda Pampers Pants Premium Care M 78 unidades",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 151,59",
-    "price": "R$ 85,00",
-    "discount": "-44%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/307307712417964051159082135272.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B07X83FF8M?tag=menosdametade-20",
-    "category": "outros",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796405106
   }
 ];
