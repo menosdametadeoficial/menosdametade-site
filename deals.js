@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796477478130,
+    "title": "Hidratante Labial Carmed Sprite Incolor 10g",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 24,75",
+    "price": "R$ 8,90",
+    "discount": "-64%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m2-mlf0x7e5ecjo61",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1045085918%2F58206181316&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "beleza",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 8824,
+    "timestamp": 1796420842
+  },
+  {
     "id": 1796476637083,
     "title": "Lava-roupas Líquido Omo Ciclo Rápido Ação Antiodor Frasco 1,4l",
     "store": "amazon",
@@ -1158,26 +1178,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796433486
-  },
-  {
-    "id": 1796464868416,
-    "title": "Rack De Armazenamento De Mesa Multicamadas Para Escritório, Tipo Gaveta, Para Arquivo",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 599,00",
-    "price": "R$ 195,00",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-megxtyyxv1ts30",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1049850872%2F44468363041&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 12541,
-    "timestamp": 1796420842
   },
   {
     "id": 1796464868105,
