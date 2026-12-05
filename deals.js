@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796513636632,
+    "title": "Bicicleta de Equilíbrio 4 Rodas 1-4 Anos – Sem Pedal, Brinquedo de Deslizar para Bebês",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 500,00",
+    "price": "R$ 183,99",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820ld-mvh5ckguosg11d",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1386771889%2F58264604598&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 8694,
+    "timestamp": 1796506635
+  },
+  {
     "id": 1796513093533,
     "title": "365 Hábitos Simples e Poderosos",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 5,
     "timestamp": 1796474598
-  },
-  {
-    "id": 1796476026864,
-    "title": "Sabonete Liquido Glicerina Camomila 400ml Johnson's Baby",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 44,99",
-    "price": "R$ 20,00",
-    "discount": "-56%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/259442615217964753804550001741.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0D6BXNRZQ?tag=menosdametade-20",
-    "category": "beleza",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796475376
   }
 ];
