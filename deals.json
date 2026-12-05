@@ -1,5 +1,25 @@
 [
   {
+    "id": 1796494816169,
+    "title": "Escova de Cabelo The Original Mini - Tangle Teezer",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 85,00",
+    "price": "R$ 45,18",
+    "discount": "-47%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/905751833017964943911908586375.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07XP5DH4S?tag=menosdametade-20",
+    "category": "outros",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796494387
+  },
+  {
     "id": 1796494436393,
     "title": "Headset Gamer Sem Fio HyperX Cloud III Wireless",
     "store": "amazon",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 30,
     "timestamp": 1796463006
-  },
-  {
-    "id": 1796465780580,
-    "title": "LEGO Super Mario Game Boy 72046 (421 Peças)",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 559,99",
-    "price": "R$ 351,99",
-    "discount": "-37%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/134601425217964615842366118643.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DX3J6MT7?tag=menosdametade-20",
-    "category": "games",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 15,
-    "timestamp": 1796461516
   }
 ]
