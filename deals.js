@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796507345279,
+    "title": "Cafeteira Elétrica Mondial Dolce Arome 550W - 220V",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 139,90",
+    "price": "R$ 85,00",
+    "discount": "-39%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/737728551817965062782874038608.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0955BGR9T?tag=menosdametade-20",
+    "category": "casa",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796506269
+  },
+  {
     "id": 1796506768509,
     "title": "Detergente Para Mamadeira Chupeta E Utensílios De Bebê - Sem Perfume, Hipoalergênico, Remove Gordura E Resíduos De Leite, Produto Natural E Vegano",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796471046
-  },
-  {
-    "id": 1796472366733,
-    "title": "Fone de Ouvido Samsung Galaxy Buds Core",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 399,00",
-    "price": "R$ 185,40",
-    "discount": "-54%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/754115571317964716124925291565.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0FP8T2RDC?tag=menosdametade-20",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796471588
   }
 ];
