@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796494436393,
+    "title": "Headset Gamer Sem Fio HyperX Cloud III Wireless",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 890,90",
+    "price": "R$ 699,37",
+    "discount": "-21%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/565922343617964914555950492139.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0F6NZWPTC?tag=menosdametade-20",
+    "category": "games",
+    "is50off": false,
+    "isTop": false,
+    "verifiedMin": 1,
+    "popularity": 5,
+    "timestamp": 1796491444
+  },
+  {
     "id": 1796493582959,
     "title": "Wap Vaporizador De Roupas Dobrável Wapore Travel Portátil Para Viagens Aquece Em 15seg Tira Mau Cheiro (127, Volts)",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 15,
     "timestamp": 1796461516
-  },
-  {
-    "id": 1796465780359,
-    "title": "Headset Gamer Logitech G335",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 599,90",
-    "price": "R$ 322,10",
-    "discount": "-46%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/608197870317964360784558780269.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B08KKBSDTY?tag=menosdametade-20",
-    "category": "games",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5,
-    "timestamp": 1796436065
   }
 ];
