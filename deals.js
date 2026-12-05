@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796513093533,
+    "title": "365 Hábitos Simples e Poderosos",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 49,90",
+    "price": "R$ 14,10",
+    "discount": "-72%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/945022779517965123992772994464.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/6560950700?tag=menosdametade-20",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796512386
+  },
+  {
     "id": 1796512183605,
     "title": "Kit 9 Pares Meias Puma Invisíveis Algodão Soquete Sapatilha Unissex",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796475376
-  },
-  {
-    "id": 1796475579034,
-    "title": "Caixa de Som Portátil JBL Wind 3 para Bicicleta Bluetooth À Prova d'Água Preta - JBLWIND3BR",
-    "store": "kabum",
-    "storeName": "KaBuM!",
-    "storeColor": "bg-sky-500/10 text-sky-400 border-sky-500/30",
-    "oldPrice": "R$ 494,61",
-    "price": "R$ 268,20",
-    "discount": "-46%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/251204676017964742949924295499.png",
-    "coupon": "MODOFERIAS",
-    "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3142523&clickref=menosdametade&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F947303",
-    "category": "tech",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5,
-    "timestamp": 1796474256
   }
 ];
