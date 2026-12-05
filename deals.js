@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796505336070,
+    "title": "Mouse Gamer Logitech G203 RGB, 6 Botões, 8000 DPI",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 169,90",
+    "price": "R$ 92,68",
+    "discount": "-45%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/858662075717965048322619896557.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B08B459R11?tag=menosdametade-20",
+    "category": "games",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796504827
+  },
+  {
     "id": 1796504099940,
     "title": "Whisky Chivas Regal 12 Anos Blended Escocês - 750 Ml",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 10,
     "timestamp": 1796458685
-  },
-  {
-    "id": 1796471856874,
-    "title": "Caixa de Som Bluetooth Pulse Jump SP618 Portátil IPX6 Preta Extreme Bass",
-    "store": "magalu",
-    "storeName": "Magalu",
-    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
-    "oldPrice": "R$ 442,86",
-    "price": "R$ 249,90",
-    "discount": "-44%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/134125685717964276719728703321.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/caixa-de-som-bluetooth-pulse-jump-sp618-portatil-ipx6-preta-extreme-bass/p/bjbkk5bb64/",
-    "category": "tech",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 10,
-    "timestamp": 1796427638
   }
 ];
