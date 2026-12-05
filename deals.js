@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796471483311,
+    "title": "Rack Organizador Extensível de Bambu - Oikos",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 184,90",
+    "price": "R$ 73,90",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-8262c-mleuhee0jksg8f",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F14481801139&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 24535,
+    "timestamp": 1796420842
+  },
+  {
     "id": 1796470703039,
     "title": "Decisões de Merda 5-30 Jogadores - Jogo de Cartas",
     "store": "amazon",
@@ -818,26 +838,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796429607
-  },
-  {
-    "id": 1796433683870,
-    "title": "Sandália Feminina Lumiss Salto Alto Bloco Tule Flor Bico Quadrado Confortável",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 249,90",
-    "price": "R$ 85,90",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-md0hlzgxna5u13",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F28589500260&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 11386,
-    "timestamp": 1796420842
   },
   {
     "id": 1796432179627,
