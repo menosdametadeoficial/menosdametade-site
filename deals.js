@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796503613505,
+    "title": "Leite em Pó Ninho Integral Sachê 975g",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 53,29",
+    "price": "R$ 42,71",
+    "discount": "-20%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/229446820717964997449135231163.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0CY2W48ZK?tag=menosdametade-20",
+    "category": "outros",
+    "is50off": false,
+    "isTop": false,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796499726
+  },
+  {
     "id": 1796502982298,
     "title": "Andador Cosco Kids Ziggy Rosa",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 30,
     "timestamp": 1796432888
-  },
-  {
-    "id": 1796471856364,
-    "title": "Smartphone Motorola Edge 70 Fusion+ 512GB com Fone",
-    "store": "magalu",
-    "storeName": "Magalu",
-    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
-    "oldPrice": "R$ 4.698,00",
-    "price": "R$ 2.488,00",
-    "discount": "-47%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/549122710717964381737264850393.png",
-    "coupon": "INFLU300",
-    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/magalu/p/239257400/",
-    "category": "tech",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 40,
-    "timestamp": 1796438167
   }
 ];
