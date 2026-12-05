@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796434436675,
+    "title": "Kit Explosão de Azeite de Oliva + Óleo de Umectação | bn.Cachos",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 227,99",
+    "price": "R$ 89,90",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfvfnpbbavb929",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1202663615%2F58200505330&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6413,
+    "timestamp": 1796420842
+  },
+  {
     "id": 1796434094694,
     "title": "Cafeteira 15 xicaras, 110V, Britânia",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796320866
-  },
-  {
-    "id": 1796408612713,
-    "title": "Relógio masculino Invicta Specialty 34097 preto",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 326,15",
-    "price": "R$ 194,73",
-    "discount": "-40%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/826211368117964080058389735427.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B085T72YJX?tag=menosdametade-20",
-    "category": "moda",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796407994
   }
 ];
