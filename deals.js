@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796489154079,
+    "title": "Chiclete Trident X Gamers Acid Berry - Caixa Com 6 Unid De 48,3g",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 83,94",
+    "price": "R$ 47,00",
+    "discount": "-44%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/594038671017964888171289056415.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0DXR1M87B?tag=menosdametade-20",
+    "category": "outros",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796488813
+  },
+  {
     "id": 1796488811457,
     "title": "Smart TV 58 Philco 4K UHD Roku TV HDR10 P58CRA",
     "store": "magalu",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796429649
-  },
-  {
-    "id": 1796431778399,
-    "title": "Smartphone Samsung Galaxy S26 256GB Preto - 5G + Smartwatch Galaxy Watch8 40mm Graf",
-    "store": "magalu",
-    "storeName": "Magalu",
-    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
-    "oldPrice": "R$ 10.498,00",
-    "price": "R$ 4.717,80",
-    "discount": "-55%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/148617388417964264122849548554.png",
-    "coupon": null,
-    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/smartphone-samsung-galaxy-s26-256gb-preto-5g-smartwatch-galaxy-watch8-40mm-grafite/p/239220300/",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 25,
-    "timestamp": 1796426392
   }
 ];
