@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796488154244,
+    "title": "Smartphone Samsung Galaxy S25 256GB 5G + Fone Galaxy Buds Prata",
+    "store": "magalu",
+    "storeName": "Magalu",
+    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
+    "oldPrice": "R$ 9.198,00",
+    "price": "R$ 3.647,40",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/183060061817964877484332283183.png",
+    "coupon": "INFLU300",
+    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/celular-samsung-galaxy-s25-256gb-prata-5g-fone-de-ouvido-bluetooth-samsung-galaxy-buds/p/239287900/",
+    "category": "tech",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796487729
+  },
+  {
     "id": 1796487447928,
     "title": "Detergente Pó Lava Louças 1kg",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 5,
     "timestamp": 1796429349
-  },
-  {
-    "id": 1796430990838,
-    "title": "Placa De Video Rtx 5060 Dual Oc Asus 8GB Gddr7",
-    "store": "kabum",
-    "storeName": "KaBuM!",
-    "storeColor": "bg-sky-500/10 text-sky-400 border-sky-500/30",
-    "oldPrice": "R$ 4.470,58",
-    "price": "R$ 3.239,00",
-    "discount": "-28%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/360918335317964186087767131839.png",
-    "coupon": "ZAFADINHO10",
-    "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3142523&clickref=menosdametade&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1052410%2Fplaca-de-video-rtx-5060-dual-oc-asus-8gb-gddr7-90yv0ps0-m0na00",
-    "category": "tech",
-    "is50off": false,
-    "isTop": false,
-    "verifiedMin": 1,
-    "popularity": 10,
-    "timestamp": 1796418605
   }
 ];
