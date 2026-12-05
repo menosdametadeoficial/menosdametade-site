@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796487058984,
+    "title": "Copo Stanley Quencher Cream 591ml",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 289,00",
+    "price": "R$ 115,82",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/468424427917964841367047580833.jpg",
+    "coupon": "IMPERDIVEL30",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0GT25X4FT?tag=menosdametade-20",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796484131
+  },
+  {
     "id": 1796486150689,
     "title": "Marvel's Wolverine PS5",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796425690
-  },
-  {
-    "id": 1796430989807,
-    "title": "Power Bank I2GO 5000mAh",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 149,90",
-    "price": "R$ 59,00",
-    "discount": "-61%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/687294288417964216806776607045.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0CKJNCZ8P?tag=menosdametade-20",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796421667
   }
 ];
