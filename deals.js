@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796512183605,
+    "title": "Kit 9 Pares Meias Puma Invisíveis Algodão Soquete Sapatilha Unissex",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 99,99",
+    "price": "R$ 62,60",
+    "discount": "-37%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/253165961017965014178597063420.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0BVBDPCRV?tag=menosdametade-20",
+    "category": "moda",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 10,
+    "timestamp": 1796501407
+  },
+  {
     "id": 1796510668309,
     "title": "Base De Carregamento Do Dualsense - Playstation 5",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 5,
     "timestamp": 1796474256
-  },
-  {
-    "id": 1796474771117,
-    "title": "Console Nintendo Switch 32GB + Super Mario Bros Wonder + 3 Meses Online",
-    "store": "magalu",
-    "storeName": "Magalu",
-    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
-    "oldPrice": "R$ 2.699,90",
-    "price": "R$ 2.072,30",
-    "discount": "-23%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/686342202717964335542531020314.png",
-    "coupon": "LU200",
-    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/nintendo-switch-32gb-2-controles-joy-con-com-super-mario-bros-wonder-e-3-meses-de-assinatura-nintendo-switch-online/p/240691700/",
-    "category": "games",
-    "is50off": false,
-    "isTop": false,
-    "verifiedMin": 1,
-    "popularity": 15,
-    "timestamp": 1796433546
   }
 ];
