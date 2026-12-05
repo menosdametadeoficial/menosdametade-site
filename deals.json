@@ -1,5 +1,25 @@
 [
   {
+    "id": 1796475579034,
+    "title": "Caixa de Som Portátil JBL Wind 3 para Bicicleta Bluetooth À Prova d'Água Preta - JBLWIND3BR",
+    "store": "kabum",
+    "storeName": "KaBuM!",
+    "storeColor": "bg-sky-500/10 text-sky-400 border-sky-500/30",
+    "oldPrice": "R$ 494,61",
+    "price": "R$ 268,20",
+    "discount": "-46%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/251204676017964742949924295499.png",
+    "coupon": "MODOFERIAS",
+    "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3142523&clickref=menosdametade&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F947303",
+    "category": "tech",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5,
+    "timestamp": 1796474256
+  },
+  {
     "id": 1796474771117,
     "title": "Console Nintendo Switch 32GB + Super Mario Bros Wonder + 3 Meses Online",
     "store": "magalu",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 5,
     "timestamp": 1796410611
-  },
-  {
-    "id": 1796417995615,
-    "title": "Notebook Gamer Lenovo LOQ Core i5-13450HX 8GB RAM 512GB SSD RTX 3050 83KHS00000",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 6.199,00",
-    "price": "R$ 4.499,00",
-    "discount": "-27%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/275603170717964165844092081162.jpg",
-    "coupon": "25IMPERDIVEL",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GQJM9NJK?tag=menosdametade-20",
-    "category": "games",
-    "is50off": false,
-    "isTop": false,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796416577
   }
 ]
