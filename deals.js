@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796504099940,
+    "title": "Whisky Chivas Regal 12 Anos Blended Escocês - 750 Ml",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 149,90",
+    "price": "R$ 84,99",
+    "discount": "-43%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/725744670417965001723416664227.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B001HUBXJO?tag=menosdametade-20",
+    "category": "outros",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5,
+    "timestamp": 1796500146
+  },
+  {
     "id": 1796503613505,
     "title": "Leite em Pó Ninho Integral Sachê 975g",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 10,
     "timestamp": 1796427638
-  },
-  {
-    "id": 1796471856623,
-    "title": "Smartphone Motorola Edge 70 Fusion+ 512GB Verde - Claro 5G + Fone de Ouvido Motorola Moto Buds 2",
-    "store": "magalu",
-    "storeName": "Magalu",
-    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
-    "oldPrice": "R$ 4.698,00",
-    "price": "R$ 2.488,00",
-    "discount": "-47%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/613047392117964328951330281180.png",
-    "coupon": "INFLU300",
-    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/smartphone-motorola-edge-70-fusion-512gb-verde-claro-5g-fone-de-ouvido-motorola-moto-buds-2/p/239257400/",
-    "category": "tech",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 30,
-    "timestamp": 1796432888
   }
 ];
