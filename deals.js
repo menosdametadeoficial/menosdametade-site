@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796557241148,
+    "title": "Belifou Kit 24 Peças Jogo De Talheres Inox Faqueiro Completo Colher Garfo Faca Para Jantar Cozinha Luxo",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 105,98",
+    "price": "R$ 41,70",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134211-7r98o-m8bovalmy7tdb1",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1224363395%2F19099597031&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 19659,
+    "timestamp": 1796506635
+  },
+  {
     "id": 1796556495899,
     "title": "ANA 1108 Kit 40 unidades Lacos de Bico de pato/Tic tac+ Rabico Com Desenho de Silicone Infantil Acessórios Para Cabelo",
     "store": "shopee",
@@ -758,26 +778,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796519699
-  },
-  {
-    "id": 1796520638540,
-    "title": "Kit 3 Bolsas Necessaires Wahsbag Transparente À Prova d’água",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 80,00",
-    "price": "R$ 26,88",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-7rd3t-lvan28prjoe79b",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418205294%2F19597457134&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 10858,
-    "timestamp": 1796506635
   },
   {
     "id": 1796519774179,
