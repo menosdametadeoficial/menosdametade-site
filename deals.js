@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796556495899,
+    "title": "ANA 1108 Kit 40 unidades Lacos de Bico de pato/Tic tac+ Rabico Com Desenho de Silicone Infantil Acessórios Para Cabelo",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 60,00",
+    "price": "R$ 19,99",
+    "discount": "-67%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820mh-mlf7wbas38xwc8",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418205294%2F20449724096&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 12961,
+    "timestamp": 1796506635
+  },
+  {
     "id": 1796555917449,
     "title": "Tênis ASICS GEL Nagoya St Masculino Preto",
     "store": "magalu",
@@ -838,26 +858,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796518538
-  },
-  {
-    "id": 1796519772436,
-    "title": "3 Palavrinhas- Bíblia Para Crianças |Histórias Do Antigo E Novo Testamento |Editora Ciranda Cultural",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 24,90",
-    "price": "R$ 9,99",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820ly-mty6ovpuscg230",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F217167158%2F22792928964&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 17516,
-    "timestamp": 1796506635
   },
   {
     "id": 1796519238232,
