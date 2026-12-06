@@ -1,26 +1,6 @@
 window.DEALS_LIVE = [
   {
-    "id": 1796598905197,
-    "title": "Body Splash Flor de Cerejeira 200ml Desodorante",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 49,90",
-    "price": "R$ 32,90",
-    "discount": "-34%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/475810025217965951387738084579.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0FSP3LGC5?tag=menosdametade-20",
-    "category": "beleza",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796595127
-  },
-  {
-    "id": 1796598904925,
+    "id": 1796599279730,
     "title": "Refil Para Barbear Gillette Mach3 16 Unidades",
     "store": "amazon",
     "storeName": "Amazon",
@@ -40,7 +20,7 @@ window.DEALS_LIVE = [
     "timestamp": 1796593925
   },
   {
-    "id": 1796598902659,
+    "id": 1796599279181,
     "title": "Samsung Galaxy Watch8 Smartwatch 40mm Bt, Galaxy Ai - Grafite",
     "store": "amazon",
     "storeName": "Amazon",
@@ -56,8 +36,28 @@ window.DEALS_LIVE = [
     "is50off": true,
     "isTop": true,
     "verifiedMin": 1,
-    "popularity": 0,
+    "popularity": 10,
     "timestamp": 1796596926
+  },
+  {
+    "id": 1796598905197,
+    "title": "Body Splash Flor de Cerejeira 200ml Desodorante",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 49,90",
+    "price": "R$ 32,90",
+    "discount": "-34%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/475810025217965951387738084579.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FSP3LGC5?tag=menosdametade-20",
+    "category": "beleza",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796595127
   },
   {
     "id": 1796598231153,
