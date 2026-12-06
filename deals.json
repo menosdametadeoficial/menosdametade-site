@@ -1,6 +1,6 @@
 [
   {
-    "id": 1796600538506,
+    "id": 1796601031190,
     "title": "Refil Para Barbear Gillette Mach3 16 Unidades",
     "store": "amazon",
     "storeName": "Amazon",
@@ -20,7 +20,27 @@
     "timestamp": 1796593925
   },
   {
-    "id": 1796600534983,
+    "id": 1796601026338,
+    "title": "Sandália Papete Infantil Menina Feminino Transparente Aranha Glitter Confortável Promoção juvenil",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 64,90",
+    "price": "R$ 24,90",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134201-820ls-mqyb1fcxy96ufb",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F346271016%2F43622486197&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6472,
+    "timestamp": 1796593608
+  },
+  {
+    "id": 1796601026054,
     "title": "Samsung Galaxy Watch8 Smartwatch 40mm Bt, Galaxy Ai - Grafite",
     "store": "amazon",
     "storeName": "Amazon",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796572016
-  },
-  {
-    "id": 1796572802319,
-    "title": "Dream Cream Mascara de Hidratacao 200g Lola Cosmetics",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 49,90",
-    "price": "R$ 17,01",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/962669280817965696305845800499.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B07GTLKMF5?tag=menosdametade-20",
-    "category": "beleza",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796569627
   }
 ]
