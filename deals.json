@@ -1,5 +1,25 @@
 [
   {
+    "id": 1796576089775,
+    "title": "Café Pilão Torrado e Moído Tradicional Vácuo 250 gramas",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 17,84",
+    "price": "R$ 12,77",
+    "discount": "-28%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/470984228317965728181124834385.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0044BW6U8?tag=menosdametade-20",
+    "category": "outros",
+    "is50off": false,
+    "isTop": false,
+    "verifiedMin": 1,
+    "popularity": 5,
+    "timestamp": 1796572808
+  },
+  {
     "id": 1796575219930,
     "title": "Lavadora de Roupas Midea 16,5kg Cesto Inox 13 Programas de Lavagem Cinza Titânio MA512W165GK-04",
     "store": "magalu",
@@ -18,26 +38,6 @@
     "verifiedMin": 1,
     "popularity": 20,
     "timestamp": 1796568456
-  },
-  {
-    "id": 1796575219689,
-    "title": "Café Pilão Torrado e Moído Tradicional Vácuo 250 gramas",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 17,84",
-    "price": "R$ 12,77",
-    "discount": "-28%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/470984228317965728181124834385.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0044BW6U8?tag=menosdametade-20",
-    "category": "outros",
-    "is50off": false,
-    "isTop": false,
-    "verifiedMin": 1,
-    "popularity": 5,
-    "timestamp": 1796572808
   },
   {
     "id": 1796575219445,
