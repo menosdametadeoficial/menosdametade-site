@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796565076447,
+    "title": "Sabao Liquido Ola Bebe para Roupas Finas e Delicadas 1L",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 30,69",
+    "price": "R$ 16,00",
+    "discount": "-48%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/193372355517965633303360163073.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07G5YTNFG?tag=menosdametade-20",
+    "category": "casa",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796563325
+  },
+  {
     "id": 1796564377474,
     "title": "Bicicleta de Equilíbrio Infantil Sem Pedal Kidino Spider",
     "store": "amazon",
@@ -38,26 +58,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796560927
-  },
-  {
-    "id": 1796564373909,
-    "title": "Ola Bebê Sabão Líquido Para Roupas Finas E Delicadas, 1 L",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 30,69",
-    "price": "R$ 17,99",
-    "discount": "-41%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/826855412317965600994285610210.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B07G5YTNFG?tag=menosdametade-20",
-    "category": "casa",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 10,
-    "timestamp": 1796560091
   },
   {
     "id": 1796564373371,
