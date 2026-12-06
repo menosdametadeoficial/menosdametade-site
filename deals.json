@@ -1,5 +1,25 @@
 [
   {
+    "id": 1796568239857,
+    "title": "Monitor LG UltraGear 25\" 200Hz 1ms 25G523B",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 879,00",
+    "price": "R$ 701,00",
+    "discount": "-20%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/268175962417965668168253981724.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0HB7FQ67Y?tag=menosdametade-20",
+    "category": "tech",
+    "is50off": false,
+    "isTop": false,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796566809
+  },
+  {
     "id": 1796567808031,
     "title": "Dream Cream Máscara De Hidratação 200g , Lola Cosmetics",
     "store": "amazon",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796501828
-  },
-  {
-    "id": 1796502035549,
-    "title": "Lava-louças Electrolux 10 Serviços Inox LS10E 220V",
-    "store": "magalu",
-    "storeName": "Magalu",
-    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
-    "oldPrice": "R$ 3.099,00",
-    "price": "R$ 2.600,98",
-    "discount": "-16%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/123202743217965018341239340014.png",
-    "coupon": "INFLU300",
-    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/lava-loucas-electrolux-10-servicos-com-funcao-higienizar-ls10e-inox/p/240157600/",
-    "category": "casa",
-    "is50off": false,
-    "isTop": false,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796501825
   }
 ]
