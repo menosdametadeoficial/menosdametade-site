@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796554282508,
+    "title": "Lovito Blusa Feminina Manga Comprida Assimétrica TSNS56BX321",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 71,90",
+    "price": "R$ 25,90",
+    "discount": "-64%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m2-mqnn35cz8s8zf8",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1632995122%2F48502047365&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5143,
+    "timestamp": 1796506635
+  },
+  {
     "id": 1796553883825,
     "title": "Vestido Longo Curve Curvy Plus size moda evangélica com fenda estampado e liso do 44 ao 58 Casual",
     "store": "shopee",
@@ -1018,26 +1038,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796514938
-  },
-  {
-    "id": 1796517438155,
-    "title": "Torneira Cozinha Gourmet Bancada Luxo Escovado Aço Inox Com Saída De Filtro Yesop",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 599,00",
-    "price": "R$ 194,00",
-    "discount": "-68%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820l6-mos18wkyjev94f",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F464586953%2F20999233828&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 12448,
-    "timestamp": 1796506635
   },
   {
     "id": 1796516746984,
