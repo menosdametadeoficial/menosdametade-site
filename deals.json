@@ -1,5 +1,25 @@
 [
   {
+    "id": 1796568756789,
+    "title": "Smartphone Motorola Moto g86 512GB 5G 12GB +12GB RAM Boost Inteligente Verde Escuro 67\" Câm Dupla + Selfie 32MP",
+    "store": "magalu",
+    "storeName": "Magalu",
+    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
+    "oldPrice": "R$ 2.999,00",
+    "price": "R$ 1.869,10",
+    "discount": "-38%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/305608903917965681475339280196.png",
+    "coupon": "LU200",
+    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/smartphone-motorola-moto-g86-512gb-5g-12gb-12gb-ram-boost-inteligente-verde-escuro-67-cam-dupla-selfie-32mp/p/240979700/",
+    "category": "tech",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796568096
+  },
+  {
     "id": 1796568239857,
     "title": "Monitor LG UltraGear 25\" 200Hz 1ms 25G523B",
     "store": "amazon",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 20,
     "timestamp": 1796501473
-  },
-  {
-    "id": 1796502981491,
-    "title": "Fone De Ouvido Bluetooth Xiaomi Redmi Buds 6 Play",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 159,99",
-    "price": "R$ 88,35",
-    "discount": "-45%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/918167180117965018389844212748.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DXS78MFF?tag=menosdametade-20",
-    "category": "tech",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796501828
   }
 ]
