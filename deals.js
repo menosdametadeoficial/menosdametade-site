@@ -1,6 +1,26 @@
 window.DEALS_LIVE = [
   {
-    "id": 1796580787109,
+    "id": 1796581322558,
+    "title": "Bundle Nintendo Switch 2 + EA Sports FC 27",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 4.699,90",
+    "price": "R$ 3.799,00",
+    "discount": "-19%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/747163464517965794148639876849.jpg",
+    "coupon": "GAMES15OFF",
+    "affiliateUrl": "https://www.amazon.com.br/clp/B0HKYBZRN1?lv=shuf&social_share=cm_sw_r_apin_dp_2YEC1R48SZJKRDP64ZTX&channelId=704&tag=menosdametade-20",
+    "category": "games",
+    "is50off": false,
+    "isTop": false,
+    "verifiedMin": 1,
+    "popularity": 10,
+    "timestamp": 1796579390
+  },
+  {
+    "id": 1796581322272,
     "title": "Jogo Final Fantasy Resonance - PS5 - Mídia Física",
     "store": "amazon",
     "storeName": "Amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796518753
-  },
-  {
-    "id": 1796519237430,
-    "title": "Torradeira tostador Electrolux 7 niveis de tostagem desligamento automatico suporte removivel paes bandeja coletora miga",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 729,90",
-    "price": "R$ 303,90",
-    "discount": "-58%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/764917708117965186907704616386.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B09SVRWP6V?tag=menosdametade-20",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796518674
   }
 ];
