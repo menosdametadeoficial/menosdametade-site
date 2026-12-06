@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796569499257,
+    "title": "Jack Daniel's Tennessee Fire 700ml",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 144,90",
+    "price": "R$ 79,89",
+    "discount": "-45%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/834879852717965685554107355261.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07F8JQYLL?tag=menosdametade-20",
+    "category": "outros",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796568546
+  },
+  {
     "id": 1796568756789,
     "title": "Smartphone Motorola Moto g86 512GB 5G 12GB +12GB RAM Boost Inteligente Verde Escuro 67\" Câm Dupla + Selfie 32MP",
     "store": "magalu",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 5,
     "timestamp": 1796494627
-  },
-  {
-    "id": 1796502981789,
-    "title": "Smartphone Samsung Galaxy S25 Ultra 5g, 256gb, 12gb Ram, Câmera Quádrupla De 200+50+10+50, Tela Grande De 6.9\", Titânio Preto",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 5.973,24",
-    "price": "R$ 4.305,59",
-    "discount": "-28%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/487972041517965014809165069398.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DSYJCY45?tag=menosdametade-20",
-    "category": "tech",
-    "is50off": false,
-    "isTop": false,
-    "verifiedMin": 1,
-    "popularity": 20,
-    "timestamp": 1796501473
   }
 ];
