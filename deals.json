@@ -1,5 +1,25 @@
 [
   {
+    "id": 1796577455936,
+    "title": "Chuteira Topper Letra Iv Scty PretoAzulPink,37",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 359,99",
+    "price": "R$ 143,14",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/645355752917965770787664893700.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FFDSZXN7?tag=menosdametade-20",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796577022
+  },
+  {
     "id": 1796576988772,
     "title": "Café Pilão Torrado e Moído Tradicional Vácuo 250 gramas",
     "store": "amazon",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796509808
-  },
-  {
-    "id": 1796510091374,
-    "title": "Gabinete Gamer Redragon Eternal, Preto, Sem Fans, CA-612B",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 492,48",
-    "price": "R$ 411,00",
-    "discount": "-17%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/849685010417965092757450041697.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GJ75XWN6?tag=menosdametade-20",
-    "category": "games",
-    "is50off": false,
-    "isTop": false,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796509267
   }
 ]
