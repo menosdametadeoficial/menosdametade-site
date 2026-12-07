@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796642948207,
+    "title": "Noites Brancas",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 19,90",
+    "price": "R$ 8,51",
+    "discount": "-57%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/896362263317966425324206623130.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/6550970288?tag=menosdametade-20",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796642524
+  },
+  {
     "id": 1796642431162,
     "title": "Omo Sabão Líquido Lavagem Perfeita 5L",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796584992
-  },
-  {
-    "id": 1796584461336,
-    "title": "soundcore Liberty 5 da Anker Fone de Ouvido Bluetooth Sem Fio ANC 3.0 60H | Dolby Audio 6 Microfones IA com Cancelame",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 587,78",
-    "price": "R$ 399,20",
-    "discount": "-32%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/651615817317965838041387152290.jpg",
-    "coupon": "15OFF",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DT4F2NM9?tag=menosdametade-20",
-    "category": "tech",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5,
-    "timestamp": 1796583767
   }
 ];
