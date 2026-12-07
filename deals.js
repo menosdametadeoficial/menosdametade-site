@@ -1,6 +1,6 @@
 window.DEALS_LIVE = [
   {
-    "id": 1796603089247,
+    "id": 1796603739260,
     "title": "Refil Para Barbear Gillette Mach3 16 Unidades",
     "store": "amazon",
     "storeName": "Amazon",
@@ -20,7 +20,7 @@ window.DEALS_LIVE = [
     "timestamp": 1796593925
   },
   {
-    "id": 1796603088407,
+    "id": 1796603737159,
     "title": "Coleção Uncharted Drake PS4",
     "store": "amazon",
     "storeName": "Amazon",
@@ -38,6 +38,46 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 10,
     "timestamp": 1796595245
+  },
+  {
+    "id": 1796603736646,
+    "title": "Andador Bicicleta De Equilibro Sem Pedal Infantil Bebê Neném",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 169,90",
+    "price": "R$ 67,70",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg7v1scmwzyfee",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F405000440%2F12090129097&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 9579,
+    "timestamp": 1796593608
+  },
+  {
+    "id": 1796603734712,
+    "title": "Samsung Galaxy Watch8 Smartwatch 40mm Bt, Galaxy Ai - Grafite",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 2.399,00",
+    "price": "R$ 899,11",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/802442056217965969366847563916.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FDX5NC1G?tag=menosdametade-20",
+    "category": "tech",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 15,
+    "timestamp": 1796596926
   },
   {
     "id": 1796603087891,
@@ -58,26 +98,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 6009,
     "timestamp": 1796593608
-  },
-  {
-    "id": 1796603085801,
-    "title": "Samsung Galaxy Watch8 Smartwatch 40mm Bt, Galaxy Ai - Grafite",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 2.399,00",
-    "price": "R$ 899,11",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/802442056217965969366847563916.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0FDX5NC1G?tag=menosdametade-20",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 15,
-    "timestamp": 1796596926
   },
   {
     "id": 1796602494067,
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 5,
     "timestamp": 1796572808
-  },
-  {
-    "id": 1796576987011,
-    "title": "Scooter ElétricaQuadriciclo Elétrico modelo LB Light - Dellamed",
-    "store": "magalu",
-    "storeName": "Magalu",
-    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
-    "oldPrice": "R$ 10.000,00",
-    "price": "R$ 3.990,00",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/842824818317965764726457670954.png",
-    "coupon": null,
-    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/scooter-eletrica-quadriciclo-eletrico-modelo-lb-light-dellamed/p/bb9bf888ak/",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796576444
   }
 ];
