@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796641003006,
+    "title": "Sandalia Infantil Menina Feminina Sereia Club Happy",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 129,90",
+    "price": "R$ 49,37",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lo-mrq905k4y8lj9a",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F499950777%2F28193297102&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 10498,
+    "timestamp": 1796593608
+  },
+  {
     "id": 1796640483642,
     "title": "Conjunto De 4 Facas De Cozinha",
     "store": "amazon",
@@ -937,26 +957,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 15433,
-    "timestamp": 1796593608
-  },
-  {
-    "id": 1796603736646,
-    "title": "Andador Bicicleta De Equilibro Sem Pedal Infantil Bebê Neném",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 169,90",
-    "price": "R$ 67,70",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mg7v1scmwzyfee",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F405000440%2F12090129097&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 9579,
     "timestamp": 1796593608
   },
   {
