@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796639021814,
+    "title": "[OFFICIAL] Skin1004 Madagascar Centella Boosting Shot Ampoule 30ml 4types",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 338,00",
+    "price": "R$ 107,83",
+    "discount": "-68%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-823oz-mp8skoxnur5u6a",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F41808134324&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 10448,
+    "timestamp": 1796593608
+  },
+  {
     "id": 1796638504745,
     "title": "Flash Limp MOP7800 - Mop Spray com Dispenser de 400 ml (Borrifa Limpa e Seca) Verde",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 20,
     "timestamp": 1796473910
-  },
-  {
-    "id": 1796582587095,
-    "title": "Fone de Ouvido JBL Tune 530BT On-Ear Bluetooth Azul - JBLT530BTBLUBR",
-    "store": "kabum",
-    "storeName": "KaBuM!",
-    "storeColor": "bg-sky-500/10 text-sky-400 border-sky-500/30",
-    "oldPrice": "R$ 399,99",
-    "price": "R$ 164,84",
-    "discount": "-59%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/748418557617964745319731157368.png",
-    "coupon": "MODOFERIAS",
-    "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3142523&clickref=menosdametade&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1004898",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 15,
-    "timestamp": 1796474502
   }
 ];
