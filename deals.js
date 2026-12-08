@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796740090958,
+    "title": "JBL Tune Flex 2 Fone de Ouvido TWS Bluetooth sem Fio Preto | Até 48h de Bateria JBL Pure Bass ANC Adaptativo Smart A",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 599,00",
+    "price": "R$ 304,71",
+    "discount": "-49%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/580444391017967393691737522235.jpg",
+    "coupon": "PRIMENATAL25",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0DK3TBCRD?tag=menosdametade-20",
+    "category": "tech",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796739315
+  },
+  {
     "id": 1796739488882,
     "title": "Andador Cosco Kids Ziggy Rosa",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796690586
-  },
-  {
-    "id": 1796691905234,
-    "title": "Estante Metal 4 Andares Preto - ACASA",
-    "store": "magalu",
-    "storeName": "Magalu",
-    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
-    "oldPrice": "R$ 229,90",
-    "price": "R$ 102,91",
-    "discount": "-55%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/775464123617966912655837397458.png",
-    "coupon": "PAYDAYCASA50",
-    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/estante-metal-4-andares-preto-acasa/p/ej510eb2f8/",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796691247
   }
 ];
