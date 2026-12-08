@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796729303170,
+    "title": "MODUS Garrafa Térmica 1 Litro Esportiva De Aço Inoxidável Com Isolamento A Vácuo com Base Emborrachada",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 179,98",
+    "price": "R$ 69,99",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lx-mlbr1u458op30d",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F534109767%2F41578987568&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 13515,
+    "timestamp": 1796679442
+  },
+  {
     "id": 1796728966594,
     "title": "Stitch Boneco De Feltro",
     "store": "amazon",
@@ -1418,26 +1438,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796691247
-  },
-  {
-    "id": 1796691903836,
-    "title": "Brastoy Blocos Montar Magnético Construção Brinquedo Para Presentes Das Crianças 120Pcs",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 499,00",
-    "price": "R$ 168,85",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lpeujdsyxwet16",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F497594085%2F3081637614&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 7921,
-    "timestamp": 1796679442
   },
   {
     "id": 1796690969310,
