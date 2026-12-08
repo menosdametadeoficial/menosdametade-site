@@ -1,5 +1,25 @@
 [
   {
+    "id": 1796764741872,
+    "title": "Uncharted: Coleção Legado dos Ladrões - PS5",
+    "store": "magalu",
+    "storeName": "Magalu",
+    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
+    "oldPrice": "R$ 249,90",
+    "price": "R$ 89,00",
+    "discount": "-64%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/422168214517967643501855694470.png",
+    "coupon": null,
+    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/uncharted-colecao-legado-dos-ladroes-para-ps5-naughty-dog/p/234132600/",
+    "category": "games",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796764329
+  },
+  {
     "id": 1796764223326,
     "title": "Ventilador De Parede Oscilante New 50cm Preto 220v Ventisol",
     "store": "amazon",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796739426
-  },
-  {
-    "id": 1796740749845,
-    "title": "Kit Lavagem Automotiva Completa Vonixx Cera Automotiva Carnauba Tok Final V-floc Revitalizador De Plasticos Intense Sintra Fast Pinceis Espuma Yamase",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 165,87",
-    "price": "R$ 107,92",
-    "discount": "-35%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/540848451417967391565588026101.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0GKW5SW3C?tag=menosdametade-20",
-    "category": "outros",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796739140
   }
 ]
