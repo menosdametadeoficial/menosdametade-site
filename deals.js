@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796814678783,
+    "title": "Bumbum Cream Suave 200g Tratamento Celulite Estrias Flacidez Beleza Brasileira",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 186,90",
+    "price": "R$ 68,99",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mchsqfp4wdgy63",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F500017527%2F19297972596&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6257,
+    "timestamp": 1796765908
+  },
+  {
     "id": 1796813775142,
     "title": "Smart TV 43\" LG 4K Ultra HD Nano LED AI NU850 43NU850BPSA WebOS 26 2026",
     "store": "magalu",
@@ -1198,26 +1218,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 10,
     "timestamp": 1796682442
-  },
-  {
-    "id": 1796775121186,
-    "title": "Hidratante Labial Carmed Coca-Cola Vermelho 10g",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 39,44",
-    "price": "R$ 11,99",
-    "discount": "-70%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-824i4-mfbbez2bv2894b",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1045085918%2F23194451721&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "beleza",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 6326,
-    "timestamp": 1796765908
   },
   {
     "id": 1796774562608,
