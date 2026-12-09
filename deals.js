@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796824796912,
+    "title": "Vinho Tinto Uruguaio Pueblo Del Sol Tannat",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 38,80",
+    "price": "R$ 22,79",
+    "discount": "-41%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/123873710517968162949624635553.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B00AOTD7ZW?tag=menosdametade-20",
+    "category": "outros",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5,
+    "timestamp": 1796816282
+  },
+  {
     "id": 1796824084522,
     "title": "Placa-Mãe GIGABYTE B840M H 1.0 Soquete AM5 Chipset AMD B840 | Para Processadores AMD",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 10,
     "timestamp": 1796757563
-  },
-  {
-    "id": 1796771810458,
-    "title": "Jogo SAROS Edição Standard, para PS5 - 1000048816",
-    "store": "kabum",
-    "storeName": "KaBuM!",
-    "storeColor": "bg-sky-500/10 text-sky-400 border-sky-500/30",
-    "oldPrice": "R$ 339,68",
-    "price": "R$ 102,00",
-    "discount": "-70%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/422086523217967571333752661241.png",
-    "coupon": "JOGONAMAO",
-    "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3142523&clickref=menosdametade&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F989588%2Fjogo-saros-edicao-standard-para-ps5-1000048816",
-    "category": "games",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 60,
-    "timestamp": 1796757128
   }
 ];
