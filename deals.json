@@ -1,5 +1,25 @@
 [
   {
+    "id": 1796899331630,
+    "title": "A Metamorfose - Franz Kafka | Luxo Capa Dura",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 59,90",
+    "price": "R$ 22,90",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m9-mpaqneg16c5f16",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F43030231720&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6330,
+    "timestamp": 1796852818
+  },
+  {
     "id": 1796898961455,
     "title": "GOKOCO Secador de Cabelo de Alta Velocidade Secador de Cabelo Profissional 1500W Alta Velocida de 2Minutos Secagem Rápid",
     "store": "shopee",
@@ -1058,26 +1078,6 @@
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796857145
-  },
-  {
-    "id": 1796861253211,
-    "title": "Kit Cobre Leito Colcha Paris 300 fios Dupla Face Porta Travesseiro Aba Americana King Queen Casal",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 329,90",
-    "price": "R$ 128,90",
-    "discount": "-61%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820m0-mooa0aas7jt1e8",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F816024645%2F27741651188&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 22023,
-    "timestamp": 1796852818
   },
   {
     "id": 1796860766703,
