@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796934564644,
+    "title": "Smartphone Motorola G86 256GB Grafite",
+    "store": "magalu",
+    "storeName": "Magalu",
+    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
+    "oldPrice": "R$ 3.247,90",
+    "price": "R$ 1.688,20",
+    "discount": "-48%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/490541095617968639345396429717.png",
+    "coupon": "INFLU200",
+    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/smartphone-motorola-g86-256gb-grafite-5g-fone-de-ouvido-bluetooth-motorola-moto-buds-2/p/239259200/",
+    "category": "tech",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 70,
+    "timestamp": 1796863896
+  },
+  {
     "id": 1796934063606,
     "title": "L’oréal Professionnel | Vitamino Color Shampoo Refil | Com Resveratrol Para Cabelos Coloridos | Serie Expert",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796906531
-  },
-  {
-    "id": 1796908379682,
-    "title": "Smart TV LG UHD AI UA75 55 polegadas HDR10 Pro Processador 7 AI Ger 8 webOS 25",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 2.999,00",
-    "price": "R$ 2.349,00",
-    "discount": "-22%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/559230646817969075118667546672.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0F8KQ2QXV?tag=menosdametade-20",
-    "category": "tech",
-    "is50off": false,
-    "isTop": false,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796907472
   }
 ];
