@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796926257531,
+    "title": "Cetaphil Creme Hidratante",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 104,90",
+    "price": "R$ 78,88",
+    "discount": "-25%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/346549099317969244166642941707.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B079VXJK79?tag=menosdametade-20",
+    "category": "beleza",
+    "is50off": false,
+    "isTop": false,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796924408
+  },
+  {
     "id": 1796925917020,
     "title": "Granado Repelente Longa Duração, 110ml",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 11075,
     "timestamp": 1796852818
-  },
-  {
-    "id": 1796902195396,
-    "title": "Monitor Aoc 21\" 22b30hm23 Fhd, 120hz, 1ms, Preto",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 393,00",
-    "price": "R$ 323,00",
-    "discount": "-18%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/775886659817968966914148401677.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0FH5MQ6L5?tag=menosdametade-20",
-    "category": "tech",
-    "is50off": false,
-    "isTop": false,
-    "verifiedMin": 1,
-    "popularity": 5,
-    "timestamp": 1796896687
   }
 ];
