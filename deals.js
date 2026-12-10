@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796900155440,
+    "title": "Sandália Feminina Lumiss Rasteira Chinelo Confortável Bico Redondo Fivela Dourada",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 144,90",
+    "price": "R$ 48,90",
+    "discount": "-66%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf05iszpq5mu27",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F40920813131&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 15454,
+    "timestamp": 1796852818
+  },
+  {
     "id": 1796899734938,
     "title": "Câmera DJI Osmo Action 6 Standard BR",
     "store": "amazon",
@@ -978,26 +998,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796861765
-  },
-  {
-    "id": 1796862662419,
-    "title": "[OFFICIAL] COSRX Low pH Good Morning Gel Cleanser 50ml / 150ml",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 100,00",
-    "price": "R$ 35,00",
-    "discount": "-65%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-825aa-mwfaekp6pz4fad",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F15300612795&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 19106,
-    "timestamp": 1796852818
   },
   {
     "id": 1796861811322,
