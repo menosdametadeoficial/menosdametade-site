@@ -1,5 +1,25 @@
 [
   {
+    "id": 1796943280790,
+    "title": "Cadeira de Escritório Almirante C600 Mesh Reclinável",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 349,99",
+    "price": "R$ 284,99",
+    "discount": "-19%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/699754342617969405674548191410.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0HB5W4CXT?tag=menosdametade-20",
+    "category": "outros",
+    "is50off": false,
+    "isTop": false,
+    "verifiedMin": 1,
+    "popularity": 5,
+    "timestamp": 1796940547
+  },
+  {
     "id": 1796942694393,
     "title": "Smart TV 65\" LG 4K UHD QNED Mini LED AI QNED70 65QNED70BSA WebOS 26 2026, 65\"",
     "store": "magalu",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796913793
-  },
-  {
-    "id": 1796918155435,
-    "title": "Vonder, Fresa Com Dentes De Metal Duro, Reta, Para Acabamento",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 21,76",
-    "price": "R$ 7,00",
-    "discount": "-68%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/690081711917969168663037319529.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B079K5X79D?tag=menosdametade-20",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5,
-    "timestamp": 1796916850
   }
 ]
