@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1796931308363,
+    "title": "Placa Mãe MSI A520M-A PRO",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 499,00",
+    "price": "R$ 299,00",
+    "discount": "-40%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/290727731317969301707527503497.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B08HHMCCXV?tag=menosdametade-20",
+    "category": "tech",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1796930165
+  },
+  {
     "id": 1796930451979,
     "title": "Isdin protetor solar facial fusion water 5 stars",
     "store": "amazon",
@@ -1838,26 +1858,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796908079
-  },
-  {
-    "id": 1796911182535,
-    "title": "Placa Mãe Msi A520m-a Pro (Am42Xddr4HdmiDvi-DM.2Usb 3.2)",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 499,00",
-    "price": "R$ 316,00",
-    "discount": "-37%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/190269442617969080965538060805.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B08HHMCCXV?tag=menosdametade-20",
-    "category": "tech",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796908074
   },
   {
     "id": 1796911182225,
