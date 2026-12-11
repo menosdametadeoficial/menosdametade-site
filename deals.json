@@ -1,5 +1,25 @@
 [
   {
+    "id": 1797009823455,
+    "title": "Headset Gamer Fortrek PRO H2 com LED",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 186,00",
+    "price": "R$ 70,00",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/423135905817970084138544713125.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07FJPLFKM?tag=menosdametade-20",
+    "category": "games",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1797008405
+  },
+  {
     "id": 1797009124157,
     "title": "Ar-condicionado Split Inverter Ii 24000 Btus Elgin Eco Com Wi-fi Integrado High Wall Quente E Frio Hjqi24c2wchjqe24c2cc 220v",
     "store": "amazon",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 60,
     "timestamp": 1796968403
-  },
-  {
-    "id": 1796984808869,
-    "title": "Água Sanitária Ypê 5 Litros",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 19,27",
-    "price": "R$ 12,78",
-    "discount": "-34%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/193341408417969807497828745764.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B07HZNJJCD?tag=menosdametade-20",
-    "category": "outros",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5,
-    "timestamp": 1796980744
   }
 ]
