@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797010674761,
+    "title": "Dove Desodorante Antitranspirante Aerossol 250ml",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 25,99",
+    "price": "R$ 16,23",
+    "discount": "-38%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/917781949517970093829289444355.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B09K2H94YB?tag=menosdametade-20",
+    "category": "beleza",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1797009367
+  },
+  {
     "id": 1797009823455,
     "title": "Headset Gamer Fortrek PRO H2 com LED",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 15,
     "timestamp": 1796950285
-  },
-  {
-    "id": 1796984810323,
-    "title": "Anker Nano Power Bank 10000mAh 30W",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 299,00",
-    "price": "R$ 236,55",
-    "discount": "-21%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/669823971017969684569767207355.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0C9CJKCH3?tag=menosdametade-20",
-    "category": "tech",
-    "is50off": false,
-    "isTop": false,
-    "verifiedMin": 1,
-    "popularity": 60,
-    "timestamp": 1796968403
   }
 ];
