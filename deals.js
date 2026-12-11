@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797003391454,
+    "title": "Kit 4 Potes de Vidro Hermético C/ Tampa de Bambu 200ml Oikos",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 163,90",
+    "price": "R$ 58,90",
+    "discount": "-64%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-8260n-mlenen8rl0cj12",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F19700829772&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 10340,
+    "timestamp": 1796939199
+  },
+  {
     "id": 1797002630447,
     "title": "Headset Gamer Sem Fio Redragon Zeus Pro Preto H510-PRO",
     "store": "amazon",
@@ -1158,26 +1178,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796992754
-  },
-  {
-    "id": 1796993469243,
-    "title": "Sapato Feminino Scarpin Lumiss Salto Alto Fino Sandália Confortável Moda Social Bico Fino",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 175,90",
-    "price": "R$ 69,90",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lt5qauwmha9r52",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F22292930352&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5657,
-    "timestamp": 1796939199
   },
   {
     "id": 1796992944325,
