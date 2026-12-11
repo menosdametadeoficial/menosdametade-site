@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797005646631,
+    "title": "Mesa Digitalizadora One By Wacom CTL672 Média Preto e Vermelho",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 344,51",
+    "price": "R$ 196,14",
+    "discount": "-43%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/650271056617970020013010344764.jpg",
+    "coupon": "CASANATAL40",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07XW9WW98?tag=menosdametade-20",
+    "category": "casa",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1797004572
+  },
+  {
     "id": 1797004995128,
     "title": "Gel De Limpeza Facial Effaclar Concentrado 300g La Roche Posay",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796942109
-  },
-  {
-    "id": 1796952807212,
-    "title": "A ascensão do Ronin",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 160,42",
-    "price": "R$ 100,08",
-    "discount": "-38%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/749007905917969509332575382228.jpg",
-    "coupon": "GAMEAWARDS20",
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0CPTCXV53?tag=menosdametade-20",
-    "category": "outros",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796950929
   }
 ];
