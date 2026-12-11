@@ -1,6 +1,6 @@
 [
   {
-    "id": 1797021992228,
+    "id": 1797022479864,
     "title": "Smart TV 50\" Philco QLED UHD Roku P50CRA",
     "store": "magalu",
     "storeName": "Magalu",
@@ -18,6 +18,26 @@
     "verifiedMin": 1,
     "popularity": 5,
     "timestamp": 1797004901
+  },
+  {
+    "id": 1797022479254,
+    "title": "Café Tradicional Bom Jesus, 500g",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 59,61",
+    "price": "R$ 16,06",
+    "discount": "-73%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/497976371817970215057491113810.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0846JMYM8?tag=menosdametade-20",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1797021487
   },
   {
     "id": 1797021991580,
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796993775
-  },
-  {
-    "id": 1796995229790,
-    "title": "Kit Cetaphil 2 Cremes Hidratantes Pele Seca",
-    "store": "magalu",
-    "storeName": "Magalu",
-    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
-    "oldPrice": "R$ 161,31",
-    "price": "R$ 96,81",
-    "discount": "-40%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/138651885917969926525356000900.png",
-    "coupon": "CUPOMCREME30",
-    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/cetaphil-kit-com-dois-cremes-hidratantes-pele-extremamente-seca-e-sensivel/p/ffj4dd82k0/",
-    "category": "outros",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 15,
-    "timestamp": 1796992624
   }
 ]
