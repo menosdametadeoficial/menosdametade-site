@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797029892291,
+    "title": "Toshiba Smart Tv Qled Fhd 50\" Polegadas 50v45ss Com Processador Hg Inteligência Toshiba Ai E Áudio Potente Multicanal",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 2.299,00",
+    "price": "R$ 1.790,10",
+    "discount": "-22%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/536559865017970286371743257814.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0HCRDWF9C?tag=menosdametade-20",
+    "category": "tech",
+    "is50off": false,
+    "isTop": false,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1797028626
+  },
+  {
     "id": 1797029251518,
     "title": "Dewar's Whisky 25 anos 750ml",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1796999349
-  },
-  {
-    "id": 1797001007297,
-    "title": "Fonte Gamer Rise Mode Elektra 650W Bronze Pfc Ativo Branco Rm Psu Elk 650 W",
-    "store": "kabum",
-    "storeName": "KaBuM!",
-    "storeColor": "bg-sky-500/10 text-sky-400 border-sky-500/30",
-    "oldPrice": "R$ 404,69",
-    "price": "R$ 237,00",
-    "discount": "-41%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/215020651617969963601844623912.png",
-    "coupon": null,
-    "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3142523&clickref=menosdametade&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F723224%2Ffonte-gamer-rise-mode-elektra-650w-bronze-pfc-ativo-branco-rm-psu-elk-650-w",
-    "category": "games",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1796996351
   }
 ];
