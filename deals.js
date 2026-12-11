@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797011555866,
+    "title": "Aperitivo Aperol 750ml",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 71,39",
+    "price": "R$ 49,99",
+    "discount": "-30%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/938014762617970105125642426228.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07HM62BR7?tag=menosdametade-20",
+    "category": "outros",
+    "is50off": false,
+    "isTop": false,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1797010507
+  },
+  {
     "id": 1797011198830,
     "title": "Enxaguante Bucal Listerine, Menta Suave, Sem Álcool, 250ml",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 5,
     "timestamp": 1796951470
-  },
-  {
-    "id": 1796985345519,
-    "title": "Apple iPhone 17 Pro 256GB Prateado 63\" 48MP iOS 5G",
-    "store": "magalu",
-    "storeName": "Magalu",
-    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
-    "oldPrice": "R$ 12.648,90",
-    "price": "R$ 8.859,10",
-    "discount": "-30%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/635552547817969512314397218153.png",
-    "coupon": "IPHONE500",
-    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/apple-iphone-17-pro-256gb-prateado-63-48mp-ios-5g/p/240588800/",
-    "category": "tech",
-    "is50off": false,
-    "isTop": false,
-    "verifiedMin": 1,
-    "popularity": 25,
-    "timestamp": 1796951179
   }
 ];
