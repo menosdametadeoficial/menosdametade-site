@@ -1,5 +1,25 @@
 [
   {
+    "id": 1797082722504,
+    "title": "JBL Tune 530BT Fone Bluetooth Over-Ear Sem Fio Branco",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 199,00",
+    "price": "R$ 169,00",
+    "discount": "-15%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/989709187317970819794526153285.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0GM1GYWR1?tag=menosdametade-20",
+    "category": "tech",
+    "is50off": false,
+    "isTop": false,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1797081928
+  },
+  {
     "id": 1797082024441,
     "title": "Smartwatch Samsung Galaxy Fit 3 Grafite 40mm",
     "store": "shopee",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 30,
     "timestamp": 1796940130
-  },
-  {
-    "id": 1797027299680,
-    "title": "Forno de Embutir Elétrico Philco 46 Litros Timer Dourar Assar Grelhar",
-    "store": "magalu",
-    "storeName": "Magalu",
-    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
-    "oldPrice": "R$ 1.699,90",
-    "price": "R$ 999,98",
-    "discount": "-41%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/847147962917969047415837465141.png",
-    "coupon": null,
-    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/forno-de-embutir-eletrico-philco-46-litros-timer-dourar-assar-grelhar/p/accacdf3c9/",
-    "category": "casa",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 20,
-    "timestamp": 1796904705
   }
 ]
