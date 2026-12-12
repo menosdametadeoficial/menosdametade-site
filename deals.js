@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797091962480,
+    "title": "Electrolux Máquina de Lavar Electrolux 14,5kg Preta Efficient Cesto Inox, Jet&Clean e Filtro Fiapos (LEP15) 220V",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 2.499,00",
+    "price": "R$ 1.892,84",
+    "discount": "-24%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/465532565817970899786564544311.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0FCYWT6BJ?tag=menosdametade-20",
+    "category": "casa",
+    "is50off": false,
+    "isTop": false,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1797089954
+  },
+  {
     "id": 1797091622542,
     "title": "Smartwatch HD 1,28 com 2 Pulseiras",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1797035878
-  },
-  {
-    "id": 1797037205205,
-    "title": "Esteira Mecânica de Caminhada Self Machine com Display Mile Fitness Ergometrica Academia Equilíbrio Constância Branca",
-    "store": "magalu",
-    "storeName": "Magalu",
-    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
-    "oldPrice": "R$ 1.999,90",
-    "price": "R$ 494,91",
-    "discount": "-75%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/645356859117970361932295491998.png",
-    "coupon": "PEGA5",
-    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/esteira-mecanica-de-caminhada-self-machine-com-display-mile-fitness-ergometrica-academia-equilibrio-constancia-branca-evolux/p/adcf5ef301/",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1797036167
   }
 ];
