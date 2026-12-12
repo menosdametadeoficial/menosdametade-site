@@ -1,5 +1,25 @@
 [
   {
+    "id": 1797106895264,
+    "title": "Monitor Samsung 32\" FHD,75 Hz,Freesync HDMI DP,Preto S3",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 1.300,00",
+    "price": "R$ 876,46",
+    "discount": "-33%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/190746740917971064585208679870.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0F1DJCTFY?tag=menosdametade-20",
+    "category": "tech",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1797106447
+  },
+  {
     "id": 1797106528006,
     "title": "Colgate Natural Extracts Carvão Ativado Creme Dental, 90g, 4 Unid",
     "store": "amazon",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 10,
     "timestamp": 1797071346
-  },
-  {
-    "id": 1797078108756,
-    "title": "Cafeteira Nescafé Dolce Gusto NEO Café Espresso Preta NEOP 110V",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 714,99",
-    "price": "R$ 482,89",
-    "discount": "-32%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/313975580117970771656461156402.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0BS4LQ1X4?tag=menosdametade-20",
-    "category": "casa",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1797077115
   }
 ]
