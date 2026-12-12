@@ -1,5 +1,25 @@
 [
   {
+    "id": 1797093395972,
+    "title": "Fralda Personal Baby Total Protect Pants XG 40 Unidades",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 69,42",
+    "price": "R$ 46,93",
+    "discount": "-32%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/112543252117970922056602153247.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0BTTLGRFH?tag=menosdametade-20",
+    "category": "outros",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1797092166
+  },
+  {
     "id": 1797091962480,
     "title": "Electrolux Máquina de Lavar Electrolux 14,5kg Preta Efficient Cesto Inox, Jet&Clean e Filtro Fiapos (LEP15) 220V",
     "store": "amazon",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 40,
     "timestamp": 1797035051
-  },
-  {
-    "id": 1797037205534,
-    "title": "Carregador PortátilPower Bank ELG Essential 8.100mAh",
-    "store": "magalu",
-    "storeName": "Magalu",
-    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
-    "oldPrice": "R$ 92,00",
-    "price": "R$ 35,91",
-    "discount": "-61%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/543305993017970358919720872605.png",
-    "coupon": null,
-    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/carregador-portatil-power-bank-elg-essential-8-100mah/p/241107600/",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1797035878
   }
 ]
