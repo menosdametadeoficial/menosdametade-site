@@ -1,5 +1,25 @@
 [
   {
+    "id": 1797193843709,
+    "title": "Head & Shoulders Shampoo Anticaspa Anticoceira 650 ml",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 37,01",
+    "price": "R$ 26,99",
+    "discount": "-27%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/374078231617971881214386557569.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0CFGD4BJJ?tag=menosdametade-20",
+    "category": "beleza",
+    "is50off": false,
+    "isTop": false,
+    "verifiedMin": 1,
+    "popularity": 10,
+    "timestamp": 1797188106
+  },
+  {
     "id": 1797193054695,
     "title": "Controle Remoto Para Smart TV Compatível com PHILCO Universal",
     "store": "amazon",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 10,
     "timestamp": 1797089361
-  },
-  {
-    "id": 1797156463333,
-    "title": "Celular Flip POSITIVO P51 4G Câmera Tela 2,4”",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 279,00",
-    "price": "R$ 159,91",
-    "discount": "-43%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/551779506217971357446344493801.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0CCJWZR39?tag=menosdametade-20",
-    "category": "tech",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 75,
-    "timestamp": 1797135726
   }
 ]
