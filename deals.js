@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797184528819,
+    "title": "Jogo The Legend of Zelda: Ocarina of Time Nintendo Switch 2 Edição Capa Normal Standard",
+    "store": "kabum",
+    "storeName": "KaBuM!",
+    "storeColor": "bg-sky-500/10 text-sky-400 border-sky-500/30",
+    "oldPrice": "R$ 439,90",
+    "price": "R$ 373,15",
+    "discount": "-15%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/153801634717970833075288807813.png",
+    "coupon": "12DO12GAMES",
+    "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3142523&clickref=menosdametade&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F1073448%2Fjogo-the-legend-of-zelda-ocarina-of-time-nintendo-switch-2-edicao-capa-normal-standard",
+    "category": "games",
+    "is50off": false,
+    "isTop": false,
+    "verifiedMin": 1,
+    "popularity": 25,
+    "timestamp": 1797083290
+  },
+  {
     "id": 1797183327389,
     "title": "Comfort Amaciante Concentrado Frescor Intenso 1 L",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1797119411
-  },
-  {
-    "id": 1797120478710,
-    "title": "Cápsula Café Compatível Nespresso 10 Cápsulas",
-    "store": "magalu",
-    "storeName": "Magalu",
-    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
-    "oldPrice": "R$ 29,99",
-    "price": "R$ 12,00",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/355418376517970842022336026209.png",
-    "coupon": null,
-    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/capsula-de-cafe-compativel-com-nespresso-nescafe-farmers-origins-colombia-10-capsulas/p/238661600/",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5,
-    "timestamp": 1797084189
   }
 ];
