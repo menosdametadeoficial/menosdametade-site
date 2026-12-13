@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797166623167,
+    "title": "LAIKOU Sakura Kit Skincare Facial Serum Vitamina C Clareador Anti Manchas Anti-Idade Limpeza Facial Glow Kit Pele",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 100,00",
+    "price": "R$ 38,99",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-mqbqemkwzdoh8d",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F250961519%2F8405900991&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "beleza",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 30599,
+    "timestamp": 1797112784
+  },
+  {
     "id": 1797166283162,
     "title": "Bold Wafer Proteico 40g 10g Proteína Snack Chocolate Ao Leite",
     "store": "amazon",
@@ -678,26 +698,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 15,
     "timestamp": 1797075076
-  },
-  {
-    "id": 1797159758724,
-    "title": "Sandália Feminina Lumiss Salto Alto Fino Metalizado Strass Brilho Tiras Finas",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 269,90",
-    "price": "R$ 88,90",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdetevgp7w6x5f",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F42062915942&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 14399,
-    "timestamp": 1797112784
   },
   {
     "id": 1797159758356,
