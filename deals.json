@@ -1,5 +1,25 @@
 [
   {
+    "id": 1797179182137,
+    "title": "Protetor Solar Facial Skin Aqua Moisture Milk 40g FPS50",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 69,00",
+    "price": "R$ 40,94",
+    "discount": "-41%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/296969631017971779799563319054.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0C9L4ZNZ8?tag=menosdametade-20",
+    "category": "beleza",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1797177967
+  },
+  {
     "id": 1797177945021,
     "title": "Omo Lava-roupas Líquido Ultra Power Frasco 1,8l",
     "store": "amazon",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 10,
     "timestamp": 1797082749
-  },
-  {
-    "id": 1797116718858,
-    "title": "Jogo God of War Ragnarök Edição Standard PS5",
-    "store": "kabum",
-    "storeName": "KaBuM!",
-    "storeColor": "bg-sky-500/10 text-sky-400 border-sky-500/30",
-    "oldPrice": "R$ 371,07",
-    "price": "R$ 133,59",
-    "discount": "-64%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/636172751717970832476599356701.jpg",
-    "coupon": "12DO12GAMES",
-    "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3142523&clickref=menosdametade&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F396722%2Fjogo-god-of-war-ragnar-k-edicao-standard-ps5",
-    "category": "games",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 20,
-    "timestamp": 1797083191
   }
 ]
