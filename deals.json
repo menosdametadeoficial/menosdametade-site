@@ -1,5 +1,25 @@
 [
   {
+    "id": 1797184934630,
+    "title": "Clear Sports Men - Shampoo Anticaspa Limpeza Profunda 400ml",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 31,99",
+    "price": "R$ 24,96",
+    "discount": "-22%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/993491602717971839763156213443.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B07LFDHL8H?tag=menosdametade-20",
+    "category": "beleza",
+    "is50off": false,
+    "isTop": false,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1797183970
+  },
+  {
     "id": 1797184528819,
     "title": "Jogo The Legend of Zelda: Ocarina of Time Nintendo Switch 2 Edição Capa Normal Standard",
     "store": "kabum",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1797119417
-  },
-  {
-    "id": 1797120479056,
-    "title": "Whisky Johnnie Walker Black Label 12 Anos 750ml",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 177,90",
-    "price": "R$ 80,90",
-    "discount": "-55%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/193403202817971194214708315220.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B00861CC7Y?tag=menosdametade-20",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1797119411
   }
 ]
