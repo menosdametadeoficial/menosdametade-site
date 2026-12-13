@@ -1,5 +1,25 @@
 [
   {
+    "id": 1797193054695,
+    "title": "Controle Remoto Para Smart TV Compatível com PHILCO Universal",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 11,99",
+    "price": "R$ 6,49",
+    "discount": "-46%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/518825617217971921934886150050.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0CGF543R2?tag=menosdametade-20",
+    "category": "tech",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1797192137
+  },
+  {
     "id": 1797192377637,
     "title": "Camera Externa Wi-Fi Tapo C320WS 2K",
     "store": "amazon",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 75,
     "timestamp": 1797135726
-  },
-  {
-    "id": 1797156462956,
-    "title": "SSD Kingston SA400 960GB",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 1.900,69",
-    "price": "R$ 1.011,99",
-    "discount": "-47%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/651077969017971284957921591667.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B079XC5PVV?tag=menosdametade-20",
-    "category": "tech",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 10,
-    "timestamp": 1797128464
   }
 ]
