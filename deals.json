@@ -1,5 +1,25 @@
 [
   {
+    "id": 1797194884721,
+    "title": "Fone de Ouvido Soundcore by Anker P20i",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 249,00",
+    "price": "R$ 84,00",
+    "discount": "-66%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/819955216917971943738753615668.jpg",
+    "coupon": "15OFFELETRO",
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0BTYCJXBK?tag=menosdametade-20",
+    "category": "tech",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1797194349
+  },
+  {
     "id": 1797194545325,
     "title": "Controle sem fio PlayStation DualSense Edição Limitada Black: Ghost of Ytei",
     "store": "amazon",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1797157101
-  },
-  {
-    "id": 1797157246215,
-    "title": "Massageador Para Pés E Pernas Shiatsu Foot Massager Ultra Relax Hover Relaxshop",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 869,00",
-    "price": "R$ 605,00",
-    "discount": "-30%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/791782153117971241638582454511.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B08QG3YF6W?tag=menosdametade-20",
-    "category": "outros",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1797124158
   }
 ]
