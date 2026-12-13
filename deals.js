@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797189846713,
+    "title": "GeladeiraRefrigerador Electrolux Frost Free Duplex Branca 481L Efficient TF71",
+    "store": "magalu",
+    "storeName": "Magalu",
+    "storeColor": "bg-blue-500/10 text-blue-400 border-blue-500/30",
+    "oldPrice": "R$ 3.367,37",
+    "price": "R$ 2.879,00",
+    "discount": "-15%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/667544642417970064353023713828.png",
+    "coupon": "INFLU320",
+    "affiliateUrl": "https://www.magazinevoce.com.br/magazinemenosdametade/geladeira-refrigerador-electrolux-frost-free-duplex-branca-481l-efficient-tf71/p/238975500/",
+    "category": "outros",
+    "is50off": false,
+    "isTop": false,
+    "verifiedMin": 1,
+    "popularity": 15,
+    "timestamp": 1797006426
+  },
+  {
     "id": 1797188842577,
     "title": "Fogão a Gás Mesa Inox Forno 50L Limpa Fácil e Acendimento Automático Esmaltec IDEAL Super F4IAB Cor Branco 4 bocas Bivolt",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1797124624
-  },
-  {
-    "id": 1797124608038,
-    "title": "Finalizador Capilar Truss Finish Expert Amino, 200ml",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 179,99",
-    "price": "R$ 142,00",
-    "discount": "-21%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/966960703917971186043730459966.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0HGBP3TGS?tag=menosdametade-20",
-    "category": "outros",
-    "is50off": false,
-    "isTop": false,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1797118571
   }
 ];
