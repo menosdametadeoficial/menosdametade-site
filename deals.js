@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797287715977,
+    "title": "Placa De Video Asus Dual Rtx 5060 White Oc Edition Nvidia Geforce 8GB Gddr7",
+    "store": "kabum",
+    "storeName": "KaBuM!",
+    "storeColor": "bg-sky-500/10 text-sky-400 border-sky-500/30",
+    "oldPrice": "R$ 4.470,58",
+    "price": "R$ 3.419,00",
+    "discount": "-24%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/987397743117972799917311140524.png",
+    "coupon": "PRESENTE",
+    "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3142523&clickref=menosdametade&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F918209%2Fplaca-de-video-asus-dual-rtx-5060-white-oc-edition-nvidia-geforce-8gb-gddr7-dual-rtx5060-o8g-white",
+    "category": "tech",
+    "is50off": false,
+    "isTop": false,
+    "verifiedMin": 1,
+    "popularity": 5,
+    "timestamp": 1797279969
+  },
+  {
     "id": 1797287093802,
     "title": "Macacão Carter's Com Pezinho Bebê Menina Estampado Floral",
     "store": "amazon",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 15,
     "timestamp": 1797210993
-  },
-  {
-    "id": 1797263946169,
-    "title": "GA.MA ITALY Escova Secadora Stylish Keration Brush 3D Bivolt",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 249,90",
-    "price": "R$ 134,89",
-    "discount": "-46%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/470357955517972588022436341747.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0BZ15LBG2?tag=menosdametade-20",
-    "category": "outros",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1797258798
   }
 ];
