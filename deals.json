@@ -1,5 +1,25 @@
 [
   {
+    "id": 1797248578274,
+    "title": "Tênis Feminino Vili Chunk Urban Casual Confortável Rosa",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 199,82",
+    "price": "R$ 78,90",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lqs6hlv521bb32",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F324191738%2F9312601391&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 7671,
+    "timestamp": 1797198419
+  },
+  {
     "id": 1797248151713,
     "title": "Notebook ASUS Vivobook Go 15 Ryzen 5-7520U, 16GB RAM, SSD 512GB, Tela 15,6\" Full HD, Linux",
     "store": "kabum",
@@ -1238,26 +1258,6 @@
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1797209769
-  },
-  {
-    "id": 1797211561183,
-    "title": "KIT 5  PCS Tiara de Pérolas / Arquinho de Perolas - Acessórios femininos de cabelo",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 40,00",
-    "price": "R$ 14,88",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-7reox-m8f4uc3ul2nd83",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1430626556%2F23398390279&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 9097,
-    "timestamp": 1797198419
   },
   {
     "id": 1797210735417,
