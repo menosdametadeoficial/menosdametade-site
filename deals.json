@@ -1,6 +1,26 @@
 [
   {
-    "id": 1797208863725,
+    "id": 1797209441040,
+    "title": "MONDIAL Ventilador de Mesa 30cm Super Power II,127V - NVSP-30-B2",
+    "store": "amazon",
+    "storeName": "Amazon",
+    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "oldPrice": "R$ 159,90",
+    "price": "R$ 109,90",
+    "discount": "-31%",
+    "installments": null,
+    "image": "https://i.promobit.com.br/800/467685622417972071321232632828.jpg",
+    "coupon": null,
+    "affiliateUrl": "https://www.amazon.com.br/dp/B0F8C48153?tag=menosdametade-20",
+    "category": "casa",
+    "is50off": false,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 0,
+    "timestamp": 1797207099
+  },
+  {
+    "id": 1797209440719,
     "title": "Nivea Água Micelar Solução De Limpeza 7 Em 1 Refrescante 200ml, Demaquila, Limpa Profundamente, Purifica, Hidrata, Cuidado Facial",
     "store": "amazon",
     "storeName": "Amazon",
