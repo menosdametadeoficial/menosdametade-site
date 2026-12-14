@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797213297732,
+    "title": "Tenis Infantil Menina Led Feminino Luz Sereia Club Happy",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 199,90",
+    "price": "R$ 67,90",
+    "discount": "-66%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m6-mrhgxq5hh79ga2",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F499950777%2F41324817947&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 16135,
+    "timestamp": 1797198419
+  },
+  {
     "id": 1797212867363,
     "title": "Máquina de Lavar Roupa Midea 14kg Branca Wave Agitator Cesto Inox Tira Manchas MA512W140A 14kg 127V",
     "store": "magalu",
@@ -2378,25 +2398,5 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1797177967
-  },
-  {
-    "id": 1797177944418,
-    "title": "Placa de Vídeo Inno3D Twin X2 RTX 3050 NVIDIA GeForce 6GB GDDR6",
-    "store": "kabum",
-    "storeName": "KaBuM!",
-    "storeColor": "bg-sky-500/10 text-sky-400 border-sky-500/30",
-    "oldPrice": "R$ 3.058,81",
-    "price": "R$ 1.799,99",
-    "discount": "-41%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/994166970517971774932204522053.jpg",
-    "coupon": "ZAFADINHO10",
-    "affiliateUrl": "https://www.awin1.com/cread.php?awinmid=17729&awinaffid=3142523&clickref=menosdametade&ued=https%3A%2F%2Fwww.kabum.com.br%2Fproduto%2F525561%2Fplaca-de-video-inno3d-twin-x2-rtx-3050-nvidia-geforce-6gb-gddr6-n30502-06d6-1880va60",
-    "category": "tech",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1797177455
   }
 ];
