@@ -1,5 +1,25 @@
 [
   {
+    "id": 1797297273345,
+    "title": "senka perfect whip foam cleansing 7type 100ml, 120ml, 150ml * Category",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 208,03",
+    "price": "R$ 79,21",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-7renh-m2uby0k7mw9t11",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F22119965071&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 13910,
+    "timestamp": 1797284842
+  },
+  {
     "id": 1797296936271,
     "title": "Vinho Concha y Toro Reservado Moscato Spritzer 750ml",
     "store": "amazon",
@@ -2378,25 +2398,5 @@
     "verifiedMin": 1,
     "popularity": 5,
     "timestamp": 1797272762
-  },
-  {
-    "id": 1797274255790,
-    "title": "Sallve Bastão Antiatrito 15g",
-    "store": "amazon",
-    "storeName": "Amazon",
-    "storeColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
-    "oldPrice": "R$ 64,90",
-    "price": "R$ 44,28",
-    "discount": "-32%",
-    "installments": null,
-    "image": "https://i.promobit.com.br/800/123122282517972715827732067181.jpg",
-    "coupon": null,
-    "affiliateUrl": "https://www.amazon.com.br/dp/B0DTV3WN3V?tag=menosdametade-20",
-    "category": "outros",
-    "is50off": false,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 0,
-    "timestamp": 1797271567
   }
 ]
