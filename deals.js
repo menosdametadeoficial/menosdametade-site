@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797331966449,
+    "title": "Parafusadeira Furadeira Sem Fio 12V Com Maleta Brocas e Acessórios BPF 12K3 Wap",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 335,90",
+    "price": "R$ 134,10",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7qvdh-lkbb0guky0lu75",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F951290141%2F18698826077&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 76219,
+    "timestamp": 1797284842
+  },
+  {
     "id": 1797331411643,
     "title": "Potes de Vidro P/ Mantimentos 200ml C/ Tampa Bambu - 10 Pçs Oikos",
     "store": "shopee",
@@ -938,26 +958,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1797293766
-  },
-  {
-    "id": 1797294340511,
-    "title": "Espelho Decorativo Redondo Com Couro Adnet Infantil Quartos Salas C/ Pino Suporte",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 130,00",
-    "price": "R$ 49,90",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lc-moiboh5y64ue9e",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1423372949%2F18897999088&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 14857,
-    "timestamp": 1797284842
   },
   {
     "id": 1797293902988,
