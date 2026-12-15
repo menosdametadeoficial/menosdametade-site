@@ -1,5 +1,25 @@
 [
   {
+    "id": 1797341905572,
+    "title": "Torneira Cozinha Gourmet Inox Escovado Monocomando Com Spray Extensor Luxo Quente Fria Luxo Yesop",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 499,00",
+    "price": "R$ 195,00",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lk-morzoh25lt6u71",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F464586953%2F21999331967&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5274,
+    "timestamp": 1797284842
+  },
+  {
     "id": 1797340815546,
     "title": "Tênis Olympikus Corre Max",
     "store": "amazon",
@@ -558,26 +578,6 @@
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1797294484
-  },
-  {
-    "id": 1797298329871,
-    "title": "Cadeira De Descanso Musical KaBaby Bebê Balanço Vibratória Reclinável Mobile Com Cinto",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 499,90",
-    "price": "R$ 183,11",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lr-mwpvdhs9e70ge3",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1009324389%2F19097979294&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 11283,
-    "timestamp": 1797284842
   },
   {
     "id": 1797297795595,
