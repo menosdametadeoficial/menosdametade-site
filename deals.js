@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797329626861,
+    "title": "MODUS Garrafa Térmica Isolada a Vácuo De Inox 1700ml Grande Capacidade",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 289,00",
+    "price": "R$ 99,99",
+    "discount": "-65%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkapa90psf0geb",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F534109767%2F23792061097&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 29185,
+    "timestamp": 1797284842
+  },
+  {
     "id": 1797328871060,
     "title": "Creatina Monohidratada 1kg - 100% Pura - Bodyaction",
     "store": "shopee",
@@ -1138,26 +1158,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1797290345
-  },
-  {
-    "id": 1797291806373,
-    "title": "Porta Chá de Bambu Palhinha 6 Divisórias - Oikos",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 205,90",
-    "price": "R$ 72,90",
-    "discount": "-65%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-82601-mldcm3d01ds068",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F21603349325&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5494,
-    "timestamp": 1797284842
   },
   {
     "id": 1797291272871,
