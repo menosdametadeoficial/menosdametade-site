@@ -1,5 +1,25 @@
 [
   {
+    "id": 1797330909162,
+    "title": "VT Riddle Shot Lifting Eye Cream 15ml",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 331,07",
+    "price": "R$ 124,00",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-8262f-mk22ude7liiwd9",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F47805567268&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6853,
+    "timestamp": 1797284842
+  },
+  {
     "id": 1797330383731,
     "title": "Corretivo para a Área dos Olhos Under Eye Ruby Kisses 10ml Uc30b",
     "store": "shopee",
@@ -1038,26 +1058,6 @@
     "verifiedMin": 1,
     "popularity": 35,
     "timestamp": 1797253633
-  },
-  {
-    "id": 1797293510861,
-    "title": "Camiseta Feminina Daily Insider",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 149,00",
-    "price": "R$ 59,00",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-824h8-mfnpfgrqudxod5",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1462595809%2F22098406235&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 10021,
-    "timestamp": 1797284842
   },
   {
     "id": 1797293510562,
