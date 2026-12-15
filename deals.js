@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797377833214,
+    "title": "Inflador Elétrico de Balões 2 Bicos 110 V Compressor 600 W, Eficiente e Rápido Mega Compras Ideal para Festa",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 159,90",
+    "price": "R$ 59,90",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134211-7r98o-lrhmhnw8ayas11",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F762139988%2F19399191651&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 40295,
+    "timestamp": 1797371158
+  },
+  {
     "id": 1797341905572,
     "title": "Torneira Cozinha Gourmet Inox Escovado Monocomando Com Spray Extensor Luxo Quente Fria Luxo Yesop",
     "store": "shopee",
@@ -458,26 +478,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1797298844
-  },
-  {
-    "id": 1797299094555,
-    "title": "ANA1108 KIT 12 unidades Pincel de silicone para aplicação de máscara e esfoliação facial pincel",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 60,00",
-    "price": "R$ 20,61",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820le-mmroh5y5kem8e8",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418205294%2F18231579473&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 9048,
-    "timestamp": 1797284842
   },
   {
     "id": 1797298334315,
