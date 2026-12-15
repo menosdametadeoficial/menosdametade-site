@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797333992301,
+    "title": "Tenis Infantil Menino Tenis Infantil Masculino Preto Club Happy Sapato infantil",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 199,90",
+    "price": "R$ 69,97",
+    "discount": "-65%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820l9-mtpa1s9pn6yqee",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F499950777%2F40821723871&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 10483,
+    "timestamp": 1797284842
+  },
+  {
     "id": 1797333481822,
     "title": "Baseus Bass BP1 Pro In-Ear True Wireless Earbuds Cosmic 50dB adaptive ANC",
     "store": "shopee",
@@ -738,26 +758,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 55,
     "timestamp": 1797264366
-  },
-  {
-    "id": 1797296934386,
-    "title": "Coleção Primeira Biblioteca Volume 01 - Box com 10 Livrinhos",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 99,90",
-    "price": "R$ 34,39",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-7rccq-m68eag264wcg7a",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F22993705778&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 105102,
-    "timestamp": 1797284842
   },
   {
     "id": 1797296409964,
