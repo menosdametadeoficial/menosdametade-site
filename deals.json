@@ -1,5 +1,25 @@
 [
   {
+    "id": 1797420448414,
+    "title": "beauty of joseon matte sun stick mugwort+camelia 18g",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 190,50",
+    "price": "R$ 70,50",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-7renk-m2rq44xzuc95d4",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F21177015685&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 10162,
+    "timestamp": 1797371158
+  },
+  {
     "id": 1797419681190,
     "title": "Bandeja Redonda de Bambu com Textura de Palha - Oikos",
     "store": "shopee",
@@ -277,26 +297,6 @@
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 117453,
-    "timestamp": 1797371158
-  },
-  {
-    "id": 1797381657784,
-    "title": "Headset Gamer Pichau Vega, Drivers 50mm, Preto, PCH-VGA-BL01",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 399,99",
-    "price": "R$ 124,90",
-    "discount": "-69%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdvp-mcapznlrlndd39",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F627750190%2F23794223771&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 8176,
     "timestamp": 1797371158
   },
   {
