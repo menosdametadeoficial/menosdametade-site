@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797385806607,
+    "title": "Kit Explosão de Azeite de Oliva + Óleo de Umectação | bn.Cachos",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 227,99",
+    "price": "R$ 89,90",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfvfnpbbavb929",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1202663615%2F58200505330&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6674,
+    "timestamp": 1797371158
+  },
+  {
     "id": 1797385007566,
     "title": "Bota infantil Menina 20ao36 Botinha Infantil Feminina Coturno Infantil Menina Bota Infantil Feminina",
     "store": "shopee",
@@ -297,26 +317,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 43084,
-    "timestamp": 1797284842
-  },
-  {
-    "id": 1797334561975,
-    "title": "CURREN Relógio De Pulso Masculino Luxuoso Original À Prova D'água Em Aço Inoxidável 8402 XA",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 239,00",
-    "price": "R$ 94,99",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/20c8796dde6efa16c962934646fc8187",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F392967703%2F15902102508&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 18406,
     "timestamp": 1797284842
   },
   {
