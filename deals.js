@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797428100670,
+    "title": "GOKOCO Escova Alisadora placas Alisa mais rápido 4 configurações de calor Cuidado capilar iônico Alisa e cacheia bivolt",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 500,00",
+    "price": "R$ 179,00",
+    "discount": "-64%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820la-mqzz44y0gu1284",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1078551010%2F58260506423&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 18371,
+    "timestamp": 1797371158
+  },
+  {
     "id": 1797427504549,
     "title": "Sabonete Íntimo Feminino Uva Beijinhos Proteção e Frescor 200ml Belkit",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 10569,
-    "timestamp": 1797371158
-  },
-  {
-    "id": 1797418468450,
-    "title": "Sandália Flatform Feminina Lumiss Croco Fivelas Dourada Confortável",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 239,90",
-    "price": "R$ 78,90",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdlvtxgxxakxf5",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F40963953479&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 16239,
     "timestamp": 1797371158
   },
   {
