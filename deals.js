@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797420950847,
+    "title": "32mm/44mm/58mm Branco Pins E Bottons 100 Kits Para Mecolour Máquina De Button",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 199,00",
+    "price": "R$ 79,00",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7rrcexq2bv862",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1049850872%2F26830801304&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 13339,
+    "timestamp": 1797371158
+  },
+  {
     "id": 1797420448414,
     "title": "beauty of joseon matte sun stick mugwort+camelia 18g",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 85846,
-    "timestamp": 1797371158
-  },
-  {
-    "id": 1797382193155,
-    "title": "Bota Feminina GiGiL Cano Longo Enrugado Slouch Bico Fino Salto Bloco Médio Elegante Clássica Casual",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 299,98",
-    "price": "R$ 117,58",
-    "discount": "-61%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8luys2i8oep28",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F387348115%2F23293827748&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 117453,
     "timestamp": 1797371158
   },
   {
