@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797379466182,
+    "title": "GOKOCO Secador de Cabelo GD029 Alta Velocidade Secador íons negativos Profissional 1500W de 2 Minutos Secagem Rápida",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 500,00",
+    "price": "R$ 199,00",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820ls-msbapxbqmvpi08",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1078551010%2F22692999950&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "beleza",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 59093,
+    "timestamp": 1797371158
+  },
+  {
     "id": 1797378591492,
     "title": "Piscina Inflável Chafariz Infantil Splash Sprinkler Esteira 170cm",
     "store": "shopee",
@@ -297,26 +317,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 29185,
-    "timestamp": 1797284842
-  },
-  {
-    "id": 1797328871060,
-    "title": "Creatina Monohidratada 1kg - 100% Pura - Bodyaction",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 234,87",
-    "price": "R$ 93,40",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2duadaz1tjq74",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F443076516%2F23598018528&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5025,
     "timestamp": 1797284842
   },
   {
