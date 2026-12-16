@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797425524358,
+    "title": "Sandália Papete Moleca Feminina Glitter Brilho Confortável Macia Tiras Slide Rasteirinha EVA Casual",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 99,99",
+    "price": "R$ 39,99",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lu-mram8cv0em8733",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F371728614%2F23593058854&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 15508,
+    "timestamp": 1797371158
+  },
+  {
     "id": 1797424744607,
     "title": "Bicicleta de Equilíbrio 4 Rodas 1-4 Anos – Sem Pedal, Brinquedo de Deslizar para Bebês",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 12656,
-    "timestamp": 1797371158
-  },
-  {
-    "id": 1797415844338,
-    "title": "Tenis infantil Menina Tenis infantil Feminino Criança Sereia Rosa Tenis Menina",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 199,90",
-    "price": "R$ 64,88",
-    "discount": "-68%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820l7-mritvtqfy80444",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F499950777%2F42921728967&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 20282,
     "timestamp": 1797371158
   },
   {
