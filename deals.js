@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797426451976,
+    "title": "Sapato Feminino Scarpin Lumiss Salto Alto Fino Sandália Confortável Moda Social Bico Fino",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 175,90",
+    "price": "R$ 69,90",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lt5qauwmha9r52",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F22292930352&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5662,
+    "timestamp": 1797371158
+  },
+  {
     "id": 1797425524358,
     "title": "Sandália Papete Moleca Feminina Glitter Brilho Confortável Macia Tiras Slide Rasteirinha EVA Casual",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 12606,
-    "timestamp": 1797371158
-  },
-  {
-    "id": 1797416600086,
-    "title": "Medicube PDRN Collagen Gua Sha Neck Wrinkle Cream 90g",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 650,00",
-    "price": "R$ 196,00",
-    "discount": "-70%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-825b4-mrb4z7pvzjeq53",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F57214519785&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "beleza",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 12656,
     "timestamp": 1797371158
   },
   {
