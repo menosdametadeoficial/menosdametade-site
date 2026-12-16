@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797381657784,
+    "title": "Headset Gamer Pichau Vega, Drivers 50mm, Preto, PCH-VGA-BL01",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 399,99",
+    "price": "R$ 124,90",
+    "discount": "-69%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdvp-mcapznlrlndd39",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F627750190%2F23794223771&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "tech",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 8176,
+    "timestamp": 1797371158
+  },
+  {
     "id": 1797380825008,
     "title": "Tesoura Poda AUXOM Super Afiada - Jardinagem Profissional Tesoura de Poda",
     "store": "shopee",
@@ -297,26 +317,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 76219,
-    "timestamp": 1797284842
-  },
-  {
-    "id": 1797331411643,
-    "title": "Potes de Vidro P/ Mantimentos 200ml C/ Tampa Bambu - 10 Pçs Oikos",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 257,90",
-    "price": "R$ 94,90",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-8261h-mle2wchaqtxh24",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F12291164200&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 34389,
     "timestamp": 1797284842
   },
   {
