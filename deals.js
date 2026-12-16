@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797418468450,
+    "title": "Sandália Flatform Feminina Lumiss Croco Fivelas Dourada Confortável",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 239,90",
+    "price": "R$ 78,90",
+    "discount": "-67%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdlvtxgxxakxf5",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F40963953479&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 16239,
+    "timestamp": 1797371158
+  },
+  {
     "id": 1797417838080,
     "title": "BEIERMEI Creme Hidratante para Olhos NAD Bio Lifting Eye Cream 20ml Adeus Olheiras",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 54815,
-    "timestamp": 1797371158
-  },
-  {
-    "id": 1797379924974,
-    "title": "Cartilha Caminho da Alfabetização Caligrafia Exercícios Atividades- Método Silábico",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 39,90",
-    "price": "R$ 14,99",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfonxs23cfet85",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F313968882%2F22197728277&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 13706,
     "timestamp": 1797371158
   },
   {
