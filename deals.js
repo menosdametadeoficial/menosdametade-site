@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797422561341,
+    "title": "Jogo de 4 a 6 Taças de Vidro Diamond Cores Transparente Ambar Furta Cor Verde Azul Fume Bico De Jaca 330ml",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 89,90",
+    "price": "R$ 33,24",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7rbm4-lqqc9g8sb9uq05",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F332059670%2F23697300428&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 238520,
+    "timestamp": 1797371158
+  },
+  {
     "id": 1797421820768,
     "title": "A Metamorfose - Franz Kafka | Luxo Capa Dura",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 6553,
-    "timestamp": 1797371158
-  },
-  {
-    "id": 1797383435441,
-    "title": "Cadeira De Praia Dobrável Aço Cores Sortidas Resistente Estrutura Reforçada Leve Praia Piscina Camping Lazer Luvinco",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 199,90",
-    "price": "R$ 69,90",
-    "discount": "-65%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820m8-mswy0rh4md519b",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1495626487%2F46407347628&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 12746,
     "timestamp": 1797371158
   },
   {
