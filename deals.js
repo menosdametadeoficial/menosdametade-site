@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797382661369,
+    "title": "Bumbum Cream 200g Creme Tratamento Redutor de Celulite Estrias Hidratante Corporal Ação Termogênica",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 248,90",
+    "price": "R$ 94,00",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lw-msefkeffmm1037",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F500017527%2F12936317186&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "beleza",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 85846,
+    "timestamp": 1797371158
+  },
+  {
     "id": 1797382193155,
     "title": "Bota Feminina GiGiL Cano Longo Enrugado Slouch Bico Fino Salto Bloco Médio Elegante Clássica Casual",
     "store": "shopee",
@@ -297,26 +317,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 23513,
-    "timestamp": 1797284842
-  },
-  {
-    "id": 1797332521926,
-    "title": "Inova caixa de som blootooth Portátil Go 4 Com Bateria Esportiva À Prova D 'Água pen drive FM TWS caixinha de som",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 199,00",
-    "price": "R$ 74,90",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqdt1hw2dc3ba",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1573953914%2F23998775294&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 22742,
     "timestamp": 1797284842
   },
   {
