@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797419681190,
+    "title": "Bandeja Redonda de Bambu com Textura de Palha - Oikos",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 284,90",
+    "price": "R$ 110,90",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-8262s-mldwpy45jjtbd5",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F15682920000&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 9517,
+    "timestamp": 1797371158
+  },
+  {
     "id": 1797419057058,
     "title": "Kivee X Basike Kit Teclado e Mouse Sem Fio 2.4G, Teclas Redondas, Silencioso, Conexão USB, Ideal para Casa e Escritório",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 8176,
-    "timestamp": 1797371158
-  },
-  {
-    "id": 1797380825008,
-    "title": "Tesoura Poda AUXOM Super Afiada - Jardinagem Profissional Tesoura de Poda",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 53,50",
-    "price": "R$ 18,99",
-    "discount": "-65%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbq5uxa1somf3c",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1430737023%2F23298692600&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 6213,
     "timestamp": 1797371158
   },
   {
