@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797416600086,
+    "title": "Medicube PDRN Collagen Gua Sha Neck Wrinkle Cream 90g",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 650,00",
+    "price": "R$ 196,00",
+    "discount": "-70%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-825b4-mrb4z7pvzjeq53",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F57214519785&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "beleza",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 12656,
+    "timestamp": 1797371158
+  },
+  {
     "id": 1797415844338,
     "title": "Tenis infantil Menina Tenis infantil Feminino Criança Sereia Rosa Tenis Menina",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 34047,
-    "timestamp": 1797371158
-  },
-  {
-    "id": 1797377833214,
-    "title": "Inflador Elétrico de Balões 2 Bicos 110 V Compressor 600 W, Eficiente e Rápido Mega Compras Ideal para Festa",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 159,90",
-    "price": "R$ 59,90",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134211-7r98o-lrhmhnw8ayas11",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F762139988%2F19399191651&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 40295,
     "timestamp": 1797371158
   },
   {
