@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797502325854,
+    "title": "Mixer Britânia Lâminas Pro Maxx 2 em 1 350W BMX360",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 249,90",
+    "price": "R$ 99,90",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-8258d-mudikhhkrchxf8",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F811879342%2F21999190719&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 29780,
+    "timestamp": 1797457167
+  },
+  {
     "id": 1797501663327,
     "title": "OPK Relógio Masculino À Prova D'Água Em Aço Inoxidável Luxuoso Original Casual 8135",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 7187,
-    "timestamp": 1797371158
-  },
-  {
-    "id": 1797429203466,
-    "title": "Devocional Café Com Deus Pai | Porções Diárias De Transformação | Junior Rostirola",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 64,99",
-    "price": "R$ 21,95",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0ceq0b0eq1p1e",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F217167158%2F23997768602&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 25812,
     "timestamp": 1797371158
   },
   {
