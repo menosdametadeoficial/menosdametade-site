@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797503218431,
+    "title": "Belifou 450ml Copo Térmico Cafe personalizado Inox Portátil tampa Com LED Temperatura Antivazamento",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 73,98",
+    "price": "R$ 29,90",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134211-7r98o-mc69v23e0l2f62",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1224363395%2F22394227969&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 23097,
+    "timestamp": 1797457167
+  },
+  {
     "id": 1797502325854,
     "title": "Mixer Britânia Lâminas Pro Maxx 2 em 1 350W BMX360",
     "store": "shopee",
@@ -278,26 +298,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 25975,
     "timestamp": 1797457167
-  },
-  {
-    "id": 1797429729816,
-    "title": "[OFFICIAL] Dr.Reju-All Advanced Retino-Mela Serum 30ml,5ml",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 130,00",
-    "price": "R$ 45,50",
-    "discount": "-65%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-825b3-mq4cnhw7eg3vba",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F53300284886&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "beleza",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 7187,
-    "timestamp": 1797371158
   },
   {
     "id": 1797340815546,
