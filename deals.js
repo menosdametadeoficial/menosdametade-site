@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797472696596,
+    "title": "Torneira para tanque ou jardim, para máquina de lavar, em ABS cromado,Aço inoxidável 304",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 89,99",
+    "price": "R$ 27,99",
+    "discount": "-69%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2k2505gyfd261",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1326653835%2F20499558242&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5021,
+    "timestamp": 1797457167
+  },
+  {
     "id": 1797472318807,
     "title": "Escova secador Modeladora Taiff Oval Easy Pink Original",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 8582,
-    "timestamp": 1797371158
-  },
-  {
-    "id": 1797428100670,
-    "title": "GOKOCO Escova Alisadora placas Alisa mais rápido 4 configurações de calor Cuidado capilar iônico Alisa e cacheia bivolt",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 500,00",
-    "price": "R$ 179,00",
-    "discount": "-64%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820la-mqzz44y0gu1284",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1078551010%2F58260506423&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 18371,
     "timestamp": 1797371158
   },
   {
