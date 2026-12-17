@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797466799316,
+    "title": "4 Em 1 Plastificadora e Laminadora Portátil A4 Para Escolas 110/220V",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 399,00",
+    "price": "R$ 158,00",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lc-mp0b6ynafytc9e",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1531248173%2F23994176591&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 12512,
+    "timestamp": 1797457167
+  },
+  {
     "id": 1797466426678,
     "title": "Sandália Feminina Lumiss Rasteira Chinelo Confortável Bico Redondo Fivela Dourada",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 28067,
-    "timestamp": 1797371158
-  },
-  {
-    "id": 1797423190396,
-    "title": "Newpet Inox sensor Bebedouro Gato Acessórios para Animais de Estimação Fonte Para Gatos Tipo Fonte 3.2L - Bivolt",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 553,92",
-    "price": "R$ 199,92",
-    "discount": "-64%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjjokhhgnvnlfb",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F995716400%2F21999194201&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "pet",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 10878,
     "timestamp": 1797371158
   },
   {
