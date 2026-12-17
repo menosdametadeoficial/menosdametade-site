@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797509082674,
+    "title": "Galocha Infantil Menina Bota De Chuva Plugt Unicórnio Juvenil Confortável Leve Impermeável Original",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 169,90",
+    "price": "R$ 67,90",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820mc-muhxe5khatc197",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F284865829%2F22793726450&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5455,
+    "timestamp": 1797457167
+  },
+  {
     "id": 1797508608945,
     "title": "VT PDRN Glow Cream 50 ml",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 11755,
-    "timestamp": 1797457167
-  },
-  {
-    "id": 1797470678054,
-    "title": "Capacho Tapete Emborrachado Antiderrapante Banheiro Versátil Duravel Confortavel",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 39,90",
-    "price": "R$ 15,90",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lx-mmg7zo7p26tga8",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F552896405%2F26393565522&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 7839,
     "timestamp": 1797457167
   },
   {
