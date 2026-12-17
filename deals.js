@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797508608945,
+    "title": "VT PDRN Glow Cream 50 ml",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 162,84",
+    "price": "R$ 51,50",
+    "discount": "-68%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-7rdvt-mbw2uk8tz09o77",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F24945862222&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6758,
+    "timestamp": 1797457167
+  },
+  {
     "id": 1797508125325,
     "title": "Kit 2 Potes Para Mantimentos  de 2l C/ Tampa de Bambu Oikos",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 7839,
-    "timestamp": 1797457167
-  },
-  {
-    "id": 1797469864629,
-    "title": "Kit 3 potes de vidro com tampa de bambu herméticos redondo 2L - Oikos",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 213,90",
-    "price": "R$ 68,90",
-    "discount": "-68%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/96acbbed39294a9072b3dc7e90716dfe",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F20900820096&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 33949,
     "timestamp": 1797457167
   },
   {
