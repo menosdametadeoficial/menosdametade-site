@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797469087968,
+    "title": "Biblioteca George Orwell - Box com 02 Livros - Edição de Luxo",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 89,90",
+    "price": "R$ 32,17",
+    "discount": "-64%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdwu-lyqsqn2j6scnb7",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F19197739105&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 7021,
+    "timestamp": 1797457167
+  },
+  {
     "id": 1797468164116,
     "title": "Kit com 3 porta sabão em pó com copo dosador e travas - Oikos",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 15508,
-    "timestamp": 1797371158
-  },
-  {
-    "id": 1797424744607,
-    "title": "Bicicleta de Equilíbrio 4 Rodas 1-4 Anos – Sem Pedal, Brinquedo de Deslizar para Bebês",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 500,00",
-    "price": "R$ 193,99",
-    "discount": "-61%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820ld-mvh5ckguosg11d",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1386771889%2F58264604598&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 9168,
     "timestamp": 1797371158
   },
   {
