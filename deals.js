@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797467520775,
+    "title": "9 / 36 Peças Adesivo de Piso Madeira Clara Moderno Antiderrapante Lavável 91,4x15,2cm vinílico",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 174,98",
+    "price": "R$ 59,99",
+    "discount": "-66%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7rfhy-m3p7n1t7v78oc2",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F354913181%2F19399569728&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 17648,
+    "timestamp": 1797457167
+  },
+  {
     "id": 1797466799316,
     "title": "4 Em 1 Plastificadora e Laminadora Portátil A4 Para Escolas 110/220V",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 9962,
-    "timestamp": 1797371158
-  },
-  {
-    "id": 1797423570927,
-    "title": "Capa de Porta Natal Papai Noel Decoração Natalina Veste Fácil em Tecido Sublimado com Elástico 0,85x2,10m",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 49,90",
-    "price": "R$ 18,90",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lu-mv3hc3glr7k16c",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F776725570%2F21499543933&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 28067,
     "timestamp": 1797371158
   },
   {
