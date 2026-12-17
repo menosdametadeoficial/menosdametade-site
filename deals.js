@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797512734997,
+    "title": "Bumbum Cream Suave 200g Tratamento Celulite Estrias Flacidez Beleza Brasileira",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 186,90",
+    "price": "R$ 65,00",
+    "discount": "-65%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mchsqfp4wdgy63",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F500017527%2F19297972596&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6467,
+    "timestamp": 1797457167
+  },
+  {
     "id": 1797511387293,
     "title": "Tenis Infantil Menino Sapato Infantil Menino Escolar Tenis Infantil Masculino",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 29780,
-    "timestamp": 1797457167
-  },
-  {
-    "id": 1797501663327,
-    "title": "OPK Relógio Masculino À Prova D'Água Em Aço Inoxidável Luxuoso Original Casual 8135",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 256,00",
-    "price": "R$ 78,00",
-    "discount": "-70%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgmys5is505jc6",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1590001727%2F23198820935&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 6386,
     "timestamp": 1797457167
   },
   {
