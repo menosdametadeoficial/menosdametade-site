@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797510437866,
+    "title": "Wella Professionals Invigo Nutri-Enrich - Máscara Capilar 150ml",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 264,15",
+    "price": "R$ 87,90",
+    "discount": "-67%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7repp-m853ip48bqmvc0",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F322434863%2F18599689764&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "beleza",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 10706,
+    "timestamp": 1797457167
+  },
+  {
     "id": 1797509573153,
     "title": "Potes de Vidro P/ Mantimentos 800ml C/ Tampa Bambu - 3 Pçs Oikos",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 5021,
-    "timestamp": 1797457167
-  },
-  {
-    "id": 1797472318807,
-    "title": "Escova secador Modeladora Taiff Oval Easy Pink Original",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 455,35",
-    "price": "R$ 155,99",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdwk-m1d2ehidujdhf5",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1186779187%2F22997647570&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 33820,
     "timestamp": 1797457167
   },
   {
