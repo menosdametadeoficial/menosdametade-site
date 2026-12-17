@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797508125325,
+    "title": "Kit 2 Potes Para Mantimentos  de 2l C/ Tampa de Bambu Oikos",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 136,90",
+    "price": "R$ 51,90",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-8261p-mle10bn80rnl07",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F18700818652&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5798,
+    "timestamp": 1797457167
+  },
+  {
     "id": 1797507436702,
     "title": "[OFFICIAL] Numbuzin No.9 NAD+ PDRN Glow Boosting Toner 150ml",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 33949,
-    "timestamp": 1797457167
-  },
-  {
-    "id": 1797469087968,
-    "title": "Biblioteca George Orwell - Box com 02 Livros - Edição de Luxo",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 89,90",
-    "price": "R$ 32,17",
-    "discount": "-64%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdwu-lyqsqn2j6scnb7",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F19197739105&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 7021,
     "timestamp": 1797457167
   },
   {
