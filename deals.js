@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797511387293,
+    "title": "Tenis Infantil Menino Sapato Infantil Menino Escolar Tenis Infantil Masculino",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 199,90",
+    "price": "R$ 75,97",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820l6-mrqbamz7vchyf2",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F499950777%2F22293845242&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5287,
+    "timestamp": 1797457167
+  },
+  {
     "id": 1797510437866,
     "title": "Wella Professionals Invigo Nutri-Enrich - Máscara Capilar 150ml",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 6386,
-    "timestamp": 1797457167
-  },
-  {
-    "id": 1797472696596,
-    "title": "Torneira para tanque ou jardim, para máquina de lavar, em ABS cromado,Aço inoxidável 304",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 89,99",
-    "price": "R$ 27,99",
-    "discount": "-69%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2k2505gyfd261",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1326653835%2F20499558242&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5021,
     "timestamp": 1797457167
   },
   {
