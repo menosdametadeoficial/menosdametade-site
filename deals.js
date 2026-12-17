@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797468164116,
+    "title": "Kit com 3 porta sabão em pó com copo dosador e travas - Oikos",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 244,90",
+    "price": "R$ 74,90",
+    "discount": "-69%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-8260n-mlg360pueww8be",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F23197137248&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 9029,
+    "timestamp": 1797457167
+  },
+  {
     "id": 1797467520775,
     "title": "9 / 36 Peças Adesivo de Piso Madeira Clara Moderno Antiderrapante Lavável 91,4x15,2cm vinílico",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 9168,
-    "timestamp": 1797371158
-  },
-  {
-    "id": 1797424174825,
-    "title": "Mocassim Feminino Lumiss Bico Redondo Confortável Enfeite Metalizado Dourado",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 249,90",
-    "price": "R$ 85,90",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81zug-mkl272olyhvlbd",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F55806088674&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 9962,
     "timestamp": 1797371158
   },
   {
