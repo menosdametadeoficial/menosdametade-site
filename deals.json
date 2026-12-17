@@ -1,5 +1,25 @@
 [
   {
+    "id": 1797504168249,
+    "title": "ANA1108 Kit 100 Anel Batoque Descartável Cola Micropigmentação Henna Cílios Sobrancelhas",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 30,00",
+    "price": "R$ 11,77",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m6-msygdmb9asjo18",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418205294%2F23991268617&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 7607,
+    "timestamp": 1797457167
+  },
+  {
     "id": 1797503218431,
     "title": "Belifou 450ml Copo Térmico Cafe personalizado Inox Portátil tampa Com LED Temperatura Antivazamento",
     "store": "shopee",
@@ -277,26 +297,6 @@
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 8145,
-    "timestamp": 1797457167
-  },
-  {
-    "id": 1797464938237,
-    "title": "Kit Linha Coreana Hidrabene K-Sérum Harmonizador Facial + Sérum GHK-Cu + Sérum PDRN Skincare",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 599,70",
-    "price": "R$ 199,90",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lh-mtza8ww705q921",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1860098702%2F58266070880&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "beleza",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 25975,
     "timestamp": 1797457167
   },
   {
