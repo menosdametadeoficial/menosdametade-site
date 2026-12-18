@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797596181664,
+    "title": "Sandália Rasteira Feminina Lumiss Enfeite Metalizado Confortável",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 159,90",
+    "price": "R$ 54,90",
+    "discount": "-66%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-md64r4u36ww1e4",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F40512008712&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 18252,
+    "timestamp": 1797543398
+  },
+  {
     "id": 1797595239050,
     "title": "VT pdrn essence 100 30ml",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 12741,
-    "timestamp": 1797543398
-  },
-  {
-    "id": 1797556489551,
-    "title": "BEIERMEI Limpador facial Ácido salicílico Poros finos Remoção de óleo e acne de controle gel de limpeza facial",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 108,00",
-    "price": "R$ 37,80",
-    "discount": "-65%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820la-mqiip5kymu4g6e",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1396264576%2F22894076855&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5567,
     "timestamp": 1797543398
   },
   {
