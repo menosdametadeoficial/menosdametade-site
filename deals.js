@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797593312060,
+    "title": "Top Selene Sem Costura Canelado Poliamida Sem Bojo Reforçado Top Nadador Alta Sustentação Fitness",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 79,99",
+    "price": "R$ 29,99",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mr91dfduornoaf",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F371728614%2F26088950958&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 7379,
+    "timestamp": 1797543398
+  },
+  {
     "id": 1797592854558,
     "title": "MODUS Garrafa Térmica de Viagem Inox 1700ml Água Com Canudo",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 10672,
-    "timestamp": 1797543398
-  },
-  {
-    "id": 1797554040108,
-    "title": "Splash Pad Sprinkler Esteira 170cm Piscina Inflável Infantil Duas Cores BRASTOY",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 229,00",
-    "price": "R$ 79,90",
-    "discount": "-65%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lh-muhjxhs26by837",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F497594085%2F8783946185&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 13330,
     "timestamp": 1797543398
   },
   {
