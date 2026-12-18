@@ -1,5 +1,25 @@
 [
   {
+    "id": 1797599748809,
+    "title": "Tenis Sneaker Dubuy Feminino Detalhes Sun 029FG",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 189,99",
+    "price": "R$ 69,99",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lnhko6lif9ove2",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F842569660%2F16287348952&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 11990,
+    "timestamp": 1797543398
+  },
+  {
     "id": 1797599010848,
     "title": "PARAFUSADEIRA E FURADEIRA A BATERIA PF21B2 21V COM DUAS BATERIAS F02 4979 - FALASCA",
     "store": "shopee",
@@ -277,26 +297,6 @@
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 7925,
-    "timestamp": 1797543398
-  },
-  {
-    "id": 1797588777658,
-    "title": "CURREN Men Watches Fashion Luxury Stainless Steel Band Causal Business Waterproof 8322",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 195,00",
-    "price": "R$ 74,99",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/b347818106cacabef714c8297466f0d3",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F392967703%2F9625256988&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5376,
     "timestamp": 1797543398
   },
   {
