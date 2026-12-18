@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797552076570,
+    "title": "Árvore de Natal Grande Luxo Desmontável 1,80 Metro com 750 Galhos e Base de Ferro",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 425,09",
+    "price": "R$ 157,90",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lv-mvdo33sakv0hb7",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F984366979%2F22993230088&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 42246,
+    "timestamp": 1797543398
+  },
+  {
     "id": 1797551277841,
     "title": "A Arte da Guerra - Sun Tzu - Edição de Luxo",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 16219,
-    "timestamp": 1797457167
-  },
-  {
-    "id": 1797504676472,
-    "title": "Kit de Pote Hermético de Vidro Quadrado com Tampa de Bambu 2 Peças - Oikos",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 177,90",
-    "price": "R$ 57,90",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-82631-mlewowu0nm6gd1",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F21542633992&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5614,
     "timestamp": 1797457167
   },
   {
