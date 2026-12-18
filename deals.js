@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797589716422,
+    "title": "Brastoy Blocos Montar Magnético Construção Brinquedo Para Presentes Das Crianças 120Pcs",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 499,00",
+    "price": "R$ 168,85",
+    "discount": "-66%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lpeujdsyxwet16",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F497594085%2F3081637614&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 7925,
+    "timestamp": 1797543398
+  },
+  {
     "id": 1797588777658,
     "title": "CURREN Men Watches Fashion Luxury Stainless Steel Band Causal Business Waterproof 8322",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 27357,
-    "timestamp": 1797543398
-  },
-  {
-    "id": 1797550473958,
-    "title": "ANTUVI Bomba De Mama Vestível Mãos Livres De Cabeça Dupla 17-24mm Bomba De Tirar Leite Elétrica",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 468,00",
-    "price": "R$ 179,00",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820me-mqyhte56rz0lb6",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1531248173%2F23094213271&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 10214,
     "timestamp": 1797543398
   },
   {
