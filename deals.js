@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797588777658,
+    "title": "CURREN Men Watches Fashion Luxury Stainless Steel Band Causal Business Waterproof 8322",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 195,00",
+    "price": "R$ 74,99",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/b347818106cacabef714c8297466f0d3",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F392967703%2F9625256988&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5376,
+    "timestamp": 1797543398
+  },
+  {
     "id": 1797588070808,
     "title": "Bota Infantil Feminina Bota Menina Bota De Menina Infantil Botinha",
     "store": "shopee",
@@ -278,26 +298,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 10214,
     "timestamp": 1797543398
-  },
-  {
-    "id": 1797513351080,
-    "title": "MODUS Garrafa Térmica 1 Litro Esportiva De Aço Inoxidável Com Isolamento A Vácuo com Base Emborrachada",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 179,98",
-    "price": "R$ 69,99",
-    "discount": "-61%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lx-mlbr1u458op30d",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F534109767%2F41578987568&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 13587,
-    "timestamp": 1797457167
   },
   {
     "id": 1797340815546,
