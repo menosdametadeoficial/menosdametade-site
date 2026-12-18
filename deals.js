@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797598362308,
+    "title": "O Príncipe Maquiavel - Edição de Luxo Almofadada",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 49,90",
+    "price": "R$ 18,33",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m65uhsv4lzdcf1",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F18197296087&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 37178,
+    "timestamp": 1797543398
+  },
+  {
     "id": 1797597535595,
     "title": "Soundbar Gamer Para PC e Notebook Caixa de Som 6W RMS USB P2 ACS-4512",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 6916,
-    "timestamp": 1797543398
-  },
-  {
-    "id": 1797558509443,
-    "title": "CURREN New Stainless Steel Men's Watch Fashion Casual Sports Waterproof 8361X",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 295,00",
-    "price": "R$ 91,00",
-    "discount": "-69%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/f084193f94884c3c0149f8adec29f581",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F392967703%2F11703531286&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 7897,
     "timestamp": 1797543398
   },
   {
