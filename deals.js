@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797553669735,
+    "title": "[MINI] TIRTIR Mask Fit Red Cushion Foundation Base mascara Cushion 45 Colors 4.5g",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 352,81",
+    "price": "R$ 106,99",
+    "discount": "-70%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-7rfhl-m9zjh7nn5s1883",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F29632673555&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "beleza",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 14002,
+    "timestamp": 1797543398
+  },
+  {
     "id": 1797552730036,
     "title": "Lixadeira Eletrica Profissional 350w Para Madeira Gesso Parede127/220V Lixadeira Orbital Roto Desoon",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 10276,
-    "timestamp": 1797457167
-  },
-  {
-    "id": 1797505882440,
-    "title": "Niimbot D110 Impressora de Etiquetas Inteligente Térmica Bluetooth Impressora sem Tinta para iOS Android",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 200,00",
-    "price": "R$ 80,99",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-mqqyuei3h6v43a",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F442668510%2F15550699620&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 84947,
     "timestamp": 1797457167
   },
   {
