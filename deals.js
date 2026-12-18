@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797588070808,
+    "title": "Bota Infantil Feminina Bota Menina Bota De Menina Infantil Botinha",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 199,90",
+    "price": "R$ 79,96",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820l9-mrt7caqeyzut6a",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F499950777%2F22397447079&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6916,
+    "timestamp": 1797543398
+  },
+  {
     "id": 1797558509443,
     "title": "CURREN New Stainless Steel Men's Watch Fashion Casual Sports Waterproof 8361X",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 13587,
-    "timestamp": 1797457167
-  },
-  {
-    "id": 1797512734997,
-    "title": "Bumbum Cream Suave 200g Tratamento Celulite Estrias Flacidez Beleza Brasileira",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 186,90",
-    "price": "R$ 65,00",
-    "discount": "-65%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mchsqfp4wdgy63",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F500017527%2F19297972596&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 6467,
     "timestamp": 1797457167
   },
   {
