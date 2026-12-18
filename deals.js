@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797597535595,
+    "title": "Soundbar Gamer Para PC e Notebook Caixa de Som 6W RMS USB P2 ACS-4512",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 156,00",
+    "price": "R$ 51,88",
+    "discount": "-67%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lg-mmrv51iope6fb3",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1232299933%2F57358236213&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "tech",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6031,
+    "timestamp": 1797543398
+  },
+  {
     "id": 1797596977640,
     "title": "Baseus Bass BP1 Pro In-Ear True Wireless Earbuds Cosmic 50dB adaptive ANC",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 7897,
-    "timestamp": 1797543398
-  },
-  {
-    "id": 1797557797464,
-    "title": "KIT 6 PCS saco frasco multiuso plástico 100 ml/50ML para amostras de embalagem de loção dobrável para viagem",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 35,00",
-    "price": "R$ 12,99",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1rd9ms28pn551",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418205294%2F22192523587&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 11432,
     "timestamp": 1797543398
   },
   {
