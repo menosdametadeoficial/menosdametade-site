@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797639853961,
+    "title": "Kit 2 Livros Desenhos e Atividades Para Meninas Livro De Pintura Desenhos Para Colorir Rosa",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 69,99",
+    "price": "R$ 27,99",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk9xmd8lis5d20",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F313968882%2F20399549464&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 16698,
+    "timestamp": 1797630999
+  },
+  {
     "id": 1797639397457,
     "title": "Sandália Rasteira Feminina Lumiss Enfeite De Bola Esferas Pedraria Confortável Blogueira",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 7379,
-    "timestamp": 1797543398
-  },
-  {
-    "id": 1797592854558,
-    "title": "MODUS Garrafa Térmica de Viagem Inox 1700ml Água Com Canudo",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 299,00",
-    "price": "R$ 99,99",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkeqfpsez28382",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F534109767%2F22991222850&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 22674,
     "timestamp": 1797543398
   },
   {
