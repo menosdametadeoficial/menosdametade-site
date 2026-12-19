@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797677180460,
+    "title": "Potes de Vidro P/ Mantimentos 200ml C/ Tampa Bambu - 10 Pçs Oikos",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 257,90",
+    "price": "R$ 94,90",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-8261h-mle2wchaqtxh24",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F12291164200&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 34388,
+    "timestamp": 1797630999
+  },
+  {
     "id": 1797676544289,
     "title": "CURREN Relógio Masculino De Quartzo À Prova D'água Em Aço Inoxidável 8363 XC",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 16698,
-    "timestamp": 1797630999
-  },
-  {
-    "id": 1797639397457,
-    "title": "Sandália Rasteira Feminina Lumiss Enfeite De Bola Esferas Pedraria Confortável Blogueira",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 159,90",
-    "price": "R$ 54,90",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc7tz8be2pkb22",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F44408605417&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 16676,
     "timestamp": 1797630999
   },
   {
