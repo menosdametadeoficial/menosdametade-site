@@ -1,5 +1,25 @@
 [
   {
+    "id": 1797679751466,
+    "title": "Kit 3 Potes de Vidro P/ Mantimentos 1650ml C/ Tampa Bambu Oikos",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 183,90",
+    "price": "R$ 60,90",
+    "discount": "-67%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-82627-mle0ci2ozv2bc6",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F20100818374&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 7139,
+    "timestamp": 1797630999
+  },
+  {
     "id": 1797679145815,
     "title": "Curren Relógio De Ouro Das Mulheres Relógios Senhoras 9007 Das Mulheres De Aço Pulseira Relógios Relógio Feminino Relogio Feminino Montre Femme 9007",
     "store": "shopee",
@@ -277,26 +297,6 @@
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 34246,
-    "timestamp": 1797630999
-  },
-  {
-    "id": 1797642026632,
-    "title": "Medicube Capsule Cream 5types",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 390,00",
-    "price": "R$ 152,46",
-    "discount": "-61%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-82602-mm5u2x2frpc56b",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F41910312179&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "beleza",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 16264,
     "timestamp": 1797630999
   },
   {
