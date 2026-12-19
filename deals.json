@@ -1,5 +1,25 @@
 [
   {
+    "id": 1797678296360,
+    "title": "ANA1108-12 Kits de 8 mini Conjunto De Pincéis De Maquiagem",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 100,00",
+    "price": "R$ 35,88",
+    "discount": "-64%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdy9-m0u25g6inavd44",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418205294%2F20597875246&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "beleza",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 16927,
+    "timestamp": 1797630999
+  },
+  {
     "id": 1797677960746,
     "title": "Sandália Infantil Menino Astronauta Azul Marinho com Tira Traseira Leve para Passeios 21 ao 36",
     "store": "shopee",
@@ -277,26 +297,6 @@
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 54824,
-    "timestamp": 1797630999
-  },
-  {
-    "id": 1797640490920,
-    "title": "Sandália Feminina Lumiss Salto Alto Bloco Tule Flor Bico Quadrado Confortável",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 249,90",
-    "price": "R$ 85,90",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-md0hlzgxna5u13",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F28589500260&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 11468,
     "timestamp": 1797630999
   },
   {
