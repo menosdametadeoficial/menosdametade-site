@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797679145815,
+    "title": "Curren Relógio De Ouro Das Mulheres Relógios Senhoras 9007 Das Mulheres De Aço Pulseira Relógios Relógio Feminino Relogio Feminino Montre Femme 9007",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 205,00",
+    "price": "R$ 69,99",
+    "discount": "-66%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/af7f4b96fdd9264ed26d543bda4c14c4",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F392967703%2F4180287339&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 17013,
+    "timestamp": 1797630999
+  },
+  {
     "id": 1797678296360,
     "title": "ANA1108-12 Kits de 8 mini Conjunto De Pincéis De Maquiagem",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 16264,
-    "timestamp": 1797630999
-  },
-  {
-    "id": 1797641300757,
-    "title": "Kit 4 Potes de Vidro Tampa Bambu Quadrado Flat 250ml Oikos",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 188,90",
-    "price": "R$ 61,90",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-8260r-mlep1vj7o7pfcb",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F19404546693&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 54824,
     "timestamp": 1797630999
   },
   {
