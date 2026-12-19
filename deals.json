@@ -1,5 +1,25 @@
 [
   {
+    "id": 1797644219895,
+    "title": "Kit 4 Vestido Bebe Menina Verão Estampados 100% Algodão com Mangas Franzidas - Kit Sortido Tamanhos 1 ao 10",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 130,00",
+    "price": "R$ 49,90",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lj-mtflgr5otji965",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F341167297%2F22693564299&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 21745,
+    "timestamp": 1797630999
+  },
+  {
     "id": 1797643458706,
     "title": "PHILIPS TAT1320 Fone De Ouvido Bluetooth HIFI Som Estéreo Até 28 Horas De Duração Da Bateria Fones Sem Fio 6.0",
     "store": "shopee",
@@ -277,26 +297,6 @@
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 37178,
-    "timestamp": 1797543398
-  },
-  {
-    "id": 1797597535595,
-    "title": "Soundbar Gamer Para PC e Notebook Caixa de Som 6W RMS USB P2 ACS-4512",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 156,00",
-    "price": "R$ 51,88",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lg-mmrv51iope6fb3",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1232299933%2F57358236213&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 6031,
     "timestamp": 1797543398
   },
   {
