@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797640490920,
+    "title": "Sandália Feminina Lumiss Salto Alto Bloco Tule Flor Bico Quadrado Confortável",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 249,90",
+    "price": "R$ 85,90",
+    "discount": "-66%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-md0hlzgxna5u13",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F28589500260&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 11468,
+    "timestamp": 1797630999
+  },
+  {
     "id": 1797639853961,
     "title": "Kit 2 Livros Desenhos e Atividades Para Meninas Livro De Pintura Desenhos Para Colorir Rosa",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 23553,
-    "timestamp": 1797543398
-  },
-  {
-    "id": 1797593312060,
-    "title": "Top Selene Sem Costura Canelado Poliamida Sem Bojo Reforçado Top Nadador Alta Sustentação Fitness",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 79,99",
-    "price": "R$ 29,99",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mr91dfduornoaf",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F371728614%2F26088950958&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 7379,
     "timestamp": 1797543398
   },
   {
