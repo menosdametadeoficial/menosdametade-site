@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797724786749,
+    "title": "Gaabor Aspirador de Pó 2 em 1 18000Pa Forte Sucção CW-18M02A",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 499,00",
+    "price": "R$ 189,00",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820mf-mr5cbswjnz0n87",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1541348350%2F58264273644&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 12790,
+    "timestamp": 1797715568
+  },
+  {
     "id": 1797723944085,
     "title": "senka perfect whip foam cleansing 7type 100ml, 120ml, 150ml * Category",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 22698,
-    "timestamp": 1797630999
-  },
-  {
-    "id": 1797675001752,
-    "title": "Espelho Orgânico Pinterest 60x110cm Lapidado Decorativo Luxo Lavabo Quarto Sala Banheiro Escritório",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 399,90",
-    "price": "R$ 144,90",
-    "discount": "-64%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcgc8ubesikh83",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F599271358%2F23092877608&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 25410,
     "timestamp": 1797630999
   },
   {
