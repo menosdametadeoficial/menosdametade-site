@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797729416919,
+    "title": "Sandália Papete Infantil Menina Feminino Transparente Aranha Glitter Confortável Promoção juvenil",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 64,90",
+    "price": "R$ 24,90",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134201-820ls-mqyb1fcxy96ufb",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F346271016%2F43622486197&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6654,
+    "timestamp": 1797715568
+  },
+  {
     "id": 1797728655386,
     "title": "Coleção Dostoiévski - Box com 2 Livros - Edição de Luxo",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 13346,
-    "timestamp": 1797630999
-  },
-  {
-    "id": 1797679751466,
-    "title": "Kit 3 Potes de Vidro P/ Mantimentos 1650ml C/ Tampa Bambu Oikos",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 183,90",
-    "price": "R$ 60,90",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-82627-mle0ci2ozv2bc6",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F20100818374&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 7139,
     "timestamp": 1797630999
   },
   {
