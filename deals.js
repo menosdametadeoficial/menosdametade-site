@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797765384201,
+    "title": "Mixer Britânia Lâminas Pro Maxx 2 em 1 350W BMX360",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 249,90",
+    "price": "R$ 99,90",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-8258d-mudikhhkrchxf8",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F811879342%2F21999190719&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 30358,
+    "timestamp": 1797715568
+  },
+  {
     "id": 1797764647720,
     "title": "[OFFICIAL] Skin1004 Madagascar Centella Boosting Shot Ampoule 30ml 4types",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 12721,
-    "timestamp": 1797715568
-  },
-  {
-    "id": 1797726758336,
-    "title": "Frigideira Funda Antiaderente Tramontina 24Cm",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 139,99",
-    "price": "R$ 56,65",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1d3d2xvparkc5",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F333246733%2F20111903242&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 73395,
     "timestamp": 1797715568
   },
   {
