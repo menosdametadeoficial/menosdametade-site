@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797809650463,
+    "title": "Suporte Articulado Para 2 Monitores 13 a 32 Pistão a Gás Zinnia Nimbo 210 Branco, ZNO-ZNNBO210-WH01-V2",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 473,76",
+    "price": "R$ 190,90",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m6-mqeqor4n1ts064",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F627750190%2F22198481911&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "tech",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 12280,
+    "timestamp": 1797802584
+  },
+  {
     "id": 1797808826873,
     "title": "Bolsa Lancheira Marmita Térmica Play Gocase-Escolar Trabalho",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 11508,
-    "timestamp": 1797715568
-  },
-  {
-    "id": 1797731367840,
-    "title": "Colchão Pra Camping Inflável Automático De Casal Sleeping Pad Ar Externo Portátil 190 *120*5 Cm Com Travesseiro",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 550,00",
-    "price": "R$ 194,00",
-    "discount": "-65%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lb-mqr4jmrosrurea",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1063922972%2F21299595373&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5807,
     "timestamp": 1797715568
   },
   {
