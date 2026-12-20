@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797810194678,
+    "title": "Suporte Articulado Para 2 Monitores 13 a 32 Pistão a Gás Zinnia Nimbo 210 Preto,ZNO-ZNNBO210-BK01-V2",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 543,49",
+    "price": "R$ 184,90",
+    "discount": "-66%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mikhj1g2xa82e7",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F627750190%2F19998132816&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 18263,
+    "timestamp": 1797802584
+  },
+  {
     "id": 1797809650463,
     "title": "Suporte Articulado Para 2 Monitores 13 a 32 Pistão a Gás Zinnia Nimbo 210 Branco, ZNO-ZNNBO210-WH01-V2",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 5105,
-    "timestamp": 1797715568
-  },
-  {
-    "id": 1797760866384,
-    "title": "Kivee X Basike Kit Teclado e Mouse Sem Fio 2.4G, Teclas Redondas, Silencioso, Conexão USB, Ideal para Casa e Escritório",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 399,00",
-    "price": "R$ 142,00",
-    "discount": "-64%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lc-muvu941e9wqq07",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1376503103%2F47469367453&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 11508,
     "timestamp": 1797715568
   },
   {
