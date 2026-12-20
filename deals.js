@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797764175747,
+    "title": "Capacho Tapete Emborrachado Antiderrapante Banheiro Versátil Duravel Confortavel",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 39,90",
+    "price": "R$ 15,90",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lx-mmg7zo7p26tga8",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F552896405%2F26393565522&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 7859,
+    "timestamp": 1797715568
+  },
+  {
     "id": 1797763318583,
     "title": "Sandália Papete Feminina Lumiss Enfeite Metalizado Blogueira Confortável",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 16379,
-    "timestamp": 1797715568
-  },
-  {
-    "id": 1797725848744,
-    "title": "Sanduicheira Gaabor Grill Elétrico com Assadeira Antiaderente Temperatura Ajustável  Café da Manhã SM60M-WH01A",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 399,00",
-    "price": "R$ 139,00",
-    "discount": "-65%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lj-mwry64gaf2f68d",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1542039589%2F21298258230&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 6267,
     "timestamp": 1797715568
   },
   {
