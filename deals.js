@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797727328278,
+    "title": "Rack De Armazenamento De Mesa Multicamadas Para Escritório, Tipo Gaveta, Para Arquivo",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 599,00",
+    "price": "R$ 199,00",
+    "discount": "-67%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-megxtyyxv1ts30",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1049850872%2F44468363041&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 12721,
+    "timestamp": 1797715568
+  },
+  {
     "id": 1797726758336,
     "title": "Frigideira Funda Antiaderente Tramontina 24Cm",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 16927,
-    "timestamp": 1797630999
-  },
-  {
-    "id": 1797677960746,
-    "title": "Sandália Infantil Menino Astronauta Azul Marinho com Tira Traseira Leve para Passeios 21 ao 36",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 69,90",
-    "price": "R$ 27,90",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7s0hf3xlaqc86",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F376576138%2F23593853897&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 11565,
     "timestamp": 1797630999
   },
   {
