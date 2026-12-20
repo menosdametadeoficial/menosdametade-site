@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797761791752,
+    "title": "Sandália Feminina Lumiss Salto Alto Bloco Metalizado Dourado Enfeite Pedra Blogueira",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 269,90",
+    "price": "R$ 96,90",
+    "discount": "-64%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-me76agzy80sg6b",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F42417322492&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5105,
+    "timestamp": 1797715568
+  },
+  {
     "id": 1797760866384,
     "title": "Kivee X Basike Kit Teclado e Mouse Sem Fio 2.4G, Teclas Redondas, Silencioso, Conexão USB, Ideal para Casa e Escritório",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 13931,
-    "timestamp": 1797715568
-  },
-  {
-    "id": 1797723412147,
-    "title": "Kit 4 Potes De Vidro P/ Mantimentos 600ml c/ Tampa Bambu",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 172,90",
-    "price": "R$ 56,90",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-8261u-mle09ya4atj718",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F17162822565&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 11325,
     "timestamp": 1797715568
   },
   {
