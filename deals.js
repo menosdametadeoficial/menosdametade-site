@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797762936440,
+    "title": "Lilyeve Grow : Turn Exosome Brush Ampoule (30ml / 100ml / Refill 90ml / Prime 100ml/Gold/Pink/Blue/Caffeine 100ml)",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 188,81",
+    "price": "R$ 74,20",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-825a9-mwtj1ilsdh5357",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F41111959164&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 112025,
+    "timestamp": 1797715568
+  },
+  {
     "id": 1797762262565,
     "title": "Potes de Vidro de Mantimentos com Tampa de Bambu 11 Pçs Oikos",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 10534,
-    "timestamp": 1797715568
-  },
-  {
-    "id": 1797724786749,
-    "title": "Gaabor Aspirador de Pó 2 em 1 18000Pa Forte Sucção CW-18M02A",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 499,00",
-    "price": "R$ 189,00",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820mf-mr5cbswjnz0n87",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1541348350%2F58264273644&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 12790,
     "timestamp": 1797715568
   },
   {
