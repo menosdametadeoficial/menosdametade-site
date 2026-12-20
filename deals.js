@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797725283814,
+    "title": "Tenis Infantil Menino Tenis Infantil Masculino Preto Club Happy Sapato infantil",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 199,90",
+    "price": "R$ 69,97",
+    "discount": "-65%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820l9-mtpa1s9pn6yqee",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F499950777%2F40821723871&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 10534,
+    "timestamp": 1797715568
+  },
+  {
     "id": 1797724786749,
     "title": "Gaabor Aspirador de Pó 2 em 1 18000Pa Forte Sucção CW-18M02A",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 33640,
-    "timestamp": 1797630999
-  },
-  {
-    "id": 1797675697537,
-    "title": "Coleção Meu Primeiro Livro -  Kit com 4 Livros",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 119,60",
-    "price": "R$ 45,90",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lu0nu60f80v912",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F18296902086&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 22698,
     "timestamp": 1797630999
   },
   {
