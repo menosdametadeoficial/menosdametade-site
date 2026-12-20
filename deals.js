@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797731367840,
+    "title": "Colchão Pra Camping Inflável Automático De Casal Sleeping Pad Ar Externo Portátil 190 *120*5 Cm Com Travesseiro",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 550,00",
+    "price": "R$ 194,00",
+    "discount": "-65%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lb-mqr4jmrosrurea",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1063922972%2F21299595373&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5807,
+    "timestamp": 1797715568
+  },
+  {
     "id": 1797730697034,
     "title": "Sapato Feminino Scarpin Lumiss Salto Alto Fino Sandália Confortável Moda Social Bico Fino",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 8413,
-    "timestamp": 1797715568
-  },
-  {
-    "id": 1797722407634,
-    "title": "Bicicleta de Equilíbrio 4 Rodas 1-4 Anos – Sem Pedal, Brinquedo de Deslizar para Bebês",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 500,00",
-    "price": "R$ 194,01",
-    "discount": "-61%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820ld-mvh5ckguosg11d",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1386771889%2F58264604598&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 9216,
     "timestamp": 1797715568
   },
   {
