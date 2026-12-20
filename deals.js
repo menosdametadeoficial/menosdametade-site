@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797760866384,
+    "title": "Kivee X Basike Kit Teclado e Mouse Sem Fio 2.4G, Teclas Redondas, Silencioso, Conexão USB, Ideal para Casa e Escritório",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 399,00",
+    "price": "R$ 142,00",
+    "discount": "-64%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lc-muvu941e9wqq07",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1376503103%2F47469367453&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "tech",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 11508,
+    "timestamp": 1797715568
+  },
+  {
     "id": 1797731367840,
     "title": "Colchão Pra Camping Inflável Automático De Casal Sleeping Pad Ar Externo Portátil 190 *120*5 Cm Com Travesseiro",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 11325,
-    "timestamp": 1797715568
-  },
-  {
-    "id": 1797722875081,
-    "title": "Mediheal Essential/Derma Plus/Ampola/Gel/Máscara Bolha Pacote 1ea",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 30,00",
-    "price": "R$ 11,98",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-7repr-m2t32ft0uw19d6",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F13849103363&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 8413,
     "timestamp": 1797715568
   },
   {
