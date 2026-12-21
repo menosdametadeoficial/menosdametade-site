@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797818441501,
+    "title": "Ugreen CAT8 Cabo Ethernet 40Gbps 2000MHz Durável De Nylon Trançado Internet Lan Para Laptops PS 4 Roteador RJ45",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 120,00",
+    "price": "R$ 39,90",
+    "discount": "-67%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/cn-11134207-7ras8-m63w7r8p5a6302",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F218996205%2F3576612232&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "tech",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6291,
+    "timestamp": 1797802584
+  },
+  {
     "id": 1797817789342,
     "title": "caixa de som bluetooth portátil Inova 5 cores com Pen drive USB Rádio FM e Cartão TF caixinha de som 5W Speakers",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 12280,
-    "timestamp": 1797802584
-  },
-  {
-    "id": 1797808826873,
-    "title": "Bolsa Lancheira Marmita Térmica Play Gocase-Escolar Trabalho",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 189,90",
-    "price": "R$ 69,90",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh6ar6ywgu1328",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1338070754%2F21098026612&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5194,
     "timestamp": 1797802584
   },
   {
