@@ -1,5 +1,25 @@
 [
   {
+    "id": 1797849679518,
+    "title": "Cadiveu Açaí Óleo De Tratamento - 60ml",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 123,25",
+    "price": "R$ 38,90",
+    "discount": "-68%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81ztv-mkkzufks4flu43",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1720866468%2F58205043151&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6084,
+    "timestamp": 1797802584
+  },
+  {
     "id": 1797848764260,
     "title": "Tênis Infantil Menina Fashion Casual Cano Alto Com Brilho Strass Confortável Estiloso",
     "store": "shopee",
@@ -277,26 +297,6 @@
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 11416,
-    "timestamp": 1797802584
-  },
-  {
-    "id": 1797811487251,
-    "title": "BEIERMEI Creme Hidratante para Olhos NAD Bio Lifting Eye Cream 20ml Adeus Olheiras",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 199,00",
-    "price": "R$ 63,50",
-    "discount": "-68%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820l5-mqiip5kytuyodb",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1396264576%2F58254035718&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "beleza",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 12145,
     "timestamp": 1797802584
   },
   {
