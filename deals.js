@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797853862894,
+    "title": "Serra Tico Tico Elétrica 850W Profissional Com Laser Base Ajustável | Corte Madeira Metal PVC Dobevi",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 599,00",
+    "price": "R$ 189,99",
+    "discount": "-68%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820ly-mn45lmisv94ya9",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1538553747%2F23798703237&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6821,
+    "timestamp": 1797802584
+  },
+  {
     "id": 1797853238657,
     "title": "Sandália Feminina Lumiss Papete Chinelo Confortável Tachas Fivela",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 10026,
-    "timestamp": 1797802584
-  },
-  {
-    "id": 1797815059240,
-    "title": "YESOP Torneira Gourmet Cozinha Bancada Monocomando Premium Extensível Bica Tipo Cisne Inox Prata Escovada",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 399,00",
-    "price": "R$ 153,00",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lua2k6nc8y1s7c",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F464586953%2F23992930916&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 6076,
     "timestamp": 1797802584
   },
   {
