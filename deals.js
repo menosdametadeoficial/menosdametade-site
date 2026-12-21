@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797850764556,
+    "title": "Lixadeira Eletrica Profissional 350w Para Madeira Gesso Parede127/220V Lixadeira Orbital Roto Desoon",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 500,00",
+    "price": "R$ 199,00",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m6-mqlbtynbb75tee",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1491062490%2F22498331235&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 13930,
+    "timestamp": 1797802584
+  },
+  {
     "id": 1797850264777,
     "title": "MODUS Garrafa Térmica 1 Litro Esportiva De Aço Inoxidável Com Isolamento A Vácuo com Base Emborrachada",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 13260,
-    "timestamp": 1797802584
-  },
-  {
-    "id": 1797812911948,
-    "title": "Nagaraku Yy Forma Mão Tecido Premium Mink Luz Suave Cílios Naturais Extensão De Maquiagem Malha Net Cruz Cílios Postiços",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 37,50",
-    "price": "R$ 14,25",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/cn-11134207-7r98o-lumwogzi36la1b",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F349433484%2F8462194312&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "beleza",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 6162,
     "timestamp": 1797802584
   },
   {
