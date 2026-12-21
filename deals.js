@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797854520757,
+    "title": "Hidratante Labial Carmed Coca-Cola Vermelho 10g",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 39,44",
+    "price": "R$ 12,99",
+    "discount": "-67%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-824i4-mfbbez2bv2894b",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1045085918%2F23194451721&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "beleza",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6460,
+    "timestamp": 1797802584
+  },
+  {
     "id": 1797853862894,
     "title": "Serra Tico Tico Elétrica 850W Profissional Com Laser Base Ajustável | Corte Madeira Metal PVC Dobevi",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 5811,
-    "timestamp": 1797802584
-  },
-  {
-    "id": 1797815738195,
-    "title": "Mocassim Feminino Lumiss Bico Redondo Confortável Enfeite Metalizado Dourado",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 249,90",
-    "price": "R$ 85,90",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81zug-mkl272olyhvlbd",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F55806088674&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 10026,
     "timestamp": 1797802584
   },
   {
