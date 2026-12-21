@@ -1,5 +1,25 @@
 [
   {
+    "id": 1797811487251,
+    "title": "BEIERMEI Creme Hidratante para Olhos NAD Bio Lifting Eye Cream 20ml Adeus Olheiras",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 199,00",
+    "price": "R$ 63,50",
+    "discount": "-68%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820l5-mqiip5kytuyodb",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1396264576%2F58254035718&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "beleza",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 12145,
+    "timestamp": 1797802584
+  },
+  {
     "id": 1797810744064,
     "title": "Scarpin Feminino Lumiss Slingback Salto Fino Baixo Tachas Bico Fino",
     "store": "shopee",
@@ -277,26 +297,6 @@
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 112025,
-    "timestamp": 1797715568
-  },
-  {
-    "id": 1797762262565,
-    "title": "Potes de Vidro de Mantimentos com Tampa de Bambu 11 Pçs Oikos",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 375,90",
-    "price": "R$ 149,90",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-8260a-mldzmgj1rpq8da",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F16462862610&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 108693,
     "timestamp": 1797715568
   },
   {
