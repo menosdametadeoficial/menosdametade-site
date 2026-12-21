@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797847262952,
+    "title": "Torneira para Pia de Cozinha Gourmet Bancada 4 Jatos Bica Alta Giro 360 Preta Cromada Dourada",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 296,90",
+    "price": "R$ 118,92",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lh-mqm6x6tudywwfd",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F350194951%2F22998148227&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 8435,
+    "timestamp": 1797802584
+  },
+  {
     "id": 1797818441501,
     "title": "Ugreen CAT8 Cabo Ethernet 40Gbps 2000MHz Durável De Nylon Trançado Internet Lan Para Laptops PS 4 Roteador RJ45",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 18263,
-    "timestamp": 1797802584
-  },
-  {
-    "id": 1797809650463,
-    "title": "Suporte Articulado Para 2 Monitores 13 a 32 Pistão a Gás Zinnia Nimbo 210 Branco, ZNO-ZNNBO210-WH01-V2",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 473,76",
-    "price": "R$ 190,90",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820m6-mqeqor4n1ts064",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F627750190%2F22198481911&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 12280,
     "timestamp": 1797802584
   },
   {
