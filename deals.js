@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797851537069,
+    "title": "Caixa Organizadora com Tampa de Bambu 12l Oikos",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 143,90",
+    "price": "R$ 56,90",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-82606-mleapn538s8y90",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F17368584746&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6404,
+    "timestamp": 1797802584
+  },
+  {
     "id": 1797850764556,
     "title": "Lixadeira Eletrica Profissional 350w Para Madeira Gesso Parede127/220V Lixadeira Orbital Roto Desoon",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 7084,
-    "timestamp": 1797802584
-  },
-  {
-    "id": 1797813344678,
-    "title": "Mini IP Câmera de Segurança Wi-fi Rosa com Áudio Bidirecional Visão Noturna e Sensor de Movimento - com App YOOSEE",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 250,99",
-    "price": "R$ 79,99",
-    "discount": "-68%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-824gs-melth02opt6of8",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1363055219%2F25541569167&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 13260,
     "timestamp": 1797802584
   },
   {
