@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797815059240,
+    "title": "YESOP Torneira Gourmet Cozinha Bancada Monocomando Premium Extensível Bica Tipo Cisne Inox Prata Escovada",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 399,00",
+    "price": "R$ 153,00",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lua2k6nc8y1s7c",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F464586953%2F23992930916&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6076,
+    "timestamp": 1797802584
+  },
+  {
     "id": 1797814424790,
     "title": "ANA1108 Kit 100 Anel Batoque Descartável Cola Micropigmentação Henna Cílios Sobrancelhas",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 10182,
-    "timestamp": 1797715568
-  },
-  {
-    "id": 1797766489835,
-    "title": "Saco para Armazenar Leite Materno 250ml com Dupla Vedação para Congelar e Organizar Porções KODI",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 29,00",
-    "price": "R$ 9,99",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lu-muabt8ftlnnmc2",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1721810104%2F58264915391&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5466,
     "timestamp": 1797715568
   },
   {
