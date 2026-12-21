@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797813344678,
+    "title": "Mini IP Câmera de Segurança Wi-fi Rosa com Áudio Bidirecional Visão Noturna e Sensor de Movimento - com App YOOSEE",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 250,99",
+    "price": "R$ 79,99",
+    "discount": "-68%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-824gs-melth02opt6of8",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1363055219%2F25541569167&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "tech",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 13260,
+    "timestamp": 1797802584
+  },
+  {
     "id": 1797812911948,
     "title": "Nagaraku Yy Forma Mão Tecido Premium Mink Luz Suave Cílios Naturais Extensão De Maquiagem Malha Net Cruz Cílios Postiços",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 10508,
-    "timestamp": 1797715568
-  },
-  {
-    "id": 1797764175747,
-    "title": "Capacho Tapete Emborrachado Antiderrapante Banheiro Versátil Duravel Confortavel",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 39,90",
-    "price": "R$ 15,90",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lx-mmg7zo7p26tga8",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F552896405%2F26393565522&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 7859,
     "timestamp": 1797715568
   },
   {
