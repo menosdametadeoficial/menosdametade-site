@@ -1,5 +1,25 @@
 [
   {
+    "id": 1797934919310,
+    "title": "Kit 3 potes de vidro 1,4L tampa de bambu herméticos quadrados - Tüd",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 213,90",
+    "price": "R$ 69,90",
+    "discount": "-67%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-82621-mlg6qcshfny94c",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F22397428301&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6720,
+    "timestamp": 1797889003
+  },
+  {
     "id": 1797934492722,
     "title": "MODUS Garrafa Térmica Galão Térmico 3.6L 2.4L Aço Inoxidável Para Camping Viagem Trabalho Academia",
     "store": "shopee",
@@ -1098,26 +1118,6 @@
     "verifiedMin": 1,
     "popularity": 5,
     "timestamp": 1797894898
-  },
-  {
-    "id": 1797896801366,
-    "title": "O Príncipe Maquiavel - Edição de Luxo Almofadada",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 49,90",
-    "price": "R$ 19,90",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m65uhsv4lzdcf1",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F18197296087&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 37274,
-    "timestamp": 1797889003
   },
   {
     "id": 1797896027792,
