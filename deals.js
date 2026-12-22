@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797935522491,
+    "title": "ANA1108 KIT 12 unidades Pincel de silicone para aplicação de máscara e esfoliação facial pincel",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 60,00",
+    "price": "R$ 20,61",
+    "discount": "-66%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820le-mmroh5y5kem8e8",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418205294%2F18231579473&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 9081,
+    "timestamp": 1797889003
+  },
+  {
     "id": 1797934919310,
     "title": "Kit 3 potes de vidro 1,4L tampa de bambu herméticos quadrados - Tüd",
     "store": "shopee",
@@ -1058,26 +1078,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 15,
     "timestamp": 1797883507
-  },
-  {
-    "id": 1797897540075,
-    "title": "Sandália Papete Moleca Feminina Glitter Brilho Confortável Macia Tiras Slide Rasteirinha EVA Casual",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 99,99",
-    "price": "R$ 39,99",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lu-mram8cv0em8733",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F371728614%2F23593058854&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 15599,
-    "timestamp": 1797889003
   },
   {
     "id": 1797896801960,
