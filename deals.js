@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797937035714,
+    "title": "Newpet Inox sensor Bebedouro Gato Acessórios para Animais de Estimação Fonte Para Gatos Tipo Fonte 3.2L - Bivolt",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 553,92",
+    "price": "R$ 199,92",
+    "discount": "-64%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjjokhhgnvnlfb",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F995716400%2F21999194201&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "pet",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 11193,
+    "timestamp": 1797889003
+  },
+  {
     "id": 1797936495383,
     "title": "SONGMICS Cesto organizador de roupas de algodão com alças, cesto de brinquedos para crianças, 60L, branco e marrom",
     "store": "shopee",
@@ -798,26 +818,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 35,
     "timestamp": 1797867625
-  },
-  {
-    "id": 1797899818482,
-    "title": "Os Códigos do Mindset da Prosperidade - Pablo Marçal | Capa Especial",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 79,99",
-    "price": "R$ 29,90",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lu6ejfh5bnmt51",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F12609721133&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 7052,
-    "timestamp": 1797889003
   },
   {
     "id": 1797899818188,
