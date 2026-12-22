@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797982691218,
+    "title": "Árvore de Natal 2.10/1.80/1.50 cm 850/650 Galhos Exclusiva Super Cheia Grande Luxo Decoração de Natal Oliver Home",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 299,90",
+    "price": "R$ 119,89",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m1-mudzhnuze6m9cb",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1540426526%2F23698892114&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 8455,
+    "timestamp": 1797975975
+  },
+  {
     "id": 1797939806235,
     "title": "32mm/44mm/58mm Branco Pins E Bottons 100 Kits Para Mecolour Máquina De Button",
     "store": "shopee",
@@ -518,26 +538,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1797900955
-  },
-  {
-    "id": 1797902179426,
-    "title": "Jarra de Vidro com Tampa de Bambu 1,2l - Oikos Natural",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 161,90",
-    "price": "R$ 49,90",
-    "discount": "-69%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-82629-mlejswmyrf9d0b",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F17862845722&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 6667,
-    "timestamp": 1797889003
   },
   {
     "id": 1797901384870,
