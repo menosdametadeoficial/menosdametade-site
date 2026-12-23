@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798054846327,
+    "title": "Agua book / Aquabook com Pincel Para Colorir Com Agua Livro Infantil Fazenda Fazendinha Animais",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 39,00",
+    "price": "R$ 14,69",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf4f8cn1gpvof4",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F313968882%2F22197613491&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 22792,
+    "timestamp": 1797975975
+  },
+  {
     "id": 1798054509636,
     "title": "OPK Relógio Masculino de Quartzo Aço Inox Impermeável E Luminoso Estilo Casual Presente Ideal 6026",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 5379,
-    "timestamp": 1797975975
-  },
-  {
-    "id": 1797985727730,
-    "title": "CRRJU Original Women Watch Top Luxo Marca De Aço Inoxidável Quadrado Design Criativo Discagem Moda Casual Negócios Esportes Quartzo À Prova D'água 5013 X",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 176,00",
-    "price": "R$ 69,99",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/cn-11134207-7qukw-lhn88mgnw73788",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F284926735%2F22291414975&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 7330,
     "timestamp": 1797975975
   },
   {
