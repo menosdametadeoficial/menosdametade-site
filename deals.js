@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798056235226,
+    "title": "Espelho Orgânico Pinterest 60x110cm Lapidado Decorativo Luxo Lavabo Quarto Sala Banheiro Escritório",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 399,90",
+    "price": "R$ 144,90",
+    "discount": "-64%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mcgc8ubesikh83",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F599271358%2F23092877608&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 25408,
+    "timestamp": 1797975975
+  },
+  {
     "id": 1798055334549,
     "title": "GOKOCO Escova alisadora alisamento instantâneo aquecimento rápido quatro configurações de temperatura íons negativos 3M",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 39917,
-    "timestamp": 1797975975
-  },
-  {
-    "id": 1797987513222,
-    "title": "YESOP Torneira Gourmet Cozinha Monocomando Cascata Multifuncional Extensível Bancada Inox 304 Prata Escovada",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 449,00",
-    "price": "R$ 179,99",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lh-mpa9kntd6ryda7",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1314813681%2F21897975855&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5220,
     "timestamp": 1797975975
   },
   {
