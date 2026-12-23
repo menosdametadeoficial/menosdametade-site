@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797990514847,
+    "title": "Livro Infantil 365 Desenhos Para Meninas Livro De Pintura Desenhos Para Colorir Rosa",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 39,90",
+    "price": "R$ 15,49",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjzzly5pyps2ef",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F313968882%2F21199262051&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 10147,
+    "timestamp": 1797975975
+  },
+  {
     "id": 1797989703413,
     "title": "Kit 3 Potes de Vidro P/ Mantimentos 1650ml C/ Tampa Bambu Oikos",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 7139,
-    "timestamp": 1797889003
-  },
-  {
-    "id": 1797937035714,
-    "title": "Newpet Inox sensor Bebedouro Gato Acessórios para Animais de Estimação Fonte Para Gatos Tipo Fonte 3.2L - Bivolt",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 553,92",
-    "price": "R$ 199,92",
-    "discount": "-64%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjjokhhgnvnlfb",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F995716400%2F21999194201&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "pet",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 11193,
     "timestamp": 1797889003
   },
   {
