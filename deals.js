@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798053753883,
+    "title": "Árvore de Natal 1,80m 540 Galhos Luxo Verde Pinheiro Natalino Enfeite Decorativo Alta Qualidade Conect Brinq Natal",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 229,90",
+    "price": "R$ 74,90",
+    "discount": "-67%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1x4ihvhnqq095",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F762139988%2F22493503840&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 12192,
+    "timestamp": 1797975975
+  },
+  {
     "id": 1798052972738,
     "title": "Kit 3 potes de vidro com tampa de bambu herméticos redondo 2L - Oikos",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 5357,
-    "timestamp": 1797975975
-  },
-  {
-    "id": 1797984420294,
-    "title": "Kit 6 Pote De Vidro Porta Tempero Mantimentos Redondo Borossilicato Tampa De Bambu 210ml",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 134,90",
-    "price": "R$ 49,99",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgnzynfaiigwa9",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F455103761%2F16400857293&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 84788,
     "timestamp": 1797975975
   },
   {
