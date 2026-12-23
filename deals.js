@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797988210072,
+    "title": "[OFFICIAL] Numbuzin No.9 NAD+ Volumetox Eye Cream Retinol 10ml · Retinal 20ml · Duo Set",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 241,68",
+    "price": "R$ 91,44",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-8258b-mwataspvsfet91",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F41713766789&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 39917,
+    "timestamp": 1797975975
+  },
+  {
     "id": 1797987513222,
     "title": "YESOP Torneira Gourmet Cozinha Monocomando Cascata Multifuncional Extensível Bancada Inox 304 Prata Escovada",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 22717,
-    "timestamp": 1797889003
-  },
-  {
-    "id": 1797935522491,
-    "title": "ANA1108 KIT 12 unidades Pincel de silicone para aplicação de máscara e esfoliação facial pincel",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 60,00",
-    "price": "R$ 20,61",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820le-mmroh5y5kem8e8",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418205294%2F18231579473&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 9081,
     "timestamp": 1797889003
   },
   {
