@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797985727730,
+    "title": "CRRJU Original Women Watch Top Luxo Marca De Aço Inoxidável Quadrado Design Criativo Discagem Moda Casual Negócios Esportes Quartzo À Prova D'água 5013 X",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 176,00",
+    "price": "R$ 69,99",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/cn-11134207-7qukw-lhn88mgnw73788",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F284926735%2F22291414975&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 7330,
+    "timestamp": 1797975975
+  },
+  {
     "id": 1797985087727,
     "title": "[OFFICIAL] Numbuzin No.9 NAD+ PDRN Glow Boosting Toner 150ml",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 5410,
-    "timestamp": 1797889003
-  },
-  {
-    "id": 1797933994954,
-    "title": "Jogo de Pratos Jantar Floralis Tramontina Porcelana Conjunto de Pratos Raso, Fundo e Sobremesa Kits",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 149,90",
-    "price": "R$ 54,90",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820m6-moto7l5zqbk635",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F637480448%2F19299325724&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 34450,
     "timestamp": 1797889003
   },
   {
