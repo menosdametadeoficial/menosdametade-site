@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797989703413,
+    "title": "Kit 3 Potes de Vidro P/ Mantimentos 1650ml C/ Tampa Bambu Oikos",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 183,90",
+    "price": "R$ 60,90",
+    "discount": "-67%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-82627-mle0ci2ozv2bc6",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F20100818374&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 7140,
+    "timestamp": 1797975975
+  },
+  {
     "id": 1797989093875,
     "title": "Bolsa Feminina Vittal Couro Legitimo Clutch Annelise Alça Corrente Compacta Elegante Versátil Leve Funcional Pequena",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 11193,
-    "timestamp": 1797889003
-  },
-  {
-    "id": 1797936495383,
-    "title": "SONGMICS Cesto organizador de roupas de algodão com alças, cesto de brinquedos para crianças, 60L, branco e marrom",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 278,00",
-    "price": "R$ 99,99",
-    "discount": "-64%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820ld-mmzvlgny9c7816",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1730265575%2F43680012426&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5077,
     "timestamp": 1797889003
   },
   {
