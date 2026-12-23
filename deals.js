@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798057921140,
+    "title": "Lilyeve Grow : Turn Exosome Brush Ampoule (30ml / 100ml / Refill 90ml / Prime 100ml/Gold/Pink/Blue/Caffeine 100ml)",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 188,81",
+    "price": "R$ 70,27",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-825a9-mwtj1ilsdh5357",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F41111959164&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 112358,
+    "timestamp": 1797975975
+  },
+  {
     "id": 1798057015478,
     "title": "beauty of joseon matte sun stick mugwort+camelia 18g",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 7140,
-    "timestamp": 1797975975
-  },
-  {
-    "id": 1797989093875,
-    "title": "Bolsa Feminina Vittal Couro Legitimo Clutch Annelise Alça Corrente Compacta Elegante Versátil Leve Funcional Pequena",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 299,90",
-    "price": "R$ 119,90",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820l9-mlf8nsr5e5fo85",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1242202312%2F42609017061&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 7866,
     "timestamp": 1797975975
   },
   {
