@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798068600814,
+    "title": "medicube zero Ampola De Poros De Tiro exosome De Um Dia 2000/7500 30ml , 2000 5ml",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 392,00",
+    "price": "R$ 156,42",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-7rdyh-ly099b3p0lfqfe",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F26105885449&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "beleza",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 12679,
+    "timestamp": 1798061816
+  },
+  {
     "id": 1798059640468,
     "title": "Meu Livro Sonoro Interativo - Português e Inglês - Amarelo",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 7222,
-    "timestamp": 1797975975
-  },
-  {
-    "id": 1798050297803,
-    "title": "Cartilha Caminho da Alfabetização Caligrafia Exercícios Atividades- Método Silábico",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 39,90",
-    "price": "R$ 14,69",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfonxs23cfet85",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F313968882%2F22197728277&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 13873,
     "timestamp": 1797975975
   },
   {
