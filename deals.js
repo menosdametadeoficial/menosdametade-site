@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797984056762,
+    "title": "Go Glam - Maquina De Pulseira Da Amizade",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 299,99",
+    "price": "R$ 114,76",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdwc-mc0zstiuceekba",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F341622697%2F23794205051&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 13276,
+    "timestamp": 1797975975
+  },
+  {
     "id": 1797983537799,
     "title": "Corretivo para a Área dos Olhos Under Eye Ruby Kisses 10ml Uc30b",
     "store": "shopee",
@@ -398,26 +418,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 0,
     "timestamp": 1797900366
-  },
-  {
-    "id": 1797903519976,
-    "title": "Máscara Banho De Verniz Forever Liss 250G",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 59,99",
-    "price": "R$ 21,90",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0d58ul3yusd89",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F427106553%2F12206969998&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 39878,
-    "timestamp": 1797889003
   },
   {
     "id": 1797903519666,
