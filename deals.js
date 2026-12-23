@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797985087727,
+    "title": "[OFFICIAL] Numbuzin No.9 NAD+ PDRN Glow Boosting Toner 150ml",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 358,61",
+    "price": "R$ 127,71",
+    "discount": "-64%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-8258a-mwatnxpo5rsyc4",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F41863764491&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5357,
+    "timestamp": 1797975975
+  },
+  {
     "id": 1797984420294,
     "title": "Kit 6 Pote De Vidro Porta Tempero Mantimentos Redondo Borossilicato Tampa De Bambu 210ml",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 34450,
-    "timestamp": 1797889003
-  },
-  {
-    "id": 1797933626672,
-    "title": "JBSARA Niacinamide 20 Glow Serum 1ml 1ea",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 10,00",
-    "price": "R$ 3,49",
-    "discount": "-65%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-82582-mr5ixzarcw0548",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F20595061903&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "beleza",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 25547,
     "timestamp": 1797889003
   },
   {
