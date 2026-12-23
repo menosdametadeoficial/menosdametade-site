@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1797986603858,
+    "title": "CURREN Men Watches Fashion Luxury Stainless Steel Band Causal Business Waterproof 8322",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 195,00",
+    "price": "R$ 74,99",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/b347818106cacabef714c8297466f0d3",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F392967703%2F9625256988&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5379,
+    "timestamp": 1797975975
+  },
+  {
     "id": 1797985727730,
     "title": "CRRJU Original Women Watch Top Luxo Marca De Aço Inoxidável Quadrado Design Criativo Discagem Moda Casual Negócios Esportes Quartzo À Prova D'água 5013 X",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 6720,
-    "timestamp": 1797889003
-  },
-  {
-    "id": 1797934492722,
-    "title": "MODUS Garrafa Térmica Galão Térmico 3.6L 2.4L Aço Inoxidável Para Camping Viagem Trabalho Academia",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 399,00",
-    "price": "R$ 160,99",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820le-muu31xpbxd6q7a",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1118395504%2F56863102655&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5410,
     "timestamp": 1797889003
   },
   {
