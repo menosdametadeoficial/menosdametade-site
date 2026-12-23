@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798069600160,
+    "title": "Pista Infantil de Carrinho Brinquedo Luz e Som com 3 Carrinhos Inclusos",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 229,90",
+    "price": "R$ 78,90",
+    "discount": "-66%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mttpodc27dvnfc",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F325008325%2F23793239956&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 9619,
+    "timestamp": 1798061816
+  },
+  {
     "id": 1798069084210,
     "title": "Sandália Rasteira Feminina Lumiss Enfeite Metalizado Confortável",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 11327,
-    "timestamp": 1797975975
-  },
-  {
-    "id": 1798051716616,
-    "title": "Medicube Capsule Cream 5types",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 390,00",
-    "price": "R$ 152,46",
-    "discount": "-61%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-82602-mm5u2x2frpc56b",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F41910312179&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "beleza",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 16365,
     "timestamp": 1797975975
   },
   {
