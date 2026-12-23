@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798058760987,
+    "title": "Newpet Inoxidável Bebedouro Para Gatos 3L Aço Inoxidável Distribuidor Super Silencioso E Com Filtro - BIVOLT",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 395,98",
+    "price": "R$ 151,99",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdw3-lzr2gcrb02gk95",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F995716400%2F22492921556&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "pet",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 9776,
+    "timestamp": 1797975975
+  },
+  {
     "id": 1798057921140,
     "title": "Lilyeve Grow : Turn Exosome Brush Ampoule (30ml / 100ml / Refill 90ml / Prime 100ml/Gold/Pink/Blue/Caffeine 100ml)",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 10147,
-    "timestamp": 1797975975
-  },
-  {
-    "id": 1797989703413,
-    "title": "Kit 3 Potes de Vidro P/ Mantimentos 1650ml C/ Tampa Bambu Oikos",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 183,90",
-    "price": "R$ 60,90",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-82627-mle0ci2ozv2bc6",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F20100818374&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 7140,
     "timestamp": 1797975975
   },
   {
