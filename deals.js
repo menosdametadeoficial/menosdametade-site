@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798069084210,
+    "title": "Sandália Rasteira Feminina Lumiss Enfeite Metalizado Confortável",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 159,90",
+    "price": "R$ 54,90",
+    "discount": "-66%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-md64r4u36ww1e4",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F40512008712&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 18286,
+    "timestamp": 1798061816
+  },
+  {
     "id": 1798068600814,
     "title": "medicube zero Ampola De Poros De Tiro exosome De Um Dia 2000/7500 30ml , 2000 5ml",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 16365,
-    "timestamp": 1797975975
-  },
-  {
-    "id": 1798050815407,
-    "title": "Sandália Papete Feminina Lumiss Enfeite Metalizado Blogueira Confortável",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 179,90",
-    "price": "R$ 59,90",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8g7tfqjedchf1",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F23898376841&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 7222,
     "timestamp": 1797975975
   },
   {
