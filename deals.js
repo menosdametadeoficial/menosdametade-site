@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798108413913,
+    "title": "Tênis Feminino Coca Cola Stream Leather Tênis Casual Confortável Tenis Couro Original Coca Cola",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 329,99",
+    "price": "R$ 129,69",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-824hy-mfml3u5iji1426",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1559054473%2F23898638594&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 7204,
+    "timestamp": 1798061816
+  },
+  {
     "id": 1798107954545,
     "title": "Tenis infantil Menina Tenis infantil Feminino Criança Sereia Rosa Tenis Menina",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 54825,
-    "timestamp": 1798061816
-  },
-  {
-    "id": 1798070085718,
-    "title": "Lovito Blusa Feminina Manga Comprida Assimétrica TSNS56BX321",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 71,90",
-    "price": "R$ 25,90",
-    "discount": "-64%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820m2-mqnn35cz8s8zf8",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1632995122%2F48502047365&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5221,
     "timestamp": 1798061816
   },
   {
