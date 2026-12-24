@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798076160664,
+    "title": "Carregador Baseus 30w Pd Carregamento Rápido Usb Tipo C Para iPhone 15 Pro Max",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 250,80",
+    "price": "R$ 91,90",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/cn-11134207-7qukw-lhhhhwrulwpv84",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F279868721%2F13301628532&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "tech",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 8514,
+    "timestamp": 1798061816
+  },
+  {
     "id": 1798075612973,
     "title": "[OFFICIAL] SKIN1004 Madagascar Tea-Trica Relief Ampoule 30ml/100ml",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 5060,
-    "timestamp": 1797975975
-  },
-  {
-    "id": 1798058760987,
-    "title": "Newpet Inoxidável Bebedouro Para Gatos 3L Aço Inoxidável Distribuidor Super Silencioso E Com Filtro - BIVOLT",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 395,98",
-    "price": "R$ 151,99",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdw3-lzr2gcrb02gk95",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F995716400%2F22492921556&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "pet",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 9776,
     "timestamp": 1797975975
   },
   {
