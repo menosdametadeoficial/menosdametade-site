@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798071212531,
+    "title": "Gaabor Aspirador de Pó 2 em 1 18000Pa Forte Sucção CW-18M02A",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 499,00",
+    "price": "R$ 189,00",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m0-mwzisehx94ht49",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1541348350%2F58264273644&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 13094,
+    "timestamp": 1798061816
+  },
+  {
     "id": 1798070546873,
     "title": "Kit 4 Potes de Vidro Tampa Bambu Quadrado Flat 250ml Oikos",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 12192,
-    "timestamp": 1797975975
-  },
-  {
-    "id": 1798052972738,
-    "title": "Kit 3 potes de vidro com tampa de bambu herméticos redondo 2L - Oikos",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 213,90",
-    "price": "R$ 68,90",
-    "discount": "-68%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/96acbbed39294a9072b3dc7e90716dfe",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F20900820096&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 33961,
     "timestamp": 1797975975
   },
   {
