@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798113165960,
+    "title": "Cadiveu Açaí Óleo De Tratamento - 60ml",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 123,25",
+    "price": "R$ 40,60",
+    "discount": "-67%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81ztv-mkkzufks4flu43",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1720866468%2F58205043151&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6226,
+    "timestamp": 1798061816
+  },
+  {
     "id": 1798112709768,
     "title": "Hidrabene Sérum Harmonizador Facial – Efeito V-Shape e Firmeza Harmonização Facial sem Agulhas",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 16594,
-    "timestamp": 1798061816
-  },
-  {
-    "id": 1798075216668,
-    "title": "Sandália Feminina Lumiss Rasteira Fisherman Confortável Bico Redondo Fivela",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 144,90",
-    "price": "R$ 48,90",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh9inl3qdlhg90",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F41721001761&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 34287,
     "timestamp": 1798061816
   },
   {
