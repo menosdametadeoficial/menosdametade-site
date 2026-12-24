@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798073731790,
+    "title": "A Arte da Guerra - Sun Tzu - Edição de Luxo",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 49,90",
+    "price": "R$ 19,90",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lp-mnn56ik4z7cx0c",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F22292201834&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 27490,
+    "timestamp": 1798061816
+  },
+  {
     "id": 1798073393345,
     "title": "GOKOCO Escova alisadora alisamento instantâneo aquecimento rápido quatro configurações de temperatura íons negativos 3M",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 25408,
-    "timestamp": 1797975975
-  },
-  {
-    "id": 1798054846327,
-    "title": "Agua book / Aquabook com Pincel Para Colorir Com Agua Livro Infantil Fazenda Fazendinha Animais",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 39,00",
-    "price": "R$ 14,69",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf4f8cn1gpvof4",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F313968882%2F22197613491&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 22792,
     "timestamp": 1797975975
   },
   {
