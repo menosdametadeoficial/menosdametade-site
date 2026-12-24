@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798075612973,
+    "title": "[OFFICIAL] SKIN1004 Madagascar Tea-Trica Relief Ampoule 30ml/100ml",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 154,88",
+    "price": "R$ 49,03",
+    "discount": "-68%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-823oc-mp99c8llkuffa6",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F18876090336&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 16594,
+    "timestamp": 1798061816
+  },
+  {
     "id": 1798075216668,
     "title": "Sandália Feminina Lumiss Rasteira Fisherman Confortável Bico Redondo Fivela",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 9776,
-    "timestamp": 1797975975
-  },
-  {
-    "id": 1798057921140,
-    "title": "Lilyeve Grow : Turn Exosome Brush Ampoule (30ml / 100ml / Refill 90ml / Prime 100ml/Gold/Pink/Blue/Caffeine 100ml)",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 188,81",
-    "price": "R$ 70,27",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-825a9-mwtj1ilsdh5357",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F41111959164&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 112358,
     "timestamp": 1797975975
   },
   {
