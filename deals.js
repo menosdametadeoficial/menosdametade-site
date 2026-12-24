@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798075216668,
+    "title": "Sandália Feminina Lumiss Rasteira Fisherman Confortável Bico Redondo Fivela",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 144,90",
+    "price": "R$ 48,90",
+    "discount": "-66%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh9inl3qdlhg90",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F41721001761&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 34287,
+    "timestamp": 1798061816
+  },
+  {
     "id": 1798074638230,
     "title": "Escova secador Modeladora Taiff Oval Easy Pink Original",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 112358,
-    "timestamp": 1797975975
-  },
-  {
-    "id": 1798057015478,
-    "title": "beauty of joseon matte sun stick mugwort+camelia 18g",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 190,50",
-    "price": "R$ 70,50",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-7renk-m2rq44xzuc95d4",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F21177015685&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 10195,
     "timestamp": 1797975975
   },
   {
