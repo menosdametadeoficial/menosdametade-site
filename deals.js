@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798107078779,
+    "title": "ANA1108 Kit 100 Anel Batoque Descartável Cola Micropigmentação Henna Cílios Sobrancelhas",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 30,00",
+    "price": "R$ 11,77",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m6-msygdmb9asjo18",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418205294%2F23991268617&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 7609,
+    "timestamp": 1798061816
+  },
+  {
     "id": 1798106413119,
     "title": "Espelho Grande do Pinterest Retrô Corpo Inteiro 110x60cm Moldura Couro 3cm - Mod. Flame",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 9619,
-    "timestamp": 1798061816
-  },
-  {
-    "id": 1798069084210,
-    "title": "Sandália Rasteira Feminina Lumiss Enfeite Metalizado Confortável",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 159,90",
-    "price": "R$ 54,90",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-md64r4u36ww1e4",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F40512008712&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 18286,
     "timestamp": 1798061816
   },
   {
