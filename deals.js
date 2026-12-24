@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798114143627,
+    "title": "ANA 1108 Frasco Pump Espumador Com Escova De Silicone Para Limpeza Facial Skin Care 120ml/150ml",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 30,00",
+    "price": "R$ 11,69",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134201-820lw-mqxo7glo579i89",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418205294%2F22138802790&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 79142,
+    "timestamp": 1798061816
+  },
+  {
     "id": 1798113774294,
     "title": "O Pequeno Príncipe - Edição de Luxo",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 11492,
-    "timestamp": 1798061816
-  },
-  {
-    "id": 1798076160664,
-    "title": "Carregador Baseus 30w Pd Carregamento Rápido Usb Tipo C Para iPhone 15 Pro Max",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 250,80",
-    "price": "R$ 91,90",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/cn-11134207-7qukw-lhhhhwrulwpv84",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F279868721%2F13301628532&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 8514,
     "timestamp": 1798061816
   },
   {
