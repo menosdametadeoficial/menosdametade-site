@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798111347767,
+    "title": "Gaabor Processador Multislice 2L 300W Compacto Cozinha Triturador MG-15M02A",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 499,00",
+    "price": "R$ 189,00",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m7-mwl54k6h1q809a",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1925728473%2F58267992952&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 33342,
+    "timestamp": 1798061816
+  },
+  {
     "id": 1798110555907,
     "title": "BETTDOW Protetor de ecrã para tablet adequado para iPad Pro 11 12,9 10 9 8 7 6 10,2 polegadas Air 4/ 5/ 3/ 2 Mini 6",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 13539,
-    "timestamp": 1798061816
-  },
-  {
-    "id": 1798072547521,
-    "title": "Splash Sprinkler Pad Piscina Chafariz Infantil 250*100cm",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 199,00",
-    "price": "R$ 79,99",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkeqmlf19s76d3",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F534109767%2F23793154323&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 6616,
     "timestamp": 1798061816
   },
   {
