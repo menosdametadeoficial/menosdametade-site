@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798076850866,
+    "title": "Sandália Feminina Lumiss Salto Alto Bloco Tule Flor Bico Quadrado Confortável",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 249,90",
+    "price": "R$ 85,90",
+    "discount": "-66%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-md0hlzgxna5u13",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F28589500260&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 11492,
+    "timestamp": 1798061816
+  },
+  {
     "id": 1798076160664,
     "title": "Carregador Baseus 30w Pd Carregamento Rápido Usb Tipo C Para iPhone 15 Pro Max",
     "store": "shopee",
@@ -278,26 +298,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 12679,
     "timestamp": 1798061816
-  },
-  {
-    "id": 1798059640468,
-    "title": "Meu Livro Sonoro Interativo - Português e Inglês - Amarelo",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 129,90",
-    "price": "R$ 49,90",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-823rb-mparuzfdyhvy10",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F50211995521&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5060,
-    "timestamp": 1797975975
   },
   {
     "id": 1797904184545,
