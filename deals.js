@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798112169667,
+    "title": "Kit de 3 porta sabão em pó 2,3L com copo dosador e travas de lavanderia - Oikos",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 283,90",
+    "price": "R$ 111,90",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-8262u-mlg3lbluf4sl1a",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F21797514952&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 16217,
+    "timestamp": 1798061816
+  },
+  {
     "id": 1798111713259,
     "title": "Medicube PDRN Collagen Gua Sha Neck Wrinkle Cream 90g",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 34003,
-    "timestamp": 1798061816
-  },
-  {
-    "id": 1798073731790,
-    "title": "A Arte da Guerra - Sun Tzu - Edição de Luxo",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 49,90",
-    "price": "R$ 19,90",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lp-mnn56ik4z7cx0c",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F22292201834&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 27490,
     "timestamp": 1798061816
   },
   {
