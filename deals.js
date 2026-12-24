@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798106413119,
+    "title": "Espelho Grande do Pinterest Retrô Corpo Inteiro 110x60cm Moldura Couro 3cm - Mod. Flame",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 398,90",
+    "price": "R$ 154,90",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjicrrvpxpfl16",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F599271358%2F19699185266&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 32869,
+    "timestamp": 1798061816
+  },
+  {
     "id": 1798076850866,
     "title": "Sandália Feminina Lumiss Salto Alto Bloco Tule Flor Bico Quadrado Confortável",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 18286,
-    "timestamp": 1798061816
-  },
-  {
-    "id": 1798068600814,
-    "title": "medicube zero Ampola De Poros De Tiro exosome De Um Dia 2000/7500 30ml , 2000 5ml",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 392,00",
-    "price": "R$ 156,42",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-7rdyh-ly099b3p0lfqfe",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F26105885449&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "beleza",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 12679,
     "timestamp": 1798061816
   },
   {
