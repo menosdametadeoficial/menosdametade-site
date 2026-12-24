@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798107954545,
+    "title": "Tenis infantil Menina Tenis infantil Feminino Criança Sereia Rosa Tenis Menina",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 199,90",
+    "price": "R$ 79,96",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820l7-mritvtqfy80444",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F499950777%2F42921728967&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 20455,
+    "timestamp": 1798061816
+  },
+  {
     "id": 1798107078779,
     "title": "ANA1108 Kit 100 Anel Batoque Descartável Cola Micropigmentação Henna Cílios Sobrancelhas",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 5221,
-    "timestamp": 1798061816
-  },
-  {
-    "id": 1798069600160,
-    "title": "Pista Infantil de Carrinho Brinquedo Luz e Som com 3 Carrinhos Inclusos",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 229,90",
-    "price": "R$ 78,90",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mttpodc27dvnfc",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F325008325%2F23793239956&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 9619,
     "timestamp": 1798061816
   },
   {
