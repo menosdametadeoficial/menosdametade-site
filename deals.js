@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798195948366,
+    "title": "MODUS Garrafa Térmica Galão Térmico 3.6L 2.4L Aço Inoxidável Para Camping Viagem Trabalho Academia",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 399,00",
+    "price": "R$ 160,99",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820le-muu31xpbxd6q7a",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1118395504%2F56863102655&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5498,
+    "timestamp": 1798148207
+  },
+  {
     "id": 1798195498106,
     "title": "Coleção Meu Primeiro Livro -  Kit com 4 Livros",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 7399,
-    "timestamp": 1798148207
-  },
-  {
-    "id": 1798158348038,
-    "title": "Colchão Pra Camping Inflável Automático De Casal Sleeping Pad Ar Externo Portátil 190 *120*5 Cm Com Travesseiro",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 550,00",
-    "price": "R$ 199,00",
-    "discount": "-64%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lb-mqr4jmrosrurea",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1063922972%2F21299595373&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5809,
     "timestamp": 1798148207
   },
   {
