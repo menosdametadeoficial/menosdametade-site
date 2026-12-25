@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798242236120,
+    "title": "HUAWEI FreeBuds SE 2 | Fone de Ouvido Sem Fio | Até 40 Horas de Bateria | Compacto e Confortável",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 399,99",
+    "price": "R$ 129,00",
+    "discount": "-68%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lq-mu6bbmdmauptf8",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1494995608%2F19399649615&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "tech",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 8739,
+    "timestamp": 1798233970
+  },
+  {
     "id": 1798197946495,
     "title": "Curren Relógio De Ouro Das Mulheres Relógios Senhoras 9007 Das Mulheres De Aço Pulseira Relógios Relógio Feminino Relogio Feminino Montre Femme 9007",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 10750,
-    "timestamp": 1798148207
-  },
-  {
-    "id": 1798160279563,
-    "title": "NIBOSI Relógio Masculino De Moda Simples De Quartzo Luminoso À Prova D'água 2632",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 159,00",
-    "price": "R$ 61,99",
-    "discount": "-61%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/cn-11134207-7r98o-lsl0vf5992ot81",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F274891835%2F24417083584&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 8252,
     "timestamp": 1798148207
   },
   {
