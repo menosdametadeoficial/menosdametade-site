@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798163115971,
+    "title": "Kit 4 potes de vidro 600ml tampa de bambu herméticos redondos - Tüd",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 156,90",
+    "price": "R$ 47,90",
+    "discount": "-69%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-82621-mlg6vo0ub2mc3c",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F19399231081&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5453,
+    "timestamp": 1798148207
+  },
+  {
     "id": 1798162484443,
     "title": "Medicube TXA Trace Toning Serum 30ml",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 6165,
-    "timestamp": 1798061816
-  },
-  {
-    "id": 1798115695088,
-    "title": "[OFFICIAL] Numbuzin No.9 NAD+ Bio Lifting-sil Essence 50ml / 30ml",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 350,00",
-    "price": "R$ 129,97",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-8259c-mwatfyn54lqca3",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F27620799823&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 24122,
     "timestamp": 1798061816
   },
   {
