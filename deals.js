@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798162484443,
+    "title": "Medicube TXA Trace Toning Serum 30ml",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 320,00",
+    "price": "R$ 124,00",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-82587-mruzp238f18l4c",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F27276769053&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "beleza",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5057,
+    "timestamp": 1798148207
+  },
+  {
     "id": 1798161816552,
     "title": "NAVIFORCE 8023 Relógio De Pulso Casual Esportivo Masculino Militar De Quartzo Analógico Com Data De Couro Pulseira",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 24122,
-    "timestamp": 1798061816
-  },
-  {
-    "id": 1798115145413,
-    "title": "GOKOCO Secador de Cabelo de Alta Velocidade Secador de Cabelo Profissional 1500W Alta Velocida de 2Minutos Secagem Rápid",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 500,00",
-    "price": "R$ 199,00",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lg-msbapxbqlh52fe",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1078551010%2F23199035279&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "beleza",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 64152,
     "timestamp": 1798061816
   },
   {
