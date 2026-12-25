@@ -1,5 +1,25 @@
 [
   {
+    "id": 1798160279563,
+    "title": "NIBOSI Relógio Masculino De Moda Simples De Quartzo Luminoso À Prova D'água 2632",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 159,00",
+    "price": "R$ 61,99",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/cn-11134207-7r98o-lsl0vf5992ot81",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F274891835%2F24417083584&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 8252,
+    "timestamp": 1798148207
+  },
+  {
     "id": 1798159709913,
     "title": "Porta Sabonete Líquido Duplo com Suporte para Esponja 280ml Preto Vidro Lyor Dispenser Pia Cozinha Banheiro e Lavanderia",
     "store": "shopee",
@@ -277,26 +297,6 @@
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 79142,
-    "timestamp": 1798061816
-  },
-  {
-    "id": 1798113774294,
-    "title": "O Pequeno Príncipe - Edição de Luxo",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 59,90",
-    "price": "R$ 19,90",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m65uhsv4gd3kf5",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F18198867800&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 25594,
     "timestamp": 1798061816
   },
   {
