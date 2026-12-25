@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798193617137,
+    "title": "Piscina Inflável Chafariz Infantil Splash Sprinkler Esteira 170cm",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 229,00",
+    "price": "R$ 79,99",
+    "discount": "-65%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/82a80baaeeef735db7fc71576c93e619",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F534109767%2F22792398082&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 34063,
+    "timestamp": 1798148207
+  },
+  {
     "id": 1798193160901,
     "title": "Bota Coturno Infantil Menino e Menina Preto Cano Curto com Cadarço e Solado Tratorado Inverno 28 ao 39",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 22795,
-    "timestamp": 1798148207
-  },
-  {
-    "id": 1798156175452,
-    "title": "Potes Herméticos Porta Mantimentos Vidro Retangular Kit 3 4 5 6 10 12 Un 370 640 1040ml Marmita GP Home",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 189,00",
-    "price": "R$ 70,99",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-me61wzcefx8h10",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1270189717%2F22293819343&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 16462,
     "timestamp": 1798148207
   },
   {
