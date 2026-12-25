@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798197946495,
+    "title": "Curren Relógio De Ouro Das Mulheres Relógios Senhoras 9007 Das Mulheres De Aço Pulseira Relógios Relógio Feminino Relogio Feminino Montre Femme 9007",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 205,00",
+    "price": "R$ 69,99",
+    "discount": "-66%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/af7f4b96fdd9264ed26d543bda4c14c4",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F392967703%2F4180287339&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 17016,
+    "timestamp": 1798148207
+  },
+  {
     "id": 1798196463919,
     "title": "SONGMICS Cesto organizador de roupas de algodão com alças, cesto de brinquedos para crianças, 60L, branco e marrom",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 8252,
-    "timestamp": 1798148207
-  },
-  {
-    "id": 1798159709913,
-    "title": "Porta Sabonete Líquido Duplo com Suporte para Esponja 280ml Preto Vidro Lyor Dispenser Pia Cozinha Banheiro e Lavanderia",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 140,00",
-    "price": "R$ 52,90",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820l5-mu2388y3f8jnf1",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F869809385%2F41978431309&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 6532,
     "timestamp": 1798148207
   },
   {
