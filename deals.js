@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798157688375,
+    "title": "Bota infantil Menina 20ao36 Botinha Infantil Feminina Coturno Infantil Menina Bota Infantil Feminina",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 199,90",
+    "price": "R$ 79,96",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lx-mrt7caqew6px8c",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F499950777%2F22998431606&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 12474,
+    "timestamp": 1798148207
+  },
+  {
     "id": 1798157202882,
     "title": "Kit 2x Cresce X4 Total 60 Cápsulas - 2 Meses Nutrilibrium",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 16217,
-    "timestamp": 1798061816
-  },
-  {
-    "id": 1798111713259,
-    "title": "Medicube PDRN Collagen Gua Sha Neck Wrinkle Cream 90g",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 650,00",
-    "price": "R$ 196,00",
-    "discount": "-70%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-825b4-mrb4z7pvzjeq53",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F57214519785&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "beleza",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 13090,
     "timestamp": 1798061816
   },
   {
