@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798163931975,
+    "title": "Coleção Mundo dos Dinossauros - Dinossauro Brinquedo Realista T-Rex Articulado + Livro",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 69,90",
+    "price": "R$ 26,99",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1o5vlnduyo87a",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F313968882%2F23593488698&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5585,
+    "timestamp": 1798148207
+  },
+  {
     "id": 1798163115971,
     "title": "Kit 4 potes de vidro 600ml tampa de bambu herméticos redondos - Tüd",
     "store": "shopee",
@@ -278,26 +298,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 8421,
     "timestamp": 1798148207
-  },
-  {
-    "id": 1798116151229,
-    "title": "Sapatilha Feminina Domidona Enfeite Laço Confortável Elegante Da Moda",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 99,90",
-    "price": "R$ 39,90",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgquzknuu2v9e5",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F318538641%2F18896976954&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 6165,
-    "timestamp": 1798061816
   },
   {
     "id": 1797904184545,
