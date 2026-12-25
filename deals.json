@@ -1,5 +1,25 @@
 [
   {
+    "id": 1798159709913,
+    "title": "Porta Sabonete Líquido Duplo com Suporte para Esponja 280ml Preto Vidro Lyor Dispenser Pia Cozinha Banheiro e Lavanderia",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 140,00",
+    "price": "R$ 52,90",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820l5-mu2388y3f8jnf1",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F869809385%2F41978431309&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6532,
+    "timestamp": 1798148207
+  },
+  {
     "id": 1798159254353,
     "title": "Pijama Infantil Bebê Menina Manga Curta com Estampas Fofas e Conforto Roupa para dormir Bebê Feminino Verão Calor L06",
     "store": "shopee",
@@ -277,26 +297,6 @@
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 25594,
-    "timestamp": 1798061816
-  },
-  {
-    "id": 1798113165960,
-    "title": "Cadiveu Açaí Óleo De Tratamento - 60ml",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 123,25",
-    "price": "R$ 40,60",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81ztv-mkkzufks4flu43",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1720866468%2F58205043151&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 6226,
     "timestamp": 1798061816
   },
   {
