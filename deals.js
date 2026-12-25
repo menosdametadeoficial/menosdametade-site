@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798192825018,
+    "title": "OPK Relógio Masculino À Prova D'Água Em Aço Inoxidável Luxuoso Original Casual 8135",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 256,00",
+    "price": "R$ 79,99",
+    "discount": "-69%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgmys5is505jc6",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1590001727%2F23198820935&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6784,
+    "timestamp": 1798148207
+  },
+  {
     "id": 1798163931975,
     "title": "Coleção Mundo dos Dinossauros - Dinossauro Brinquedo Realista T-Rex Articulado + Livro",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 59475,
-    "timestamp": 1798148207
-  },
-  {
-    "id": 1798155444311,
-    "title": "Mediheal Essential/Derma Plus/Ampola/Gel/Máscara Bolha Pacote 1ea",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 30,00",
-    "price": "R$ 11,98",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-7repr-m2t32ft0uw19d6",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F13849103363&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 8421,
     "timestamp": 1798148207
   },
   {
