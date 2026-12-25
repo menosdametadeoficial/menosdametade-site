@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798194802503,
+    "title": "Garrafa Térmica Café 500ml Inox 304 Sem BPA 24h Gelada 12h Quente para Academia, Futebol e Treino Diário",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 99,00",
+    "price": "R$ 31,99",
+    "discount": "-68%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820me-mvy0j2ytpgch16",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1543737245%2F22794158252&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 35137,
+    "timestamp": 1798148207
+  },
+  {
     "id": 1798194436154,
     "title": "Os Códigos do Mindset da Prosperidade - Pablo Marçal | Capa Especial",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 12474,
-    "timestamp": 1798148207
-  },
-  {
-    "id": 1798157202882,
-    "title": "Kit 2x Cresce X4 Total 60 Cápsulas - 2 Meses Nutrilibrium",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 119,87",
-    "price": "R$ 45,90",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjtsx7vc6ww270",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F443076516%2F58253904938&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 10387,
     "timestamp": 1798148207
   },
   {
