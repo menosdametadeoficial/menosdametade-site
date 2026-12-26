@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798284999986,
+    "title": "Corretivo para a Área dos Olhos Under Eye Ruby Kisses 10ml Uc30b",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 110,26",
+    "price": "R$ 39,89",
+    "discount": "-64%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mepqfmt4ks8y00",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1051446617%2F22097734839&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "beleza",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 11422,
+    "timestamp": 1798233970
+  },
+  {
     "id": 1798284278311,
     "title": "Tenis De Menina Infantil Feminino Menina Infantil",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 10072,
-    "timestamp": 1798233970
-  },
-  {
-    "id": 1798246384567,
-    "title": "Splash Pad Sprinkler Esteira 170cm Piscina Inflável Infantil Duas Cores BRASTOY",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 229,00",
-    "price": "R$ 79,90",
-    "discount": "-65%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lh-muhjxhs26by837",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F497594085%2F8783946185&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 13359,
     "timestamp": 1798233970
   },
   {
