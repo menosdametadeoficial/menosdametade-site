@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798283882800,
+    "title": "CURREN New Stainless Steel Men's Watch Fashion Casual Sports Waterproof 8361X",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 295,00",
+    "price": "R$ 93,99",
+    "discount": "-68%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/f084193f94884c3c0149f8adec29f581",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F392967703%2F11703531286&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 7916,
+    "timestamp": 1798233970
+  },
+  {
     "id": 1798282973455,
     "title": "32mm/44mm/58mm Branco Pins E Bottons 100 Kits Para Mecolour Máquina De Button",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 23542,
-    "timestamp": 1798233970
-  },
-  {
-    "id": 1798244957600,
-    "title": "O Pequeno Príncipe - Antoine de Saint-Exupéry | Luxo Capa Dura",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 59,90",
-    "price": "R$ 19,90",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lh-mpaqneg124g060",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F44431073323&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 8806,
     "timestamp": 1798233970
   },
   {
