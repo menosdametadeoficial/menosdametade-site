@@ -1,5 +1,25 @@
 [
   {
+    "id": 1798310920029,
+    "title": "Medicube Capsule Cream 5types",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 390,00",
+    "price": "R$ 152,46",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-82602-mm5u2x2frpc56b",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F41910312179&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "beleza",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 16423,
+    "timestamp": 1798233970
+  },
+  {
     "id": 1798287672564,
     "title": "Kit 3 potes de vidro 2L tampa de bambu herméticos - Tud",
     "store": "shopee",
@@ -277,26 +297,6 @@
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 86275,
-    "timestamp": 1798233970
-  },
-  {
-    "id": 1798279228477,
-    "title": "Brossard Camisa Social Masculina Premium Não Amassa e Respirável Slim Fit - Casual Trabalho",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 198,00",
-    "price": "R$ 79,80",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-md02qtjz3jg259",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F935093146%2F20999845025&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5114,
     "timestamp": 1798233970
   },
   {
