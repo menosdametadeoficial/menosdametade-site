@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798311791779,
+    "title": "Kit 4 Potes De Vidro P/ Mantimentos 600ml c/ Tampa Bambu",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 172,90",
+    "price": "R$ 56,90",
+    "discount": "-67%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-8261u-mle09ya4atj718",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F17162822565&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 11324,
+    "timestamp": 1798233970
+  },
+  {
     "id": 1798310920029,
     "title": "Medicube Capsule Cream 5types",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 12297,
-    "timestamp": 1798233970
-  },
-  {
-    "id": 1798279646399,
-    "title": "Bumbum Cream 200g Creme Tratamento Redutor de Celulite Estrias Hidratante Corporal Ação Termogênica",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 248,90",
-    "price": "R$ 96,98",
-    "discount": "-61%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lw-msefkeffmm1037",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F500017527%2F12936317186&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "beleza",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 86275,
     "timestamp": 1798233970
   },
   {
