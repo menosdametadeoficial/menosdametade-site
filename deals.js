@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798250200926,
+    "title": "PARAFUSADEIRA E FURADEIRA A BATERIA PF21B2 21V COM DUAS BATERIAS F02 4979 - FALASCA",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 267,90",
+    "price": "R$ 105,60",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-824ij-mefom612h69td4",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F335244857%2F41018235013&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 17301,
+    "timestamp": 1798233970
+  },
+  {
     "id": 1798249532447,
     "title": "Bandeja Retangular de Bambu com Alças - Oikos",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 5498,
-    "timestamp": 1798148207
-  },
-  {
-    "id": 1798195498106,
-    "title": "Coleção Meu Primeiro Livro -  Kit com 4 Livros",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 119,60",
-    "price": "R$ 45,90",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lu0nu60f80v912",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F18296902086&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 22741,
     "timestamp": 1798148207
   },
   {
