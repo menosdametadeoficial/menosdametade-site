@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798329506374,
+    "title": "MODUS Garrafa Térmica Isolada a Vácuo De Inox 1700ml Grande Capacidade",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 289,00",
+    "price": "R$ 99,99",
+    "discount": "-65%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkapa90psf0geb",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F534109767%2F23792061097&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 29819,
+    "timestamp": 1798321032
+  },
+  {
     "id": 1798318860395,
     "title": "Meu Livro Sonoro Interativo - Português e Inglês - Amarelo",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 11754,
-    "timestamp": 1798233970
-  },
-  {
-    "id": 1798281182983,
-    "title": "Kit 6 Pote De Vidro Porta Tempero Mantimentos Redondo Borossilicato Tampa De Bambu 210ml",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 134,90",
-    "price": "R$ 49,99",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgnzynfaiigwa9",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F455103761%2F16400857293&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 84794,
     "timestamp": 1798233970
   },
   {
