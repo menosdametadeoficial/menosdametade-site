@@ -1,5 +1,25 @@
 [
   {
+    "id": 1798281182983,
+    "title": "Kit 6 Pote De Vidro Porta Tempero Mantimentos Redondo Borossilicato Tampa De Bambu 210ml",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 134,90",
+    "price": "R$ 49,99",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgnzynfaiigwa9",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F455103761%2F16400857293&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 84794,
+    "timestamp": 1798233970
+  },
+  {
     "id": 1798280402054,
     "title": "Suporte Articulado Para 2 Monitores 13 a 32 Pistão a Gás Zinnia Nimbo 210 Branco, ZNO-ZNNBO210-WH01-V2",
     "store": "shopee",
@@ -277,26 +297,6 @@
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 17994,
-    "timestamp": 1798233970
-  },
-  {
-    "id": 1798242236120,
-    "title": "HUAWEI FreeBuds SE 2 | Fone de Ouvido Sem Fio | Até 40 Horas de Bateria | Compacto e Confortável",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 399,99",
-    "price": "R$ 129,00",
-    "discount": "-68%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lq-mu6bbmdmauptf8",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1494995608%2F19399649615&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 8739,
     "timestamp": 1798233970
   },
   {
