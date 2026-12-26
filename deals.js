@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798247741597,
+    "title": "Kit 3 potes de vidro 1,6L tampa de bambu herméticos redondos - Tüd",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 213,90",
+    "price": "R$ 67,90",
+    "discount": "-68%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-8262h-mlg6ry5vhgcj99",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F22397428315&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 7178,
+    "timestamp": 1798233970
+  },
+  {
     "id": 1798247015846,
     "title": "Mocassim Feminino Lumiss Bico Redondo Confortável Enfeite Metalizado Dourado",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 7067,
-    "timestamp": 1798148207
-  },
-  {
-    "id": 1798193617137,
-    "title": "Piscina Inflável Chafariz Infantil Splash Sprinkler Esteira 170cm",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 229,00",
-    "price": "R$ 79,99",
-    "discount": "-65%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/82a80baaeeef735db7fc71576c93e619",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F534109767%2F22792398082&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 34063,
     "timestamp": 1798148207
   },
   {
