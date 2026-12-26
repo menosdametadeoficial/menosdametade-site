@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798280402054,
+    "title": "Suporte Articulado Para 2 Monitores 13 a 32 Pistão a Gás Zinnia Nimbo 210 Branco, ZNO-ZNNBO210-WH01-V2",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 473,76",
+    "price": "R$ 190,90",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m6-mqeqor4n1ts064",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F627750190%2F22198481911&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "tech",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 12297,
+    "timestamp": 1798233970
+  },
+  {
     "id": 1798279646399,
     "title": "Bumbum Cream 200g Creme Tratamento Redutor de Celulite Estrias Hidratante Corporal Ação Termogênica",
     "store": "shopee",
@@ -278,26 +298,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 8739,
     "timestamp": 1798233970
-  },
-  {
-    "id": 1798197946495,
-    "title": "Curren Relógio De Ouro Das Mulheres Relógios Senhoras 9007 Das Mulheres De Aço Pulseira Relógios Relógio Feminino Relogio Feminino Montre Femme 9007",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 205,00",
-    "price": "R$ 69,99",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/af7f4b96fdd9264ed26d543bda4c14c4",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F392967703%2F4180287339&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 17016,
-    "timestamp": 1798148207
   },
   {
     "id": 1797904184545,
