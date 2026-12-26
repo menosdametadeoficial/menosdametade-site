@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798286941612,
+    "title": "ANA1108-12 Kits de 8 mini Conjunto De Pincéis De Maquiagem",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 100,00",
+    "price": "R$ 35,88",
+    "discount": "-64%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdy9-m0u25g6inavd44",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418205294%2F20597875246&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "beleza",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 16936,
+    "timestamp": 1798233970
+  },
+  {
     "id": 1798286245925,
     "title": "VT Cosmetics Reedle Shot Essence 6types (50/100/300/700/1000/PDRN)",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 7584,
-    "timestamp": 1798233970
-  },
-  {
-    "id": 1798248620121,
-    "title": "ANUA Niacinamida 10 % TXA 4 Soro Corretor De Manchas Escuras 10ml 30ml",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 183,39",
-    "price": "R$ 65,99",
-    "discount": "-64%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-8259q-mwjn0uucr8ju0a",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F25722876242&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 27565,
     "timestamp": 1798233970
   },
   {
