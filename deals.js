@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798287672564,
+    "title": "Kit 3 potes de vidro 2L tampa de bambu herméticos - Tud",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 190,90",
+    "price": "R$ 69,90",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7rcd5-ltfw46uq9wv71e",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F20499234735&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 19781,
+    "timestamp": 1798233970
+  },
+  {
     "id": 1798287277037,
     "title": "Livro Infantil 365 Atividades Bíblicas Para Crianças Livro de colorir, Atividades, Educativos",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 5114,
-    "timestamp": 1798233970
-  },
-  {
-    "id": 1798250200926,
-    "title": "PARAFUSADEIRA E FURADEIRA A BATERIA PF21B2 21V COM DUAS BATERIAS F02 4979 - FALASCA",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 267,90",
-    "price": "R$ 105,60",
-    "discount": "-61%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-824ij-mefom612h69td4",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F335244857%2F41018235013&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 17301,
     "timestamp": 1798233970
   },
   {
