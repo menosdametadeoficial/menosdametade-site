@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798368362006,
+    "title": "senka perfect whip foam cleansing 7type 100ml, 120ml, 150ml * Category",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 208,03",
+    "price": "R$ 79,21",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-7renh-m2uby0k7mw9t11",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F22119965071&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 13961,
+    "timestamp": 1798321032
+  },
+  {
     "id": 1798367875685,
     "title": "UGREEN USB 3A Type C Cable Support QC 3.0 Fast Charging Cabo Tipo C Nylon Braid Data Cable for Samsung/HUAWEI",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 30705,
-    "timestamp": 1798321032
-  },
-  {
-    "id": 1798330868137,
-    "title": "Torneira para tanque ou jardim, para máquina de lavar, em ABS cromado,Aço inoxidável 304",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 89,99",
-    "price": "R$ 27,99",
-    "discount": "-69%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2k2505gyfd261",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1326653835%2F20499558242&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5100,
     "timestamp": 1798321032
   },
   {
