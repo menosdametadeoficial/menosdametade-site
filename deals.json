@@ -1,5 +1,25 @@
 [
   {
+    "id": 1798369607018,
+    "title": "Coleção Dostoiévski - Box com 2 Livros - Edição de Luxo",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 129,90",
+    "price": "R$ 49,90",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lp-mr0dbe73z4eeef",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F48612636407&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 8385,
+    "timestamp": 1798321032
+  },
+  {
     "id": 1798368881352,
     "title": "Cartilha Caminho da Alfabetização Caligrafia Exercícios Atividades- Método Silábico",
     "store": "shopee",
@@ -277,26 +297,6 @@
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 54824,
-    "timestamp": 1798321032
-  },
-  {
-    "id": 1798332135972,
-    "title": "Belifou 450ml Copo Térmico Cafe personalizado Inox Portátil tampa Com LED Temperatura Antivazamento",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 73,98",
-    "price": "R$ 29,90",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134211-7r98o-mc69v23e0l2f62",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1224363395%2F22394227969&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 23099,
     "timestamp": 1798321032
   },
   {
