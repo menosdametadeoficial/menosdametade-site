@@ -1,5 +1,25 @@
 [
   {
+    "id": 1798335532434,
+    "title": "O Príncipe Maquiavel - Edição de Luxo Almofadada",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 49,90",
+    "price": "R$ 19,90",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m65uhsv4lzdcf1",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F18197296087&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 37342,
+    "timestamp": 1798321032
+  },
+  {
     "id": 1798335015549,
     "title": "Mop Spray com Gatilho E Dispenser - Simplo",
     "store": "shopee",
@@ -277,26 +297,6 @@
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 19781,
-    "timestamp": 1798233970
-  },
-  {
-    "id": 1798287277037,
-    "title": "Livro Infantil 365 Atividades Bíblicas Para Crianças Livro de colorir, Atividades, Educativos",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 39,00",
-    "price": "R$ 15,49",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk8i554xbfgjf6",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F313968882%2F19599332907&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 15004,
     "timestamp": 1798233970
   },
   {
