@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798330868137,
+    "title": "Torneira para tanque ou jardim, para máquina de lavar, em ABS cromado,Aço inoxidável 304",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 89,99",
+    "price": "R$ 27,99",
+    "discount": "-69%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2k2505gyfd261",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1326653835%2F20499558242&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5100,
+    "timestamp": 1798321032
+  },
+  {
     "id": 1798330172547,
     "title": "CURREN Men Watches Fashion Luxury Stainless Steel Band Causal Business Waterproof 8322",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 13372,
-    "timestamp": 1798233970
-  },
-  {
-    "id": 1798282304651,
-    "title": "Espelho Decorativo Redondo Com Couro Adnet Infantil Quartos Salas C/ Pino Suporte",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 130,00",
-    "price": "R$ 49,90",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lc-moiboh5y64ue9e",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1423372949%2F18897999088&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 14930,
     "timestamp": 1798233970
   },
   {
