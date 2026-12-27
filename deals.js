@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798335015549,
+    "title": "Mop Spray com Gatilho E Dispenser - Simplo",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 162,90",
+    "price": "R$ 57,90",
+    "discount": "-64%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-825zy-mlfb4ik7c5xh12",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F22714907969&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 24007,
+    "timestamp": 1798321032
+  },
+  {
     "id": 1798334257784,
     "title": "Bolsa Lancheira Marmita Térmica Play Gocase-Escolar Trabalho",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 15004,
-    "timestamp": 1798233970
-  },
-  {
-    "id": 1798286941612,
-    "title": "ANA1108-12 Kits de 8 mini Conjunto De Pincéis De Maquiagem",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 100,00",
-    "price": "R$ 35,88",
-    "discount": "-64%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdy9-m0u25g6inavd44",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418205294%2F20597875246&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "beleza",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 16936,
     "timestamp": 1798233970
   },
   {
