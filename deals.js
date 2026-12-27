@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798334257784,
+    "title": "Bolsa Lancheira Marmita Térmica Play Gocase-Escolar Trabalho",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 189,90",
+    "price": "R$ 69,90",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh6ar6ywgu1328",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1338070754%2F21098026612&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5224,
+    "timestamp": 1798321032
+  },
+  {
     "id": 1798333648314,
     "title": "Coleção Agua book / Aquabook com Pincel Para Colorir Com Agua Livro Infantil",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 16936,
-    "timestamp": 1798233970
-  },
-  {
-    "id": 1798286245925,
-    "title": "VT Cosmetics Reedle Shot Essence 6types (50/100/300/700/1000/PDRN)",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 231,44",
-    "price": "R$ 80,47",
-    "discount": "-65%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-824iv-me42k70ywk5h28",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F25402264053&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 36436,
     "timestamp": 1798233970
   },
   {
