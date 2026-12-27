@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798373791417,
+    "title": "BEIERMEI Creme Hidratante para Olhos NAD Bio Lifting Eye Cream 20ml Adeus Olheiras",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 199,00",
+    "price": "R$ 63,50",
+    "discount": "-68%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820l5-mqiip5kytuyodb",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1396264576%2F58254035718&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "beleza",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 12399,
+    "timestamp": 1798321032
+  },
+  {
     "id": 1798373273271,
     "title": "Tenis Infantil Menino Sapato Infantil Menino Escolar Tenis Infantil Masculino",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 5873,
-    "timestamp": 1798321032
-  },
-  {
-    "id": 1798336042325,
-    "title": "Nagaraku Yy Forma Mão Tecido Premium Mink Luz Suave Cílios Naturais Extensão De Maquiagem Malha Net Cruz Cílios Postiços",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 37,50",
-    "price": "R$ 14,25",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/cn-11134207-7r98o-lumwogzi36la1b",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F349433484%2F8462194312&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "beleza",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 6169,
     "timestamp": 1798321032
   },
   {
