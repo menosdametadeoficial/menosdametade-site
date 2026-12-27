@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798371714857,
+    "title": "Frigideira Funda Antiaderente Tramontina 24Cm",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 139,99",
+    "price": "R$ 56,65",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1d3d2xvparkc5",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F333246733%2F20111903242&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 73529,
+    "timestamp": 1798321032
+  },
+  {
     "id": 1798371198729,
     "title": "medicube zero Ampola De Poros De Tiro exosome De Um Dia 2000/7500 30ml , 2000 5ml",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 5224,
-    "timestamp": 1798321032
-  },
-  {
-    "id": 1798333648314,
-    "title": "Coleção Agua book / Aquabook com Pincel Para Colorir Com Agua Livro Infantil",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 39,00",
-    "price": "R$ 15,49",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfeozopd6fb9ce",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F313968882%2F18699300615&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 12963,
     "timestamp": 1798321032
   },
   {
