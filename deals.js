@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798366974538,
+    "title": "Árvore de Natal 2.10/1.80/1.50 cm 850/650 Galhos Exclusiva Super Cheia Grande Luxo Decoração de Natal Oliver Home",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 299,90",
+    "price": "R$ 119,90",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m1-mudzhnuze6m9cb",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1540426526%2F23698892114&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 8515,
+    "timestamp": 1798321032
+  },
+  {
     "id": 1798366428897,
     "title": "ANA1108 Kit 100 Anel Batoque Descartável Cola Micropigmentação Henna Cílios Sobrancelhas",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 5380,
-    "timestamp": 1798321032
-  },
-  {
-    "id": 1798329506374,
-    "title": "MODUS Garrafa Térmica Isolada a Vácuo De Inox 1700ml Grande Capacidade",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 289,00",
-    "price": "R$ 99,99",
-    "discount": "-65%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkapa90psf0geb",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F534109767%2F23792061097&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 29819,
     "timestamp": 1798321032
   },
   {
