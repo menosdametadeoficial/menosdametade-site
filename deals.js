@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798375026424,
+    "title": "Cadiveu Açaí Óleo De Tratamento - 60ml",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 123,25",
+    "price": "R$ 40,60",
+    "discount": "-67%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81ztv-mkkzufks4flu43",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1720866468%2F58205043151&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6331,
+    "timestamp": 1798321032
+  },
+  {
     "id": 1798374157013,
     "title": "Jogo de Pratos Jantar Canyon Tramontina Porcelana Conjunto de Pratos Raso, Bowl, Tigela, Fundo, Sobremesa Opções de Kit",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 7611,
-    "timestamp": 1798321032
-  },
-  {
-    "id": 1798365608878,
-    "title": "Rack De Armazenamento De Mesa Multicamadas Para Escritório, Tipo Gaveta, Para Arquivo",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 599,00",
-    "price": "R$ 199,00",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-megxtyyxv1ts30",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1049850872%2F44468363041&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 12780,
     "timestamp": 1798321032
   },
   {
