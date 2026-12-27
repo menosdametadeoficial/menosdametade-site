@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798331318172,
+    "title": "Sandália Feminina Lumiss Salto Baixo Geométrico Metalizado Confortável Enfeite",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 239,90",
+    "price": "R$ 93,94",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m68ma9fjr8uda6",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F22193724909&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 30705,
+    "timestamp": 1798321032
+  },
+  {
     "id": 1798330868137,
     "title": "Torneira para tanque ou jardim, para máquina de lavar, em ABS cromado,Aço inoxidável 304",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 7916,
-    "timestamp": 1798233970
-  },
-  {
-    "id": 1798282973455,
-    "title": "32mm/44mm/58mm Branco Pins E Bottons 100 Kits Para Mecolour Máquina De Button",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 199,00",
-    "price": "R$ 80,00",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7rrcexq2bv862",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1049850872%2F26830801304&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 13372,
     "timestamp": 1798233970
   },
   {
