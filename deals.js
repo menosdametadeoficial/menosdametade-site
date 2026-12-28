@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798458002358,
+    "title": "PHILIPS TAT1320 Fone De Ouvido Bluetooth HIFI Som Estéreo Até 28 Horas De Duração Da Bateria Fones Sem Fio 6.0",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 200,95",
+    "price": "R$ 66,00",
+    "discount": "-67%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-mef2stple1hi57",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F883240645%2F44168118003&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "tech",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6688,
+    "timestamp": 1798407404
+  },
+  {
     "id": 1798457319059,
     "title": "Torneira Cozinha Gourmet Bancada Luxo Escovado Aço Inox Com Saída De Filtro Yesop",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 7272,
-    "timestamp": 1798407404
-  },
-  {
-    "id": 1798419805264,
-    "title": "Niimbot D110 Impressora de Etiquetas Inteligente Térmica Bluetooth Impressora sem Tinta para iOS Android",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 200,00",
-    "price": "R$ 80,99",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-mqqyuei3h6v43a",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F442668510%2F15550699620&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 85455,
     "timestamp": 1798407404
   },
   {
