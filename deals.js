@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798420232507,
+    "title": "Sandália Papete Feminina Lumiss Enfeite Metalizado Blogueira Confortável",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 179,90",
+    "price": "R$ 59,90",
+    "discount": "-67%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8g7tfqjedchf1",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F23898376841&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 7272,
+    "timestamp": 1798407404
+  },
+  {
     "id": 1798419805264,
     "title": "Niimbot D110 Impressora de Etiquetas Inteligente Térmica Bluetooth Impressora sem Tinta para iOS Android",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 6089,
-    "timestamp": 1798321032
-  },
-  {
-    "id": 1798372294656,
-    "title": "O Pequeno Príncipe - Edição de Luxo Almofada (Rosa)",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 59,90",
-    "price": "R$ 19,90",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdxo-lxjuwhjei7wq6a",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F20999303361&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 20165,
     "timestamp": 1798321032
   },
   {
