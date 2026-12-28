@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798417285070,
+    "title": "[OFFICIAL] SEOUL 1988 Retinal Liposome 4% + Fermented Soybean Eye Cream 10ml/30ml",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 280,00",
+    "price": "R$ 107,91",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-822xe-mo7tuz7asw782b",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F26728574234&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 28562,
+    "timestamp": 1798407404
+  },
+  {
     "id": 1798416463737,
     "title": "Sandália Feminina Lumiss Rasteira Fisherman Confortável Bico Redondo Fivela",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 8385,
-    "timestamp": 1798321032
-  },
-  {
-    "id": 1798368881352,
-    "title": "Cartilha Caminho da Alfabetização Caligrafia Exercícios Atividades- Método Silábico",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 39,90",
-    "price": "R$ 14,69",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfonxs23cfet85",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F313968882%2F22197728277&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 13918,
     "timestamp": 1798321032
   },
   {
