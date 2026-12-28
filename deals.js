@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798422958906,
+    "title": "Pista Dinossauro 2 em 1 Caminhão Cegonha Carro Brinquedo com Rampa Corrida",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 249,90",
+    "price": "R$ 99,90",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9q8hgfov0ah14",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F325008325%2F41600786899&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 13898,
+    "timestamp": 1798407404
+  },
+  {
     "id": 1798422050339,
     "title": "Lilyeve Grow : Turn Exosome Brush Ampoule (30ml / 100ml / Refill 90ml / Prime 100ml/Gold/Pink/Blue/Caffeine 100ml)",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 6331,
-    "timestamp": 1798321032
-  },
-  {
-    "id": 1798374157013,
-    "title": "Jogo de Pratos Jantar Canyon Tramontina Porcelana Conjunto de Pratos Raso, Bowl, Tigela, Fundo, Sobremesa Opções de Kit",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 139,90",
-    "price": "R$ 54,90",
-    "discount": "-61%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820mc-mosfzyyjiu4jce",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F637480448%2F22393523355&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 41157,
     "timestamp": 1798321032
   },
   {
