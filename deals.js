@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798458759035,
+    "title": "Pista Infantil de Carrinho Brinquedo Luz e Som com 3 Carrinhos Inclusos",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 229,90",
+    "price": "R$ 78,90",
+    "discount": "-66%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mttpodc27dvnfc",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F325008325%2F23793239956&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 9725,
+    "timestamp": 1798407404
+  },
+  {
     "id": 1798458423342,
     "title": "Medicube Pdrn Pink One Day Serum 1,5ml 5ea / 10ea",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 40095,
-    "timestamp": 1798407404
-  },
-  {
-    "id": 1798421051199,
-    "title": "[OFFICIAL] SKIN1004 madagascar tone brightening capsule ampoule 30ml,50ml,100ml",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 127,95",
-    "price": "R$ 49,98",
-    "discount": "-61%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-823qx-mp98g129uwaob3",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F23524387565&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 96073,
     "timestamp": 1798407404
   },
   {
