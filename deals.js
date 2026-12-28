@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798454817183,
+    "title": "ANA 1108 Frasco Pump Espumador Com Escova De Silicone Para Limpeza Facial Skin Care 120ml/150ml",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 30,00",
+    "price": "R$ 11,69",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134201-820lw-mqxo7glo579i89",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418205294%2F22138802790&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 79186,
+    "timestamp": 1798407404
+  },
+  {
     "id": 1798453910789,
     "title": "LAIKOU Sakura Kit Skincare Facial Serum Vitamina C Clareador Anti Manchas Anti-Idade Limpeza Facial Glow Kit Pele",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 28562,
-    "timestamp": 1798407404
-  },
-  {
-    "id": 1798416463737,
-    "title": "Sandália Feminina Lumiss Rasteira Fisherman Confortável Bico Redondo Fivela",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 144,90",
-    "price": "R$ 48,90",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh9inl3qdlhg90",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F41721001761&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 34462,
     "timestamp": 1798407404
   },
   {
