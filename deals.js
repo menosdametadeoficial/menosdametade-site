@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798416463737,
+    "title": "Sandália Feminina Lumiss Rasteira Fisherman Confortável Bico Redondo Fivela",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 144,90",
+    "price": "R$ 48,90",
+    "discount": "-66%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh9inl3qdlhg90",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F41721001761&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 34462,
+    "timestamp": 1798407404
+  },
+  {
     "id": 1798415723592,
     "title": "KIT 5  PCS Tiara de Pérolas / Arquinho de Perolas - Acessórios femininos de cabelo",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 13918,
-    "timestamp": 1798321032
-  },
-  {
-    "id": 1798368362006,
-    "title": "senka perfect whip foam cleansing 7type 100ml, 120ml, 150ml * Category",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 208,03",
-    "price": "R$ 79,21",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-7renh-m2uby0k7mw9t11",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F22119965071&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 13961,
     "timestamp": 1798321032
   },
   {
