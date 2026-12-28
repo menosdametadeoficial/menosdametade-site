@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798460397584,
+    "title": "Body SplashShimmer Silver  - Kiss New York - 250 ML",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 100,00",
+    "price": "R$ 37,90",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m8580c4j5alt5a",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1051446617%2F19398106684&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 11554,
+    "timestamp": 1798407404
+  },
+  {
     "id": 1798460001628,
     "title": "Kit 2 Potes Para Mantimentos  de 2l C/ Tampa de Bambu Oikos",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 10287,
-    "timestamp": 1798407404
-  },
-  {
-    "id": 1798422958906,
-    "title": "Pista Dinossauro 2 em 1 Caminhão Cegonha Carro Brinquedo com Rampa Corrida",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 249,90",
-    "price": "R$ 99,90",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m9q8hgfov0ah14",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F325008325%2F41600786899&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 13898,
     "timestamp": 1798407404
   },
   {
