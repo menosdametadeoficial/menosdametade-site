@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798453212286,
+    "title": "ANTUVI Bomba De Mama Vestível Mãos Livres De Cabeça Dupla 17-24mm Bomba De Tirar Leite Elétrica",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 468,00",
+    "price": "R$ 179,00",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820me-mqyhte56rz0lb6",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1531248173%2F23094213271&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 10672,
+    "timestamp": 1798407404
+  },
+  {
     "id": 1798452546456,
     "title": "Go Glam - Maquina De Pulseira Da Amizade",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 9183,
-    "timestamp": 1798407404
-  },
-  {
-    "id": 1798415384298,
-    "title": "GOKOCO Secador de Cabelo GD029 Alta Velocidade Secador íons negativos Profissional 1500W de 2 Minutos Secagem Rápida",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 500,00",
-    "price": "R$ 199,00",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820ls-msbapxbqmvpi08",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1078551010%2F22692999950&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "beleza",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 59543,
     "timestamp": 1798407404
   },
   {
