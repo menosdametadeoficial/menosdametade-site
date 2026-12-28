@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798457319059,
+    "title": "Torneira Cozinha Gourmet Bancada Luxo Escovado Aço Inox Com Saída De Filtro Yesop",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 599,00",
+    "price": "R$ 194,00",
+    "discount": "-68%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820l6-mos18wkyjev94f",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F464586953%2F20999233828&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 12577,
+    "timestamp": 1798407404
+  },
+  {
     "id": 1798456538192,
     "title": "NIBOSI Relógio Masculino De Moda Simples De Quartzo Luminoso À Prova D'água 2632",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 85455,
-    "timestamp": 1798407404
-  },
-  {
-    "id": 1798419132976,
-    "title": "Coleção Primeira Biblioteca Volume 01 - Box com 10 Livrinhos",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 99,90",
-    "price": "R$ 34,09",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-7rccq-m68eag264wcg7a",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F22993705778&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 107523,
     "timestamp": 1798407404
   },
   {
