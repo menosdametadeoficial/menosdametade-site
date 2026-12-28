@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798455236562,
+    "title": "MODUS Garrafa Térmica 1 Litro Esportiva De Aço Inoxidável Com Isolamento A Vácuo com Base Emborrachada",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 179,98",
+    "price": "R$ 69,99",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lx-mlbr1u458op30d",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F534109767%2F41578987568&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 13678,
+    "timestamp": 1798407404
+  },
+  {
     "id": 1798454817183,
     "title": "ANA 1108 Frasco Pump Espumador Com Escova De Silicone Para Limpeza Facial Skin Care 120ml/150ml",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 16220,
-    "timestamp": 1798407404
-  },
-  {
-    "id": 1798417285070,
-    "title": "[OFFICIAL] SEOUL 1988 Retinal Liposome 4% + Fermented Soybean Eye Cream 10ml/30ml",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 280,00",
-    "price": "R$ 107,91",
-    "discount": "-61%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-822xe-mo7tuz7asw782b",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F26728574234&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 28562,
     "timestamp": 1798407404
   },
   {
