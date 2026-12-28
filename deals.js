@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798452007474,
+    "title": "TOCOBO Juicy Berry Plumping Lip Oil 14colors",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 162,29",
+    "price": "R$ 55,00",
+    "discount": "-66%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-8262d-mmfns7kdj4024b",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F27909181400&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 10287,
+    "timestamp": 1798407404
+  },
+  {
     "id": 1798422958906,
     "title": "Pista Dinossauro 2 em 1 Caminhão Cegonha Carro Brinquedo com Rampa Corrida",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 33677,
-    "timestamp": 1798321032
-  },
-  {
-    "id": 1798375026424,
-    "title": "Cadiveu Açaí Óleo De Tratamento - 60ml",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 123,25",
-    "price": "R$ 40,60",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81ztv-mkkzufks4flu43",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1720866468%2F58205043151&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 6331,
     "timestamp": 1798321032
   },
   {
