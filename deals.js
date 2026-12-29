@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798588011798,
+    "title": "Os Códigos do Mindset da Prosperidade - Pablo Marçal | Capa Especial",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 79,99",
+    "price": "R$ 29,90",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lu6ejfh5bnmt51",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F12609721133&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 7091,
+    "timestamp": 1798580770
+  },
+  {
     "id": 1798587372217,
     "title": "O Pequeno Príncipe - Antoine de Saint-Exupéry | Luxo Capa Dura",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 25669,
-    "timestamp": 1798493164
-  },
-  {
-    "id": 1798539318476,
-    "title": "Garrafa Térmica com Canudo 591ml Inox Dupla Parede Sem BPA para Escritório, Estudo e Passeio Alça Portátil",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 210,00",
-    "price": "R$ 69,99",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820m2-mvzhftpvs0ebbf",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1543737245%2F22794216139&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5464,
     "timestamp": 1798493164
   },
   {
