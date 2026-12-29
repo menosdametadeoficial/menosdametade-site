@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798506843641,
+    "title": "MODUS Garrafa Térmica Galão Térmico 3.6L 2.4L Aço Inoxidável Para Camping Viagem Trabalho Academia",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 399,00",
+    "price": "R$ 159,99",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820le-muu31xpbxd6q7a",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1118395504%2F56863102655&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5798,
+    "timestamp": 1798493164
+  },
+  {
     "id": 1798506119710,
     "title": "Sandália Rasteira Feminina Lumiss Enfeite Metalizado Confortável",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 12577,
-    "timestamp": 1798407404
-  },
-  {
-    "id": 1798456538192,
-    "title": "NIBOSI Relógio Masculino De Moda Simples De Quartzo Luminoso À Prova D'água 2632",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 159,00",
-    "price": "R$ 61,99",
-    "discount": "-61%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/cn-11134207-7r98o-lsl0vf5992ot81",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F274891835%2F24417083584&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 8269,
     "timestamp": 1798407404
   },
   {
