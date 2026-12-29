@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798505394160,
+    "title": "Sandália Feminina Lumiss Salto Alto Bloco Metalizado Dourado Enfeite Pedra Blogueira",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 269,90",
+    "price": "R$ 96,90",
+    "discount": "-64%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-me76agzy80sg6b",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F42417322492&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5143,
+    "timestamp": 1798493164
+  },
+  {
     "id": 1798504912423,
     "title": "Mesa Dobrável Portatil 120X60cm Mesa de Campismo Camping Praia Acampamento",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 11512,
-    "timestamp": 1798407404
-  },
-  {
-    "id": 1798455236562,
-    "title": "MODUS Garrafa Térmica 1 Litro Esportiva De Aço Inoxidável Com Isolamento A Vácuo com Base Emborrachada",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 179,98",
-    "price": "R$ 69,99",
-    "discount": "-61%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lx-mlbr1u458op30d",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F534109767%2F41578987568&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 13678,
     "timestamp": 1798407404
   },
   {
