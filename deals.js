@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798546903340,
+    "title": "3 em 1 R4 R7 R10 Arredondador de canto Cortador circular de papel Cortador de canto Mecolour",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 99,00",
+    "price": "R$ 31,00",
+    "discount": "-69%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7rd4l-lv40karl41fo13",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1049850872%2F23297342235&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 9025,
+    "timestamp": 1798493164
+  },
+  {
     "id": 1798545994917,
     "title": "[MINI] TIRTIR Mask Fit Red Cushion Foundation Base mascara Cushion 45 Colors 4.5g",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 5631,
-    "timestamp": 1798493164
-  },
-  {
-    "id": 1798508152352,
-    "title": "Newpet Inox sensor Bebedouro Gato Acessórios para Animais de Estimação Fonte Para Gatos Tipo Fonte 3.2L - Bivolt",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 553,92",
-    "price": "R$ 199,92",
-    "discount": "-64%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjjokhhgnvnlfb",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F995716400%2F21999194201&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "pet",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 12019,
     "timestamp": 1798493164
   },
   {
