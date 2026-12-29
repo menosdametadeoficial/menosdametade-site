@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798508902341,
+    "title": "Kit de Pote Hermético de Vidro Quadrado com Tampa de Bambu 2 Peças - Oikos",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 177,90",
+    "price": "R$ 57,90",
+    "discount": "-67%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-82631-mlewowu0nm6gd1",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F21542633992&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5631,
+    "timestamp": 1798493164
+  },
+  {
     "id": 1798508152352,
     "title": "Newpet Inox sensor Bebedouro Gato Acessórios para Animais de Estimação Fonte Para Gatos Tipo Fonte 3.2L - Bivolt",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 9725,
-    "timestamp": 1798407404
-  },
-  {
-    "id": 1798458423342,
-    "title": "Medicube Pdrn Pink One Day Serum 1,5ml 5ea / 10ea",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 122,39",
-    "price": "R$ 48,98",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-7reod-m2kb7nqi6sos3c",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F25338315507&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "beleza",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5013,
     "timestamp": 1798407404
   },
   {
