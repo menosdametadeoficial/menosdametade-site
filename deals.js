@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798540684844,
+    "title": "Potes de Vidro de Mantimentos com Tampa de Bambu 11 Pçs Oikos",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 375,90",
+    "price": "R$ 149,90",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-8260a-mldzmgj1rpq8da",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F16462862610&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 108690,
+    "timestamp": 1798493164
+  },
+  {
     "id": 1798539864689,
     "title": "JBSARA Niacinamide 20 Glow Serum 1ml 1ea",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 34102,
-    "timestamp": 1798493164
-  },
-  {
-    "id": 1798501822661,
-    "title": "Torneira Gourmet Cozinha Yesop Dourada Inox Misturador Quente e Frio Dupla Função Spray e Jato com Mola",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 599,00",
-    "price": "R$ 198,00",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lx-morzoh25dds6a7",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F464586953%2F23092951240&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5262,
     "timestamp": 1798493164
   },
   {
