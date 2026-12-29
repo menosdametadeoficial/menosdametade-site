@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798570253358,
+    "title": "Medicube Capsule Cream 5types",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 390,00",
+    "price": "R$ 149,99",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-82602-mm5u2x2frpc56b",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F41910312179&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "beleza",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 16562,
+    "timestamp": 1798493164
+  },
+  {
     "id": 1798547389872,
     "title": "Mocassim Feminino Lumiss Bico Redondo Confortável Enfeite Metalizado Dourado",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 13240,
-    "timestamp": 1798493164
-  },
-  {
-    "id": 1798509329678,
-    "title": "Biblioteca Desenvolvimento Pessoal: O Poder da Mente - Box com 3 Livros",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 89,70",
-    "price": "R$ 34,99",
-    "discount": "-61%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-8226a-mhjd83p9lb0hf8",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F41076800519&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 62734,
     "timestamp": 1798493164
   },
   {
