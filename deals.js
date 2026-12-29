@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798543297535,
+    "title": "Sandália Infantil Menino Astronauta Azul Marinho com Tira Traseira Leve para Passeios 21 ao 36",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 69,90",
+    "price": "R$ 27,90",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lu-mx2i5j62daf7ea",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F376576138%2F23593853897&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 11580,
+    "timestamp": 1798493164
+  },
+  {
     "id": 1798542866795,
     "title": "Brastoy Bebê Reborn Boneca Silicone Menina Panda Original 48cm Panda Menina Boneca",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 5143,
-    "timestamp": 1798493164
-  },
-  {
-    "id": 1798504912423,
-    "title": "Mesa Dobrável Portatil 120X60cm Mesa de Campismo Camping Praia Acampamento",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 399,00",
-    "price": "R$ 149,00",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820l6-mqqzq8sfhreqe1",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1063922972%2F22093581534&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 6835,
     "timestamp": 1798493164
   },
   {
