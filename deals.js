@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798545994917,
+    "title": "[MINI] TIRTIR Mask Fit Red Cushion Foundation Base mascara Cushion 45 Colors 4.5g",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 352,81",
+    "price": "R$ 106,99",
+    "discount": "-70%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-7rfhl-m9zjh7nn5s1883",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F29632673555&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "beleza",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 14057,
+    "timestamp": 1798493164
+  },
+  {
     "id": 1798545382560,
     "title": "Bumbum Cream 200g Creme Tratamento Redutor de Celulite Estrias Hidratante Corporal Ação Termogênica",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 12019,
-    "timestamp": 1798493164
-  },
-  {
-    "id": 1798507480463,
-    "title": "YESOP Kit Acessórios Banheiro 4 Peças Inox Quadrado Toalheiro 60cm Premium Luxo Cromado Antiferrugem",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 399,00",
-    "price": "R$ 145,00",
-    "discount": "-64%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjtace5bnwn652",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F464586953%2F21297794711&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5044,
     "timestamp": 1798493164
   },
   {
