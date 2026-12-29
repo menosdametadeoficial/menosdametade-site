@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798509329678,
+    "title": "Biblioteca Desenvolvimento Pessoal: O Poder da Mente - Box com 3 Livros",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 89,70",
+    "price": "R$ 34,99",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-8226a-mhjd83p9lb0hf8",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F41076800519&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 62734,
+    "timestamp": 1798493164
+  },
+  {
     "id": 1798508902341,
     "title": "Kit de Pote Hermético de Vidro Quadrado com Tampa de Bambu 2 Peças - Oikos",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 22444,
-    "timestamp": 1798407404
-  },
-  {
-    "id": 1798458759035,
-    "title": "Pista Infantil de Carrinho Brinquedo Luz e Som com 3 Carrinhos Inclusos",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 229,90",
-    "price": "R$ 78,90",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mttpodc27dvnfc",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F325008325%2F23793239956&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 9725,
     "timestamp": 1798407404
   },
   {
