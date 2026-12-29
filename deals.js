@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798542866795,
+    "title": "Brastoy Bebê Reborn Boneca Silicone Menina Panda Original 48cm Panda Menina Boneca",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 612,00",
+    "price": "R$ 185,50",
+    "discount": "-70%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lpeujdsyv39xf9",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F497594085%2F11621970156&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 11780,
+    "timestamp": 1798493164
+  },
+  {
     "id": 1798541960852,
     "title": "Kit 4 potes de vidro 600ml tampa de bambu herméticos redondos - Tüd",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 6835,
-    "timestamp": 1798493164
-  },
-  {
-    "id": 1798504305805,
-    "title": "Bota Capa Feminina Domidona Cano Alto Salto Alto Bloco Bico Fino",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 399,90",
-    "price": "R$ 145,81",
-    "discount": "-64%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lt-mlcjq89sndhhca",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F318538641%2F23493887452&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 43238,
     "timestamp": 1798493164
   },
   {
