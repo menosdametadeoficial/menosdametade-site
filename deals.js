@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798541171391,
+    "title": "Kit 2x Cresce X4 Total 60 Cápsulas - 2 Meses Nutrilibrium",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 119,87",
+    "price": "R$ 45,90",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjtsx7vc6ww270",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F443076516%2F58253904938&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 10429,
+    "timestamp": 1798493164
+  },
+  {
     "id": 1798540684844,
     "title": "Potes de Vidro de Mantimentos com Tampa de Bambu 11 Pçs Oikos",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 27535,
-    "timestamp": 1798493164
-  },
-  {
-    "id": 1798502679897,
-    "title": "Piscina Inflável Chafariz Infantil Splash Sprinkler Esteira 170cm",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 229,00",
-    "price": "R$ 79,99",
-    "discount": "-65%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/82a80baaeeef735db7fc71576c93e619",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F534109767%2F22792398082&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 34102,
     "timestamp": 1798493164
   },
   {
