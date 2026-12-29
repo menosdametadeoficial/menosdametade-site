@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798538411151,
+    "title": "Tesoura Elétrica Para Tecidos Usb Recarregável 12v Bivolt",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 189,99",
+    "price": "R$ 72,99",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4mhgkktvxa938",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1177319319%2F23798113708&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 13240,
+    "timestamp": 1798493164
+  },
+  {
     "id": 1798509329678,
     "title": "Biblioteca Desenvolvimento Pessoal: O Poder da Mente - Box com 3 Livros",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 5800,
-    "timestamp": 1798407404
-  },
-  {
-    "id": 1798459185198,
-    "title": "GOOJODOQ 10ª geração caneta touch rejeição da palma da mão inclinação para iPad Air4 5 Gen7 8 Pro11 12.9 2018 2020 Mini5",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 200,00",
-    "price": "R$ 65,00",
-    "discount": "-68%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820ll-msnhvmn7uj9iea",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1114645438%2F22592793779&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 22444,
     "timestamp": 1798407404
   },
   {
