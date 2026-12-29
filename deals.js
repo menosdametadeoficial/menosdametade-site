@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798508152352,
+    "title": "Newpet Inox sensor Bebedouro Gato Acessórios para Animais de Estimação Fonte Para Gatos Tipo Fonte 3.2L - Bivolt",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 553,92",
+    "price": "R$ 199,92",
+    "discount": "-64%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjjokhhgnvnlfb",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F995716400%2F21999194201&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "pet",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 12019,
+    "timestamp": 1798493164
+  },
+  {
     "id": 1798507480463,
     "title": "YESOP Kit Acessórios Banheiro 4 Peças Inox Quadrado Toalheiro 60cm Premium Luxo Cromado Antiferrugem",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 5013,
-    "timestamp": 1798407404
-  },
-  {
-    "id": 1798458002358,
-    "title": "PHILIPS TAT1320 Fone De Ouvido Bluetooth HIFI Som Estéreo Até 28 Horas De Duração Da Bateria Fones Sem Fio 6.0",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 200,95",
-    "price": "R$ 66,00",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-mef2stple1hi57",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F883240645%2F44168118003&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 6688,
     "timestamp": 1798407404
   },
   {
