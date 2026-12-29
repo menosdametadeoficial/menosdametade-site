@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798504305805,
+    "title": "Bota Capa Feminina Domidona Cano Alto Salto Alto Bloco Bico Fino",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 399,90",
+    "price": "R$ 145,81",
+    "discount": "-64%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lt-mlcjq89sndhhca",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F318538641%2F23493887452&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 43238,
+    "timestamp": 1798493164
+  },
+  {
     "id": 1798503486495,
     "title": "A Arte da Guerra - Sun Tzu - Edição de Luxo",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 79186,
-    "timestamp": 1798407404
-  },
-  {
-    "id": 1798453910789,
-    "title": "LAIKOU Sakura Kit Skincare Facial Serum Vitamina C Clareador Anti Manchas Anti-Idade Limpeza Facial Glow Kit Pele",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 100,00",
-    "price": "R$ 39,99",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-mqbqemkwzdoh8d",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F250961519%2F8405900991&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "beleza",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 30628,
     "timestamp": 1798407404
   },
   {
