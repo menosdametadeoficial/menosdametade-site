@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798590995100,
+    "title": "Inova caixa de som blootooth Portátil Go 4 Com Bateria Esportiva À Prova D 'Água pen drive FM TWS caixinha de som",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 199,00",
+    "price": "R$ 74,90",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mjqdt1hw2dc3ba",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1573953914%2F23998775294&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "tech",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 23932,
+    "timestamp": 1798580770
+  },
+  {
     "id": 1798590326472,
     "title": "YESOP Torneira Gourmet Cozinha Monocomando Cascata Multifuncional Extensível Bancada Inox 304 Prata Escovada",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 11580,
-    "timestamp": 1798493164
-  },
-  {
-    "id": 1798542866795,
-    "title": "Brastoy Bebê Reborn Boneca Silicone Menina Panda Original 48cm Panda Menina Boneca",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 612,00",
-    "price": "R$ 185,50",
-    "discount": "-70%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lpeujdsyv39xf9",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F497594085%2F11621970156&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 11780,
     "timestamp": 1798493164
   },
   {
