@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798625196739,
+    "title": "Suporte Articulado Para Monitor Zinnia Nimbo110 Soft Pink Edition, 13~32 Pol, Branco, ZNO-SPINK110-WL01-V2",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 297,42",
+    "price": "R$ 117,90",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfcvpb7ut43ka9",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F627750190%2F23398911767&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6908,
+    "timestamp": 1798580770
+  },
+  {
     "id": 1798624825744,
     "title": "Baseus BP1 Pro ANC Fone De Ouvido Sem Fio-50dB Redução De Ruído De Alta Resolução Bluetooth 6.0 IPX55 À Prova D'água",
     "store": "shopee",
@@ -278,26 +298,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 9013,
     "timestamp": 1798580770
-  },
-  {
-    "id": 1798570253358,
-    "title": "Medicube Capsule Cream 5types",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 390,00",
-    "price": "R$ 149,99",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-82602-mm5u2x2frpc56b",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F41910312179&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "beleza",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 16562,
-    "timestamp": 1798493164
   },
   {
     "id": 1797904184545,
