@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798631120885,
+    "title": "Árvore de Natal 1,80m 540 Galhos Luxo Verde Pinheiro Natalino Enfeite Decorativo Alta Qualidade Conect Brinq Natal",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 229,90",
+    "price": "R$ 78,90",
+    "discount": "-66%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1x4ihvhnqq095",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F762139988%2F22493503840&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 12669,
+    "timestamp": 1798580770
+  },
+  {
     "id": 1798630521418,
     "title": "medicube zero Ampola De Poros De Tiro exosome De Um Dia 2000/7500 30ml , 2000 5ml",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 15660,
-    "timestamp": 1798580770
-  },
-  {
-    "id": 1798593357448,
-    "title": "MODUS Garrafa Térmica de Viagem Inox 1700ml Água Com Canudo",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 299,00",
-    "price": "R$ 99,99",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mkeqfpsez28382",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F534109767%2F22991222850&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 22889,
     "timestamp": 1798580770
   },
   {
