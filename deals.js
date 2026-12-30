@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798627775408,
+    "title": "Kit Cobre Leito Colcha Paris 300 fios Dupla Face Porta Travesseiro Aba Americana King Queen Casal",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 329,90",
+    "price": "R$ 128,90",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m0-mooa0aas7jt1e8",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F816024645%2F27741651188&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 22843,
+    "timestamp": 1798580770
+  },
+  {
     "id": 1798626958595,
     "title": "Árvore de Natal 2.10/1.80/1.50 cm 850/650 Galhos Exclusiva Super Cheia Grande Luxo Decoração de Natal Oliver Home",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 9724,
-    "timestamp": 1798580770
-  },
-  {
-    "id": 1798588773838,
-    "title": "Tênis Infantil Menina Escolar Casual Preto com Rosa Pink com Velcro Confortável para Passeios 22 ao 34",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 119,90",
-    "price": "R$ 44,90",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lk-mx2ohj43pfybcb",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F376576138%2F21639028953&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 18922,
     "timestamp": 1798580770
   },
   {
