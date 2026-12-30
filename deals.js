@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798633098510,
+    "title": "caixa de som bluetooth portátil Inova 5 cores com Pen drive USB Rádio FM e Cartão TF caixinha de som 5W Speakers",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 199,00",
+    "price": "R$ 79,90",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mji3xk2nkqva66",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1573953914%2F58253312563&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "tech",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6131,
+    "timestamp": 1798580770
+  },
+  {
     "id": 1798632702420,
     "title": "Suporte Articulado Para 2 Monitores 13 a 32 Pistão a Gás Zinnia Nimbo 210 Branco, ZNO-ZNNBO210-WH01-V2",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 8927,
-    "timestamp": 1798580770
-  },
-  {
-    "id": 1798595337447,
-    "title": "HYUNDAI M100 Bluetooth 5.4 Fones De Ouvido Sem Fio Com Tela Sensível Ao Toque Microfone Chamada Redução De Ruído Abertos",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 187,84",
-    "price": "R$ 70,99",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-me8caixm3ev8a7",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F883240645%2F41817447559&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 19521,
     "timestamp": 1798580770
   },
   {
