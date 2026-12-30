@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798625652954,
+    "title": "OPK Relógio Masculino À Prova D'Água Em Aço Inoxidável Luxuoso Original Casual 8135",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 256,00",
+    "price": "R$ 79,98",
+    "discount": "-69%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgmys5is505jc6",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1590001727%2F23198820935&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 6926,
+    "timestamp": 1798580770
+  },
+  {
     "id": 1798625196739,
     "title": "Suporte Articulado Para Monitor Zinnia Nimbo110 Soft Pink Edition, 13~32 Pol, Branco, ZNO-SPINK110-WL01-V2",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 7091,
-    "timestamp": 1798580770
-  },
-  {
-    "id": 1798587372217,
-    "title": "O Pequeno Príncipe - Antoine de Saint-Exupéry | Luxo Capa Dura",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 59,90",
-    "price": "R$ 19,90",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lh-mpaqneg124g060",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F44431073323&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 9013,
     "timestamp": 1798580770
   },
   {
