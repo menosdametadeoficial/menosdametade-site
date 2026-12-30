@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798674452290,
+    "title": "Sandália Feminina Lumiss Salto Baixo Geométrico Metalizado Confortável Enfeite",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 239,90",
+    "price": "R$ 93,94",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m68ma9fjr8uda6",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F22193724909&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 30834,
+    "timestamp": 1798666617
+  },
+  {
     "id": 1798674023064,
     "title": "VT pdrn essence 100 30ml",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 12824,
-    "timestamp": 1798580770
-  },
-  {
-    "id": 1798628195645,
-    "title": "Brastoy Blocos Montar Magnético Construção Brinquedo Para Presentes Das Crianças 120Pcs",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 499,00",
-    "price": "R$ 149,90",
-    "discount": "-70%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lpeujdsyxwet16",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F497594085%2F3081637614&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 7945,
     "timestamp": 1798580770
   },
   {
