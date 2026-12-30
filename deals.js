@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798632027384,
+    "title": "Corretivo para a Área dos Olhos Under Eye Ruby Kisses 10ml Uc30b",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 110,26",
+    "price": "R$ 39,89",
+    "discount": "-64%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mepqfmt4ks8y00",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1051446617%2F22097734839&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "beleza",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 11437,
+    "timestamp": 1798580770
+  },
+  {
     "id": 1798631120885,
     "title": "Árvore de Natal 1,80m 540 Galhos Luxo Verde Pinheiro Natalino Enfeite Decorativo Alta Qualidade Conect Brinq Natal",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 40432,
-    "timestamp": 1798580770
-  },
-  {
-    "id": 1798593907411,
-    "title": "[OFFIAICL] Numudin No.5 Glutationa Vitamina Soro Concentrado 30ml",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 285,00",
-    "price": "R$ 106,08",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-8259s-mwayk9tbw83s35",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F18896943690&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 15660,
     "timestamp": 1798580770
   },
   {
