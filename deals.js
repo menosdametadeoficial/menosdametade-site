@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798626958595,
+    "title": "Árvore de Natal 2.10/1.80/1.50 cm 850/650 Galhos Exclusiva Super Cheia Grande Luxo Decoração de Natal Oliver Home",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 299,90",
+    "price": "R$ 119,90",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820m1-mudzhnuze6m9cb",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1540426526%2F23698892114&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 8536,
+    "timestamp": 1798580770
+  },
+  {
     "id": 1798626199522,
     "title": "Tênis Masculino Esportivo Actvitta Gaspea Loc Original Tênis Academia Leve Tenis Caminhada Casual",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 18922,
-    "timestamp": 1798580770
-  },
-  {
-    "id": 1798588348229,
-    "title": "[OFFICIAL] Numbuzin No.9 NAD+ PDRN Glow Boosting Toner 150ml",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 358,61",
-    "price": "R$ 127,71",
-    "discount": "-64%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-8258a-mwatnxpo5rsyc4",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F41863764491&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5522,
     "timestamp": 1798580770
   },
   {
