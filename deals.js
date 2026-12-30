@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798624825744,
+    "title": "Baseus BP1 Pro ANC Fone De Ouvido Sem Fio-50dB Redução De Ruído De Alta Resolução Bluetooth 6.0 IPX55 À Prova D'água",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 231,80",
+    "price": "R$ 89,99",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-msv0wwv7avb661",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F279868721%2F41253171051&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "tech",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 8927,
+    "timestamp": 1798580770
+  },
+  {
     "id": 1798595337447,
     "title": "HYUNDAI M100 Bluetooth 5.4 Fones De Ouvido Sem Fio Com Tela Sensível Ao Toque Microfone Chamada Redução De Ruído Abertos",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 16562,
-    "timestamp": 1798493164
-  },
-  {
-    "id": 1798547389872,
-    "title": "Mocassim Feminino Lumiss Bico Redondo Confortável Enfeite Metalizado Dourado",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 249,90",
-    "price": "R$ 85,90",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81zug-mkl272olyhvlbd",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F55806088674&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 10105,
     "timestamp": 1798493164
   },
   {
