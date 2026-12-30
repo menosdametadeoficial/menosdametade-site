@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798673414075,
+    "title": "Árvore de Natal Grande Luxo Desmontável 1,80 Metro com 750 Galhos e Base de Ferro",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 425,09",
+    "price": "R$ 157,90",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lv-mvdo33sakv0hb7",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F984366979%2F22993230088&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 42319,
+    "timestamp": 1798666617
+  },
+  {
     "id": 1798672862166,
     "title": "Kit 2 Livros Desenhos e Atividades Para Meninas Livro De Pintura Desenhos Para Colorir Rosa",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 22843,
-    "timestamp": 1798580770
-  },
-  {
-    "id": 1798626958595,
-    "title": "Árvore de Natal 2.10/1.80/1.50 cm 850/650 Galhos Exclusiva Super Cheia Grande Luxo Decoração de Natal Oliver Home",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 299,90",
-    "price": "R$ 119,90",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820m1-mudzhnuze6m9cb",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1540426526%2F23698892114&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 8536,
     "timestamp": 1798580770
   },
   {
