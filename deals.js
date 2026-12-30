@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798628195645,
+    "title": "Brastoy Blocos Montar Magnético Construção Brinquedo Para Presentes Das Crianças 120Pcs",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 499,00",
+    "price": "R$ 149,90",
+    "discount": "-70%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lpeujdsyxwet16",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F497594085%2F3081637614&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 7945,
+    "timestamp": 1798580770
+  },
+  {
     "id": 1798627775408,
     "title": "Kit Cobre Leito Colcha Paris 300 fios Dupla Face Porta Travesseiro Aba Americana King Queen Casal",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 5225,
-    "timestamp": 1798580770
-  },
-  {
-    "id": 1798589568326,
-    "title": "Kit 4 potes de vidro 250ml tampa de bambu herméticos quadrados - Tüd",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 141,90",
-    "price": "R$ 42,90",
-    "discount": "-70%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-8261f-mlg6gpdwuxadee",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F22192941870&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 9724,
     "timestamp": 1798580770
   },
   {
