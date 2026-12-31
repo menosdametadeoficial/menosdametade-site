@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798681000606,
+    "title": "KIT 5  PCS Tiara de Pérolas / Arquinho de Perolas - Acessórios femininos de cabelo",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 40,00",
+    "price": "R$ 14,88",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7reox-m8f4uc3ul2nd83",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1430626556%2F23398390279&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 9190,
+    "timestamp": 1798666617
+  },
+  {
     "id": 1798680325052,
     "title": "Sandália Feminina Lumiss Papete Chinelo Confortável Tachas Fivela",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 6449,
-    "timestamp": 1798580770
-  },
-  {
-    "id": 1798634073326,
-    "title": "Kettlebell Macio Antiderrapante Diversos Pesos JOYFOX Fitness Treino Funcional Musculação Academia",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 299,00",
-    "price": "R$ 99,00",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820la-mw6xrxva2vwhea",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1702440321%2F58213748625&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 34171,
     "timestamp": 1798580770
   },
   {
