@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798715603305,
+    "title": "Sandália Feminina Lumiss Salto Alto Bloco Tule Flor Bico Quadrado Confortável",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 249,90",
+    "price": "R$ 85,90",
+    "discount": "-66%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-md0hlzgxna5u13",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F28589500260&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 11529,
+    "timestamp": 1798666617
+  },
+  {
     "id": 1798715146542,
     "title": "ANA1108 Kit 100 Anel Batoque Descartável Cola Micropigmentação Henna Cílios Sobrancelhas",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 20185,
-    "timestamp": 1798666617
-  },
-  {
-    "id": 1798678172989,
-    "title": "Parafusadeira Furadeira Bateria 12V com Maleta e Kit 136 Peças Bivolt EVALD",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 459,90",
-    "price": "R$ 167,90",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-8260w-mkxtooc4ioef66",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1287093777%2F22899348322&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 10117,
     "timestamp": 1798666617
   },
   {
