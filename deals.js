@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798714811028,
+    "title": "ANA1108-12 Kits de 8 mini Conjunto De Pincéis De Maquiagem",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 100,00",
+    "price": "R$ 35,88",
+    "discount": "-64%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7rdy9-m0u25g6inavd44",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418205294%2F20597875246&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "beleza",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 16957,
+    "timestamp": 1798666617
+  },
+  {
     "id": 1798713989756,
     "title": "Tenis De Menina Infantil Feminino Menina Infantil",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 16368,
-    "timestamp": 1798666617
-  },
-  {
-    "id": 1798676997107,
-    "title": "Kit 4 Potes De Vidro P/ Mantimentos 600ml c/ Tampa Bambu",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 172,90",
-    "price": "R$ 56,90",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-8261u-mle09ya4atj718",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F17162822565&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 11327,
     "timestamp": 1798666617
   },
   {
