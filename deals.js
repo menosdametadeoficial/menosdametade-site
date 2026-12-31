@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798680325052,
+    "title": "Sandália Feminina Lumiss Papete Chinelo Confortável Tachas Fivela",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 149,90",
+    "price": "R$ 58,90",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m0vl83yvc0ox5e",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F21297924562&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 10809,
+    "timestamp": 1798666617
+  },
+  {
     "id": 1798679538491,
     "title": "Sandália Rasteira Feminina Lumiss Enfeite De Bola Esferas Pedraria Confortável Blogueira",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 34171,
-    "timestamp": 1798580770
-  },
-  {
-    "id": 1798633644297,
-    "title": "Porta Sabonete Líquido Duplo com Suporte para Esponja 280ml Preto Vidro Lyor Dispenser Pia Cozinha Banheiro e Lavanderia",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 140,00",
-    "price": "R$ 52,90",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820l5-mu2388y3f8jnf1",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F869809385%2F41978431309&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 6563,
     "timestamp": 1798580770
   },
   {
