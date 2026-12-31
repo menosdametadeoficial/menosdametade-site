@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798712246001,
+    "title": "Kit Agua Perfumada + Home Spray + Essencia Baby - Notável Aroma",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 147,80",
+    "price": "R$ 52,90",
+    "discount": "-64%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbf70rqkv1phda",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1207367861%2F19199230008&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 7171,
+    "timestamp": 1798666617
+  },
+  {
     "id": 1798711741452,
     "title": "Curren Relógio De Ouro Das Mulheres Relógios Senhoras 9007 Das Mulheres De Aço Pulseira Relógios Relógio Feminino Relogio Feminino Montre Femme 9007",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 7093,
-    "timestamp": 1798666617
-  },
-  {
-    "id": 1798674452290,
-    "title": "Sandália Feminina Lumiss Salto Baixo Geométrico Metalizado Confortável Enfeite",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 239,90",
-    "price": "R$ 93,94",
-    "discount": "-61%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m68ma9fjr8uda6",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F22193724909&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 30834,
     "timestamp": 1798666617
   },
   {
