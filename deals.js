@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798681576328,
+    "title": "Bolsa Feminina Vittal Couro Legitimo Clutch Annelise Alça Corrente Compacta Elegante Versátil Leve Funcional Pequena",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 299,90",
+    "price": "R$ 119,90",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820l9-mlf8nsr5e5fo85",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1242202312%2F42609017061&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 7976,
+    "timestamp": 1798666617
+  },
+  {
     "id": 1798681000606,
     "title": "KIT 5  PCS Tiara de Pérolas / Arquinho de Perolas - Acessórios femininos de cabelo",
     "store": "shopee",
@@ -278,26 +298,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 17212,
     "timestamp": 1798666617
-  },
-  {
-    "id": 1798634739044,
-    "title": "Cadiveu Açaí Óleo De Tratamento - 60ml",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 123,25",
-    "price": "R$ 40,60",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81ztv-mkkzufks4flu43",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1720866468%2F58205043151&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 6449,
-    "timestamp": 1798580770
   },
   {
     "id": 1797904184545,
