@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798675580312,
+    "title": "Brossard Camisa Social Masculina Premium Não Amassa e Respirável Slim Fit - Casual Trabalho",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 198,00",
+    "price": "R$ 79,80",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-md02qtjz3jg259",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F935093146%2F20999845025&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5143,
+    "timestamp": 1798666617
+  },
+  {
     "id": 1798674788094,
     "title": "Bota Coturno Dubuy Feminina Tratorada Chelsea Cano Medio Preta Hills 1506FG",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 34368,
-    "timestamp": 1798580770
-  },
-  {
-    "id": 1798629318216,
-    "title": "Bota Infantil Feminina Bota Menina Bota De Menina Infantil Botinha",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 199,90",
-    "price": "R$ 79,96",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820l9-mrt7caqeyzut6a",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F499950777%2F22397447079&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 6924,
     "timestamp": 1798580770
   },
   {
