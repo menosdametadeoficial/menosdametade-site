@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798679538491,
+    "title": "Sandália Rasteira Feminina Lumiss Enfeite De Bola Esferas Pedraria Confortável Blogueira",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 159,90",
+    "price": "R$ 54,90",
+    "discount": "-66%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mc7tz8be2pkb22",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F44408605417&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 16999,
+    "timestamp": 1798666617
+  },
+  {
     "id": 1798678778653,
     "title": "O Pequeno Príncipe - Edição de Luxo Almofada (Rosa)",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 6563,
-    "timestamp": 1798580770
-  },
-  {
-    "id": 1798633098510,
-    "title": "caixa de som bluetooth portátil Inova 5 cores com Pen drive USB Rádio FM e Cartão TF caixinha de som 5W Speakers",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 199,00",
-    "price": "R$ 79,90",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mji3xk2nkqva66",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1573953914%2F58253312563&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 6131,
     "timestamp": 1798580770
   },
   {
