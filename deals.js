@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798677716761,
+    "title": "Sandália Flatform Feminina Lumiss Croco Fivelas Dourada Confortável",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 239,90",
+    "price": "R$ 78,90",
+    "discount": "-67%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mdlvtxgxxakxf5",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F40963953479&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 16368,
+    "timestamp": 1798666617
+  },
+  {
     "id": 1798676997107,
     "title": "Kit 4 Potes De Vidro P/ Mantimentos 600ml c/ Tampa Bambu",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 11437,
-    "timestamp": 1798580770
-  },
-  {
-    "id": 1798631120885,
-    "title": "Árvore de Natal 1,80m 540 Galhos Luxo Verde Pinheiro Natalino Enfeite Decorativo Alta Qualidade Conect Brinq Natal",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 229,90",
-    "price": "R$ 78,90",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1x4ihvhnqq095",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F762139988%2F22493503840&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 12669,
     "timestamp": 1798580770
   },
   {
