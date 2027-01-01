@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798803552478,
+    "title": "ANA1108 Kit - 600 Escovinhas + 600 Microbrush + 600 Aplicador de Batom Alongamento Cilios",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 200,00",
+    "price": "R$ 79,99",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-7rcdn-lsmpvvrbz9wrb3",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418205294%2F21797639166&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "beleza",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 21236,
+    "timestamp": 1798752964
+  },
+  {
     "id": 1798802632456,
     "title": "YESOP Kit Acessórios Banheiro 4 Peças Inox Quadrado Toalheiro 60cm Premium Luxo Cromado Antiferrugem",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 5322,
-    "timestamp": 1798752964
-  },
-  {
-    "id": 1798764699206,
-    "title": "O Alienista - Machado de Assis | Luxo Capa Dura",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 59,90",
-    "price": "R$ 22,90",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-8259s-mttzoswvk2deca",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F56868683929&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5089,
     "timestamp": 1798752964
   },
   {
