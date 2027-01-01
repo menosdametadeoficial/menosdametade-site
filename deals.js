@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798798877040,
+    "title": "Torneira Gourmet Cozinha Yesop Dourada Inox Misturador Quente e Frio Dupla Função Spray e Jato com Mola",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 599,00",
+    "price": "R$ 198,00",
+    "discount": "-67%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lx-morzoh25dds6a7",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F464586953%2F23092951240&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5282,
+    "timestamp": 1798752964
+  },
+  {
     "id": 1798798480487,
     "title": "ilso deep clean master (blackhead remover)",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 7184,
-    "timestamp": 1798752964
-  },
-  {
-    "id": 1798759580793,
-    "title": "Coleção Meu Primeiro Livro -  Kit com 4 Livros",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 119,60",
-    "price": "R$ 45,90",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lu0nu60f80v912",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F482840775%2F18296902086&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 22772,
     "timestamp": 1798752964
   },
   {
