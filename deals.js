@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798805344955,
+    "title": "[OFFICIAL] Dr.Reju-All Advanced Retino-Mela Serum 30ml,5ml",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 130,00",
+    "price": "R$ 45,50",
+    "discount": "-65%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-825b3-mq4cnhw7eg3vba",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F53300284886&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "beleza",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 7647,
+    "timestamp": 1798752964
+  },
+  {
     "id": 1798804849456,
     "title": "Kit 560 Tubos Termo Retrátil Colorido Isolante Espaguete Fios Luatek LWJ-133",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 14292,
-    "timestamp": 1798752964
-  },
-  {
-    "id": 1798766841787,
-    "title": "Carregador Baseus 30w Pd Carregamento Rápido Usb Tipo C Para iPhone 15 Pro Max",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 250,80",
-    "price": "R$ 91,90",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/cn-11134207-7qukw-lhhhhwrulwpv84",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F279868721%2F13301628532&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 8518,
     "timestamp": 1798752964
   },
   {
