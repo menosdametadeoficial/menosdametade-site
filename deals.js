@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798804849456,
+    "title": "Kit 560 Tubos Termo Retrátil Colorido Isolante Espaguete Fios Luatek LWJ-133",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 59,00",
+    "price": "R$ 22,86",
+    "discount": "-61%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lt-mnitozfip53655",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1232299933%2F44959537166&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5609,
+    "timestamp": 1798752964
+  },
+  {
     "id": 1798804061783,
     "title": "Kit 3 Potes Herméticos de Vidro 2L com Tampa de Bambu Porta Mantimentos Macarrão Espaguete Organizador de Cozinha - Tüd",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 8518,
-    "timestamp": 1798752964
-  },
-  {
-    "id": 1798766176014,
-    "title": "ANA1108 KIT 24 unidades Elástico de cabelo Com Pérolas branco/preto acessorios xuxinha para cabelo Rabico de cabelo",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 50,00",
-    "price": "R$ 19,99",
-    "discount": "-60%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134201-820lp-mqxo9yc82p6vcb",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418205294%2F21856332262&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 9434,
     "timestamp": 1798752964
   },
   {
