@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798801792692,
+    "title": "VT Reedle Shot Lifting Eye Cream 15ml",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 331,07",
+    "price": "R$ 116,98",
+    "discount": "-65%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-8262f-mk22ude7liiwd9",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F47805567268&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 7083,
+    "timestamp": 1798752964
+  },
+  {
     "id": 1798801397160,
     "title": "Hidratante Labial Carmed Coca-Cola Vermelho 10g",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 28630,
-    "timestamp": 1798752964
-  },
-  {
-    "id": 1798763042434,
-    "title": "Bota Coturno Infantil Menino e Menina Preto Cano Curto com Cadarço e Solado Tratorado Inverno 28 ao 39",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 199,90",
-    "price": "R$ 74,90",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134201-7qukw-levvjcd3egbja5",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F376576138%2F20277019230&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 8265,
     "timestamp": 1798752964
   },
   {
