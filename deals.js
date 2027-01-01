@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798807931587,
+    "title": "Colchão Pra Camping Inflável Automático De Casal Sleeping Pad Ar Externo Portátil 190 *120*5 Cm Com Travesseiro",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 550,00",
+    "price": "R$ 199,00",
+    "discount": "-64%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lb-mqr4jmrosrurea",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1063922972%2F21299595373&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5813,
+    "timestamp": 1798752964
+  },
+  {
     "id": 1798807325204,
     "title": "Torneira Cozinha Gourmet Inox Escovado Monocomando Com Spray Extensor Luxo Quente Fria Luxo Yesop",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 11453,
-    "timestamp": 1798752964
-  },
-  {
-    "id": 1798798877040,
-    "title": "Torneira Gourmet Cozinha Yesop Dourada Inox Misturador Quente e Frio Dupla Função Spray e Jato com Mola",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 599,00",
-    "price": "R$ 198,00",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lx-morzoh25dds6a7",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F464586953%2F23092951240&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5282,
     "timestamp": 1798752964
   },
   {
