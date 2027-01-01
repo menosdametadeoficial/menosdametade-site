@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798800512198,
+    "title": "Tenis infantil Menina Tenis infantil Feminino Criança Sereia Rosa Tenis Menina",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 199,90",
+    "price": "R$ 79,96",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820l7-mritvtqfy80444",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F499950777%2F42921728967&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 20504,
+    "timestamp": 1798752964
+  },
+  {
     "id": 1798799726018,
     "title": "KIT 6 PCS saco frasco multiuso plástico 100 ml/50ML para amostras de embalagem de loção dobrável para viagem",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 5136,
-    "timestamp": 1798752964
-  },
-  {
-    "id": 1798760978435,
-    "title": "Ralo Click Inteligente 15x15 cm Inox Quadrado Veda Cheiro Banheiro Lavabo Dourado e Preto",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 108,90",
-    "price": "R$ 35,50",
-    "discount": "-67%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mci2s0zwpxyqd3",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F350194951%2F13949411451&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5091,
     "timestamp": 1798752964
   },
   {
