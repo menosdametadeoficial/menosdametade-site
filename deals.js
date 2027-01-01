@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798799726018,
+    "title": "KIT 6 PCS saco frasco multiuso plástico 100 ml/50ML para amostras de embalagem de loção dobrável para viagem",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 35,00",
+    "price": "R$ 12,99",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m1rd9ms28pn551",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418205294%2F22192523587&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 11453,
+    "timestamp": 1798752964
+  },
+  {
     "id": 1798798877040,
     "title": "Torneira Gourmet Cozinha Yesop Dourada Inox Misturador Quente e Frio Dupla Função Spray e Jato com Mola",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 5091,
-    "timestamp": 1798752964
-  },
-  {
-    "id": 1798760432324,
-    "title": "Kit 3 potes de vidro 1,6L tampa de bambu herméticos redondos - Tüd",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 213,90",
-    "price": "R$ 67,90",
-    "discount": "-68%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134201-8262h-mlg6ry5vhgcj99",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F22397428315&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 7184,
     "timestamp": 1798752964
   },
   {
