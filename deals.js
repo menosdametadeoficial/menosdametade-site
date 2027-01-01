@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798805981313,
+    "title": "ANA1108 KIT 12 unidades Pincel de silicone para aplicação de máscara e esfoliação facial pincel",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 60,00",
+    "price": "R$ 20,61",
+    "discount": "-66%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820le-mmroh5y5kem8e8",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418205294%2F18231579473&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 9097,
+    "timestamp": 1798752964
+  },
+  {
     "id": 1798805344955,
     "title": "[OFFICIAL] Dr.Reju-All Advanced Retino-Mela Serum 30ml,5ml",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 8791,
-    "timestamp": 1798752964
-  },
-  {
-    "id": 1798767751303,
-    "title": "Cadeira De Praia Dobrável Aço Cores Sortidas Resistente Estrutura Reforçada Leve Praia Piscina Camping Lazer Luvinco",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 199,90",
-    "price": "R$ 69,90",
-    "discount": "-65%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820m8-mswy0rh4md519b",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1495626487%2F46407347628&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 14292,
     "timestamp": 1798752964
   },
   {
