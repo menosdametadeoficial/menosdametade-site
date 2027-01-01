@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798804061783,
+    "title": "Kit 3 Potes Herméticos de Vidro 2L com Tampa de Bambu Porta Mantimentos Macarrão Espaguete Organizador de Cozinha - Tüd",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 190,90",
+    "price": "R$ 69,90",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820mg-mxb5sfy8k1dvf6",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F20499234735&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 19806,
+    "timestamp": 1798752964
+  },
+  {
     "id": 1798803552478,
     "title": "ANA1108 Kit - 600 Escovinhas + 600 Microbrush + 600 Aplicador de Batom Alongamento Cilios",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 9434,
-    "timestamp": 1798752964
-  },
-  {
-    "id": 1798765365701,
-    "title": "Tenis Infantil Menino Sapato Infantil Menino Escolar Tenis Infantil Masculino",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 199,90",
-    "price": "R$ 75,97",
-    "discount": "-62%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820l6-mrqbamz7vchyf2",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F499950777%2F22293845242&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5322,
     "timestamp": 1798752964
   },
   {
