@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798801061522,
+    "title": "Tesoura Elétrica Para Tecidos Usb Recarregável 12v Bivolt",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 189,99",
+    "price": "R$ 69,99",
+    "discount": "-63%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4mhgkktvxa938",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1177319319%2F23798113708&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 13253,
+    "timestamp": 1798752964
+  },
+  {
     "id": 1798800512198,
     "title": "Tenis infantil Menina Tenis infantil Feminino Criança Sereia Rosa Tenis Menina",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 13476,
-    "timestamp": 1798752964
-  },
-  {
-    "id": 1798761836657,
-    "title": "Fones De Ouvido Sem Fio HAYLOU Flowbuds N55 ANC , Bluetooth 6.0 , Modo De Transparência , Reprodução Contínua De 40 H",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 399,00",
-    "price": "R$ 121,99",
-    "discount": "-69%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-mnb7pu90wglf0e",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F250735991%2F46756985323&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5136,
     "timestamp": 1798752964
   },
   {
