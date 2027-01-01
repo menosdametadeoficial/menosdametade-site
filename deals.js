@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798762472181,
+    "title": "Kivee X Basike Kit Teclado e Mouse Sem Fio 2.4G, Teclas Redondas, Silencioso, Conexão USB, Ideal para Casa e Escritório",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 399,00",
+    "price": "R$ 139,00",
+    "discount": "-65%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lc-muvu941e9wqq07",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1376503103%2F47469367453&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "tech",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 13476,
+    "timestamp": 1798752964
+  },
+  {
     "id": 1798761836657,
     "title": "Fones De Ouvido Sem Fio HAYLOU Flowbuds N55 ANC , Bluetooth 6.0 , Modo De Transparência , Reprodução Contínua De 40 H",
     "store": "shopee",
@@ -278,26 +298,6 @@ window.DEALS_LIVE = [
     "verifiedMin": 1,
     "popularity": 5422,
     "timestamp": 1798711273
-  },
-  {
-    "id": 1798682356129,
-    "title": "ANA1108 Kit de Pente para Cabelo com 03 Unidades",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 30,00",
-    "price": "R$ 10,05",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lu-moimn7eyrcw5c5",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418205294%2F22194041535&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 40289,
-    "timestamp": 1798666617
   },
   {
     "id": 1797904184545,
