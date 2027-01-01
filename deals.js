@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798806647759,
+    "title": "MODUS Garrafa Térmica 1 Litro Esportiva De Aço Inoxidável Com Isolamento A Vácuo com Base Emborrachada",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 179,98",
+    "price": "R$ 59,99",
+    "discount": "-67%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-820lx-mlbr1u458op30d",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F534109767%2F41578987568&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 13703,
+    "timestamp": 1798752964
+  },
+  {
     "id": 1798805981313,
     "title": "ANA1108 KIT 12 unidades Pincel de silicone para aplicação de máscara e esfoliação facial pincel",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 11041,
-    "timestamp": 1798752964
-  },
-  {
-    "id": 1798768477848,
-    "title": "HUAWEI FreeBuds SE 2 | Fone de Ouvido Sem Fio | Até 40 Horas de Bateria | Compacto e Confortável",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 399,99",
-    "price": "R$ 129,00",
-    "discount": "-68%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lq-mu6bbmdmauptf8",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1494995608%2F19399649615&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "tech",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 8791,
     "timestamp": 1798752964
   },
   {
