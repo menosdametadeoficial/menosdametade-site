@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798851784733,
+    "title": "Kit 4 Potes de Vidro Tampa Bambu Quadrado Flat 250ml Oikos",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 188,90",
+    "price": "R$ 61,90",
+    "discount": "-67%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134201-8260r-mlep1vj7o7pfcb",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F19404546693&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 54826,
+    "timestamp": 1798752964
+  },
+  {
     "id": 1798809134760,
     "title": "Piscina Inflável Chafariz Infantil Splash Sprinkler Esteira 170cm",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 6534,
-    "timestamp": 1798752964
-  },
-  {
-    "id": 1798801061522,
-    "title": "Tesoura Elétrica Para Tecidos Usb Recarregável 12v Bivolt",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 189,99",
-    "price": "R$ 69,99",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m4mhgkktvxa938",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1177319319%2F23798113708&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 13253,
     "timestamp": 1798752964
   },
   {
