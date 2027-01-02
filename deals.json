@@ -1,5 +1,25 @@
 [
   {
+    "id": 1798886929296,
+    "title": "Sandália Feminina Lumiss Rasteira Chinelo Confortável Bico Redondo Fivela Dourada",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 144,90",
+    "price": "R$ 48,90",
+    "discount": "-66%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf05iszpq5mu27",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F40920813131&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 16065,
+    "timestamp": 1798846589
+  },
+  {
     "id": 1798886023601,
     "title": "Ckd Retino Collagen Low Molecer 300 Guasha Neck Cream/Peel Talk Shot 50ml , Serum 30ml , 40ml (original E Recarga)",
     "store": "shopee",
@@ -277,26 +297,6 @@
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 13703,
-    "timestamp": 1798752964
-  },
-  {
-    "id": 1798805981313,
-    "title": "ANA1108 KIT 12 unidades Pincel de silicone para aplicação de máscara e esfoliação facial pincel",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 60,00",
-    "price": "R$ 20,61",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820le-mmroh5y5kem8e8",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F418205294%2F18231579473&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 9097,
     "timestamp": 1798752964
   },
   {
