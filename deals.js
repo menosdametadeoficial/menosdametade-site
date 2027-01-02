@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798884748831,
+    "title": "Sapato Feminino Scarpin Lumiss Salto Alto Fino Sandália Confortável Moda Social Bico Fino",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 175,90",
+    "price": "R$ 69,90",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-lt5qauwmha9r52",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F22292930352&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "moda",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5667,
+    "timestamp": 1798846589
+  },
+  {
     "id": 1798884032062,
     "title": "Meu Livro Sonoro Interativo - Português e Inglês - Azul",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 5609,
-    "timestamp": 1798752964
-  },
-  {
-    "id": 1798804061783,
-    "title": "Kit 3 Potes Herméticos de Vidro 2L com Tampa de Bambu Porta Mantimentos Macarrão Espaguete Organizador de Cozinha - Tüd",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 190,90",
-    "price": "R$ 69,90",
-    "discount": "-63%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820mg-mxb5sfy8k1dvf6",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F752849300%2F20499234735&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 19806,
     "timestamp": 1798752964
   },
   {
