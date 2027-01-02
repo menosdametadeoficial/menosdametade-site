@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798886023601,
+    "title": "Ckd Retino Collagen Low Molecer 300 Guasha Neck Cream/Peel Talk Shot 50ml , Serum 30ml , 40ml (original E Recarga)",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 182,00",
+    "price": "R$ 73,25",
+    "discount": "-60%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-8259v-mqyhixszss1wae",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F26658014702&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "beleza",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 19468,
+    "timestamp": 1798846589
+  },
+  {
     "id": 1798885264623,
     "title": "BETTDOW Protetor de ecrã para tablet adequado para iPad Pro 11 12,9 10 9 8 7 6 10,2 polegadas Air 4/ 5/ 3/ 2 Mini 6",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 9097,
-    "timestamp": 1798752964
-  },
-  {
-    "id": 1798805344955,
-    "title": "[OFFICIAL] Dr.Reju-All Advanced Retino-Mela Serum 30ml,5ml",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 130,00",
-    "price": "R$ 45,50",
-    "discount": "-65%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-825b3-mq4cnhw7eg3vba",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F53300284886&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "beleza",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 7647,
     "timestamp": 1798752964
   },
   {
