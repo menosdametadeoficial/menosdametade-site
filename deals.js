@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798890560832,
+    "title": "ANUA Niacinamida 10 % TXA 4 Soro Corretor De Manchas Escuras 10ml 30ml",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 183,39",
+    "price": "R$ 65,99",
+    "discount": "-64%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-8259q-mwjn0uucr8ju0a",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F25722876242&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 27681,
+    "timestamp": 1798846589
+  },
+  {
     "id": 1798889711406,
     "title": "Torneira para tanque ou jardim, para máquina de lavar, em ABS cromado,Aço inoxidável 304",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 34121,
-    "timestamp": 1798752964
-  },
-  {
-    "id": 1798808558229,
-    "title": "Sandália Feminina Lumiss Rasteira Fisherman Confortável Bico Redondo Fivela",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 144,90",
-    "price": "R$ 48,90",
-    "discount": "-66%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mh9inl3qdlhg90",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F323760756%2F41721001761&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "moda",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 34661,
     "timestamp": 1798752964
   },
   {
