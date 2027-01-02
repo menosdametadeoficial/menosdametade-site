@@ -1,5 +1,25 @@
 [
   {
+    "id": 1798891196733,
+    "title": "TOCOBO Juicy Berry Plumping Lip Oil 14colors",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 162,29",
+    "price": "R$ 55,00",
+    "discount": "-66%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/sg-11134207-8262d-mmfns7kdj4024b",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F27909181400&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "outros",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 10294,
+    "timestamp": 1798846589
+  },
+  {
     "id": 1798890560832,
     "title": "ANUA Niacinamida 10 % TXA 4 Soro Corretor De Manchas Escuras 10ml 30ml",
     "store": "shopee",
@@ -277,26 +297,6 @@
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 54826,
-    "timestamp": 1798752964
-  },
-  {
-    "id": 1798809134760,
-    "title": "Piscina Inflável Chafariz Infantil Splash Sprinkler Esteira 170cm",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 229,00",
-    "price": "R$ 79,99",
-    "discount": "-65%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/82a80baaeeef735db7fc71576c93e619",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F534109767%2F22792398082&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 34121,
     "timestamp": 1798752964
   },
   {
