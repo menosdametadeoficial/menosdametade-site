@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798854584938,
+    "title": "Potes Herméticos Porta Mantimentos Vidro Retangular Kit 3 4 5 6 10 12 Un 370 640 1040ml Marmita GP Home",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 189,00",
+    "price": "R$ 70,99",
+    "discount": "-62%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-me61wzcefx8h10",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1270189717%2F22293819343&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 16522,
+    "timestamp": 1798846589
+  },
+  {
     "id": 1798853952841,
     "title": "Cobertor Manta Flannel Alaska Casal Queen King 2,20mx2,40m 280g/m² Super Soft",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 5044,
-    "timestamp": 1798752964
-  },
-  {
-    "id": 1798801792692,
-    "title": "VT Reedle Shot Lifting Eye Cream 15ml",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 331,07",
-    "price": "R$ 116,98",
-    "discount": "-65%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/sg-11134207-8262f-mk22ude7liiwd9",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F457864097%2F47805567268&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "outros",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 7083,
     "timestamp": 1798752964
   },
   {
