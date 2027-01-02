@@ -1,5 +1,25 @@
 window.DEALS_LIVE = [
   {
+    "id": 1798889711406,
+    "title": "Torneira para tanque ou jardim, para máquina de lavar, em ABS cromado,Aço inoxidável 304",
+    "store": "shopee",
+    "storeName": "Shopee",
+    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
+    "oldPrice": "R$ 89,99",
+    "price": "R$ 27,99",
+    "discount": "-69%",
+    "installments": null,
+    "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m2k2505gyfd261",
+    "coupon": null,
+    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1326653835%2F20499558242&affiliate_id=18357931279&sub_id=menosdametade",
+    "category": "casa",
+    "is50off": true,
+    "isTop": true,
+    "verifiedMin": 1,
+    "popularity": 5135,
+    "timestamp": 1798846589
+  },
+  {
     "id": 1798889054735,
     "title": "Potes de Vidro P/ Mantimentos C/ Tampa Bambu Oikos - 3 Pçs",
     "store": "shopee",
@@ -277,26 +297,6 @@ window.DEALS_LIVE = [
     "isTop": true,
     "verifiedMin": 1,
     "popularity": 34661,
-    "timestamp": 1798752964
-  },
-  {
-    "id": 1798807931587,
-    "title": "Colchão Pra Camping Inflável Automático De Casal Sleeping Pad Ar Externo Portátil 190 *120*5 Cm Com Travesseiro",
-    "store": "shopee",
-    "storeName": "Shopee",
-    "storeColor": "bg-orange-500/10 text-orange-400 border-orange-500/30",
-    "oldPrice": "R$ 550,00",
-    "price": "R$ 199,00",
-    "discount": "-64%",
-    "installments": null,
-    "image": "https://cf.shopee.com.br/file/br-11134207-820lb-mqr4jmrosrurea",
-    "coupon": null,
-    "affiliateUrl": "https://shope.ee/an_redir?origin_link=https%3A%2F%2Fshopee.com.br%2Fproduct%2F1063922972%2F21299595373&affiliate_id=18357931279&sub_id=menosdametade",
-    "category": "casa",
-    "is50off": true,
-    "isTop": true,
-    "verifiedMin": 1,
-    "popularity": 5813,
     "timestamp": 1798752964
   },
   {
